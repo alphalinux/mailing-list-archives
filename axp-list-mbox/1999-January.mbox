@@ -1791,7 +1791,8 @@ Received: from donald.cybercomm.nl (donald.cybercomm.nl [194.235.113.5])
 Received: from onbekend (poort9.enertel.cybercomm.nl [194.235.113.48])
 	by donald.cybercomm.nl (8.8.6/8.8.6) with SMTP id QAA27178
 	for <axp-list@redhat.com>; Sat, 2 Jan 1999 16:34:21 -0100 (MET)
-Message-ID: <MAPI.Id.0016.00726f65727320203030303630303036@MAPI.to.RFC822>
+Message-ID: <b9b72c476adbfd0aeae355a3e7ff05ef.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <MAPI.Id.0016.00726f65727320203030303630303036@MAPI.to.RFC822>
 In-Reply-To: <Pine.LNX.3.95.981225232203.20010A-100000@charlie.dichi.unina.it>
 Priority: Normal
 X-MSMail-Priority: Normal

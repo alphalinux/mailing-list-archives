@@ -1754,6 +1754,7 @@ Content-Transfer-Encoding: 7bit
 Hi all,
 
 From the NetBSD FAQ:
+Message-ID: <0460b30e8d7be7d0f9ce2ab78b8bf953.axp-list@archive.invalid>
 (http://www.netbsd.org/Ports/alpha/faq.html#nt-firmware)
 
 " NetBSD/Alpha requires the SRM Console firmware [...]

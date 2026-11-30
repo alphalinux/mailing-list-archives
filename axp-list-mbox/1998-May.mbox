@@ -14405,7 +14405,8 @@ Received: by notesnt.towertechnology.com.au(Lotus SMTP MTA SMTP v4.6 (462.2 9-3-
 X-Lotus-FromDomain: TOWER
 From: "Richard Heycock" <richardh@towertechnology.com.au>
 To: axp-list@redhat.com
-Message-ID: <4A2565EE.00230025.00@notesnt.towertechnology.com.au>
+Message-ID: <fc40ceb0d869c4ceb61c045a65e341bc.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <4A2565EE.00230025.00@notesnt.towertechnology.com.au>
 Date: Mon, 11 May 1998 09:33:38 +1000
 Subject: Internal Modem
 Mime-Version: 1.0
@@ -44431,6 +44432,7 @@ phone: +33(0)4 7272 8642; fax:...8080    <http://www.ens-lyon.fr/~krisrose>
 
 
 From mail@mail.redhat.com Thu May 28 09:42:51 1998
+Message-ID: <db32a7d48e051e3e7b4ff953927f337b.axp-list@archive.invalid>
 Received: (qmail 18806 invoked from network); 28 May 1998 14:28:54 -0000
 Received: from mail.primelink.com (206.24.58.7)
   by mail2.redhat.com with SMTP; 28 May 1998 14:28:54 -0000

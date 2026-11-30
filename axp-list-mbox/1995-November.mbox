@@ -1,4 +1,5 @@
 From ewt@redhat.com Wed Nov 22 15:20:51 1995
+Message-ID: <10a4c6a2d768a1fcfe50f0f0e59f0948.axp-list@archive.invalid>
 Date: Wed, 22 Nov 1995 15:20:51 -0500 (EST)
 From: Erik Troan <ewt@redhat.com>
 Subject: test
@@ -29,7 +30,8 @@ Erik
     Erik Troan   =   http://sunsite.unc.edu/ewt/   =   ewt@sunsite.unc.edu
 
 From jestabro@brillig.amt.tay1.dec.com Wed Nov 22 16:50:30 1995
-Message-ID: <9511222150.AA09455@brillig.amt.tay1.dec.com>
+Message-ID: <f975ee523f8b5b7824c39b8a19d2b31a.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <9511222150.AA09455@brillig.amt.tay1.dec.com>
 Date: Wed, 22 Nov 95 16:50:30 -0500
 From: Jay Estabrook - Alpha Migration Tools - LINUX Project <jestabro@brillig.amt.tay1.dec.com>
 Subject: Re: test
@@ -90,7 +92,8 @@ Littleton, MA 01460-1407                decnet: tallis::jestabro
 -------------------------------------------------------------------------------
 
 From ewt@redhat.com Wed Nov 22 17:31:44 1995
-Message-ID: <9511222150.AA09455@brillig.amt.tay1.dec.com>
+Message-ID: <94e54b80c15908c1e3acae719abe90f6.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <9511222150.AA09455@brillig.amt.tay1.dec.com>
 Date: Wed, 22 Nov 1995 17:31:44 -0500 (EST)
 From: Erik Troan <ewt@redhat.com>
 Subject: prebuild kernels and bootdisks
@@ -112,7 +115,8 @@ Erik
     Erik Troan   =   http://sunsite.unc.edu/ewt/   =   ewt@sunsite.unc.edu
 
 From ewt@redhat.com Wed Nov 22 17:42:07 1995
-Message-ID: <9511222150.AA09455@brillig.amt.tay1.dec.com>
+Message-ID: <4aa924367436c19f7e303ea617185616.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <9511222150.AA09455@brillig.amt.tay1.dec.com>
 Date: Wed, 22 Nov 1995 17:42:07 -0500 (EST)
 From: Erik Troan <ewt@redhat.com>
 Subject: another bug
@@ -134,7 +138,8 @@ Erik
     Erik Troan   =   http://sunsite.unc.edu/ewt/   =   ewt@sunsite.unc.edu
 
 From ewt@redhat.com Wed Nov 22 18:12:40 1995
-Message-ID: <9511222150.AA09455@brillig.amt.tay1.dec.com>
+Message-ID: <36ff955f2567577b81d62c5cd9585167.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <9511222150.AA09455@brillig.amt.tay1.dec.com>
 Date: Wed, 22 Nov 1995 18:12:40 -0500 (EST)
 From: Erik Troan <ewt@redhat.com>
 Subject: Weird xterm settings
@@ -152,7 +157,8 @@ Erik
     Erik Troan   =   http://sunsite.unc.edu/ewt/   =   ewt@sunsite.unc.edu
 
 From davidm@AZStarNet.com Wed Nov 22 16:26:08 1995
-Message-ID: <199511222326.QAA11987@koala.azstarnet.com>
+Message-ID: <10bc8747bdd57eae2de47b84672beb09.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199511222326.QAA11987@koala.azstarnet.com>
 Date: Wed, 22 Nov 1995 16:26:08 -0700
 From: David Mosberger-Tang <davidm@AZStarNet.com>
 Subject: Re: Weird xterm settings
@@ -164,7 +170,8 @@ but I don't have the xterm sources handy to track it down.
 	--david
 
 From ewt@redhat.com Wed Nov 22 21:45:28 1995
-Message-ID: <199511222326.QAA11987@koala.azstarnet.com>
+Message-ID: <3f7b750a56229d2ae23d65b5b847dae4.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199511222326.QAA11987@koala.azstarnet.com>
 Date: Wed, 22 Nov 1995 21:45:28 -0500 (EST)
 From: Erik Troan <ewt@redhat.com>
 Subject: noname kernel
@@ -201,7 +208,8 @@ like volume.
 Dave
 
 From rusling@reovtx.enet.dec.com Thu Nov 23 17:12:58 1995
-Message-ID: <199511231612.RAA06311@vbormc.vbo.dec.com>
+Message-ID: <7cbee3fcadfc869f29bfe2025f2f4896.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199511231612.RAA06311@vbormc.vbo.dec.com>
 Date: Thu, 23 Nov 95 17:12:58 MET
 From: Ka'plaagh  23-Nov-1995 1606 +0000 <rusling@reovtx.enet.dec.com>
 Subject: New Noname/Multia images
@@ -223,7 +231,8 @@ associated source fixes that problem.
 Dave
 
 From ewt@redhat.com Thu Nov 23 22:39:46 1995
-Message-ID: <199511231612.RAA06311@vbormc.vbo.dec.com>
+Message-ID: <d31cc55937b2ab1ce88d30221608b39f.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199511231612.RAA06311@vbormc.vbo.dec.com>
 Date: Thu, 23 Nov 1995 22:39:46 -0500 (EST)
 From: Erik Troan <ewt@redhat.com>
 Subject: RE: test
@@ -249,7 +258,8 @@ Erik
     Erik Troan   =   http://sunsite.unc.edu/ewt/   =   ewt@sunsite.unc.edu
 
 From ewt@redhat.com Fri Nov 24 11:25:07 1995
-Message-ID: <199511231612.RAA06311@vbormc.vbo.dec.com>
+Message-ID: <65d606c28a99dae33dac867dd2bbe7ad.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199511231612.RAA06311@vbormc.vbo.dec.com>
 Date: Fri, 24 Nov 1995 11:25:07 -0500 (EST)
 From: Erik Troan <ewt@redhat.com>
 Subject: w, finger
@@ -282,7 +292,8 @@ all.  At least there's an alternative method or two...
 Dave
 
 From ewt@redhat.com Fri Nov 24 14:48:56 1995
-Message-ID: <199511241944.UAA10857@vbormc.vbo.dec.com>
+Message-ID: <b3732f307c39fb86f19f6563f1afd0b5.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199511241944.UAA10857@vbormc.vbo.dec.com>
 Date: Fri, 24 Nov 1995 14:48:56 -0500 (EST)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: Sunday night's cut off and Milo

@@ -1,4 +1,5 @@
 From tru64-unix-managers  Sun Jun 30 23:25:46 1996
+Message-ID: <96076335021177.tru64-unix-managers.marc@archive.invalid>
 From: Peter Clark <pclark () p90 ! pclark ! com>
 Date: Sun, 30 Jun 1996 23:25:46 +0000
 To: tru64-unix-managers
@@ -12,6 +13,7 @@ and header files got erased/corrupted somehow.  A setld -d and then setld
 -l from the OSF 4.0 CD repaired the problem.
 
 From tru64-unix-managers  Sun Jun 30 23:10:00 1996
+Message-ID: <96076335021178.tru64-unix-managers.marc@archive.invalid>
 From: joe () resptk ! bhp ! com ! au
 Date: Sun, 30 Jun 1996 23:10:00 +0000
 To: tru64-unix-managers
@@ -233,6 +235,7 @@ Thanks again
 Joe Spanicek
 
 From tru64-unix-managers  Sun Jun 30 21:47:16 1996
+Message-ID: <96076333621668.tru64-unix-managers.marc@archive.invalid>
 From: Peter Clark <pclark () p90 ! pclark ! com>
 Date: Sun, 30 Jun 1996 21:47:16 +0000
 To: tru64-unix-managers
@@ -251,6 +254,7 @@ Thanks in advance.
 Peter Clark
 
 From tru64-unix-managers  Sun Jun 30 20:10:01 1996
+Message-ID: <96076333621667.tru64-unix-managers.marc@archive.invalid>
 From: sxrgs () alaska ! edu (Gordon Schumacher)
 Date: Sun, 30 Jun 1996 20:10:01 +0000
 To: tru64-unix-managers
@@ -281,6 +285,7 @@ Fairbanks, AK
 sxrgs@alaska.edu
 
 From tru64-unix-managers  Sun Jun 30 01:16:49 1996
+Message-ID: <96076333621665.tru64-unix-managers.marc@archive.invalid>
 From: Brian Salter-Duke <b_duke () quoll ! ntu ! edu ! au>
 Date: Sun, 30 Jun 1996 01:16:49 +0000
 To: tru64-unix-managers
@@ -340,6 +345,7 @@ School of Mathematical and Physical Sciences, Northern Territory University,
 e-mail: b_duke@lacebark.ntu.edu.au  or b_duke@quoll.ntu.edu.au
 
 From tru64-unix-managers  Sun Jun 30 01:10:06 1996
+Message-ID: <96076333621666.tru64-unix-managers.marc@archive.invalid>
 From: System Administrator <sysadmin () homer ! bus ! miami ! edu>
 Date: Sun, 30 Jun 1996 01:10:06 +0000
 To: tru64-unix-managers
@@ -372,6 +378,7 @@ Has anyone experienced a similar problem?
 =+=------------------------\/---------------------------------------=+=
 
 From tru64-unix-managers  Sat Jun 29 19:52:02 1996
+Message-ID: <96076333621664.tru64-unix-managers.marc@archive.invalid>
 From: mclaughl () nssdc ! gsfc ! nasa ! gov
 Date: Sat, 29 Jun 1996 19:52:02 +0000
 To: tru64-unix-managers
@@ -424,6 +431,7 @@ Steve McLaughlin
 mclaughl@nssdc.gsfc.nasa.gov
 
 From tru64-unix-managers  Sat Jun 29 19:46:40 1996
+Message-ID: <96076333621663.tru64-unix-managers.marc@archive.invalid>
 From: Mike Grau <mikeg () wildcat ! kcc ! state ! ks ! us>
 Date: Sat, 29 Jun 1996 19:46:40 +0000
 To: tru64-unix-managers
@@ -480,6 +488,7 @@ Any suggestions would be greatly appreciated & summarized. Thanks!
 ---------------------------------------------------------------------
 
 From tru64-unix-managers  Sat Jun 29 18:54:00 1996
+Message-ID: <96076333621660.tru64-unix-managers.marc@archive.invalid>
 From: Mak Andrew <Andrew.Mak () MIS ! SYDNEY ! nestleau ! nestle ! com>
 Date: Sat, 29 Jun 1996 18:54:00 +0000
 To: tru64-unix-managers
@@ -522,6 +531,7 @@ Thank you.
 Andrew Mak
 
 From tru64-unix-managers  Sat Jun 29 15:05:59 1996
+Message-ID: <96076333621661.tru64-unix-managers.marc@archive.invalid>
 From: Ingeborg Andreassen <ingeborg.andreassen () adm ! uit ! no>
 Date: Sat, 29 Jun 1996 15:05:59 +0000
 To: tru64-unix-managers
@@ -655,6 +665,7 @@ E-mail: sloane@kuhub.cc.ukans.edu, Phone: (913) 864-0444, FAX: (913) 864-0485
 --------------------------------------------------------------
 
 From tru64-unix-managers  Sat Jun 29 09:37:00 1996
+Message-ID: <96076333621662.tru64-unix-managers.marc@archive.invalid>
 From: Ry Jones <RJONES () hbsi ! com>
 Date: Sat, 29 Jun 1996 09:37:00 +0000
 To: tru64-unix-managers
@@ -681,6 +692,7 @@ rjones@hbsi.com, rjones@wicker.com (http://www.wicker.com)
 HBSI, 411-108th Avenue NE, Suite 800, Bellevue, WA 98004
 
 From tru64-unix-managers  Fri Jun 28 19:07:28 1996
+Message-ID: <96076333621658.tru64-unix-managers.marc@archive.invalid>
 From: Ulrike Hanslik-Landry <uhanslik () eagle ! auc ! laurentian ! ca>
 Date: Fri, 28 Jun 1996 19:07:28 +0000
 To: tru64-unix-managers
@@ -756,6 +768,7 @@ From: Anthony D'Atri <aad@nwnet.net>
 Run httpd out of rc.whatever, not inetd.conf.
 
 From tru64-unix-managers  Fri Jun 28 18:17:13 1996
+Message-ID: <96076333621651.tru64-unix-managers.marc@archive.invalid>
 From: Marco Lancioni <marcoln () biesse ! it>
 Date: Fri, 28 Jun 1996 18:17:13 +0000
 To: tru64-unix-managers
@@ -791,6 +804,7 @@ We thank in advance the persons who can give us some useful ideas .
 *********************************************************************
 
 From tru64-unix-managers  Fri Jun 28 17:40:27 1996
+Message-ID: <96076333621655.tru64-unix-managers.marc@archive.invalid>
 From: Greg Rahn <RAHN () uwplatt ! edu>
 Date: Fri, 28 Jun 1996 17:40:27 +0000
 To: tru64-unix-managers
@@ -813,6 +827,7 @@ Office of Information Technology, UW-Platteville
 rahn@uwplatt.edu    http://www.uwplatt.edu/~rahn 
 
 From tru64-unix-managers  Fri Jun 28 17:24:17 1996
+Message-ID: <96076333621646.tru64-unix-managers.marc@archive.invalid>
 From: Christophe Prevotaux <nighty () ebc ! net>
 Date: Fri, 28 Jun 1996 17:24:17 +0000
 To: tru64-unix-managers
@@ -836,6 +851,7 @@ www:http://www.ebc.net   |       tel: + 33 26 49 99 00
 =====================================================================
 
 From tru64-unix-managers  Fri Jun 28 17:18:43 1996
+Message-ID: <96076333621654.tru64-unix-managers.marc@archive.invalid>
 From: Isaac Oribioye <I.O.Oribioye () herts ! ac ! uk>
 Date: Fri, 28 Jun 1996 17:18:43 +0000
 To: tru64-unix-managers
@@ -891,6 +907,7 @@ Isaac Oribioye
 manxioa@herts.ac.uk
 
 From tru64-unix-managers  Fri Jun 28 17:10:24 1996
+Message-ID: <96076333621656.tru64-unix-managers.marc@archive.invalid>
 From: Ingeborg Andreassen <ingeborg.andreassen () adm ! uit ! no>
 Date: Fri, 28 Jun 1996 17:10:24 +0000
 To: tru64-unix-managers
@@ -919,6 +936,7 @@ Regards,
 Ingeborg Andreassen, Sys.adm, University of Tromsoe, Norway 
 
 From tru64-unix-managers  Fri Jun 28 16:57:48 1996
+Message-ID: <96076333621652.tru64-unix-managers.marc@archive.invalid>
 From: Paul Key <P.G.Key () bham ! ac ! uk>
 Date: Fri, 28 Jun 1996 16:57:48 +0000
 To: tru64-unix-managers
@@ -942,6 +960,7 @@ Paul
  
 
 From tru64-unix-managers  Fri Jun 28 15:58:39 1996
+Message-ID: <96076333621650.tru64-unix-managers.marc@archive.invalid>
 From: Usuario novato <osf () xosfulsa ! ulsa ! mx>
 Date: Fri, 28 Jun 1996 15:58:39 +0000
 To: tru64-unix-managers
@@ -963,6 +982,7 @@ allready installed the software but I don`t know how to use it.
    OSF
 
 From tru64-unix-managers  Fri Jun 28 15:51:20 1996
+Message-ID: <96076333621647.tru64-unix-managers.marc@archive.invalid>
 From: Jay Shen <jshen () kidsat ! ucsd ! edu>
 Date: Fri, 28 Jun 1996 15:51:20 +0000
 To: tru64-unix-managers
@@ -980,6 +1000,7 @@ reason to seperate the two?
 Jay
 
 From tru64-unix-managers  Fri Jun 28 15:45:14 1996
+Message-ID: <96076333621653.tru64-unix-managers.marc@archive.invalid>
 From: Jay Shen <jshen () kidsat ! ucsd ! edu>
 Date: Fri, 28 Jun 1996 15:45:14 +0000
 To: tru64-unix-managers
@@ -1038,6 +1059,7 @@ quota on that fileset, I used that for the /tmp directory.
 Jay
 
 From tru64-unix-managers  Fri Jun 28 15:21:19 1996
+Message-ID: <96076333621649.tru64-unix-managers.marc@archive.invalid>
 From: RAFFAELE CALOGERO <CALOGERO () CHEMNA ! DICHI ! UNINA ! IT>
 Date: Fri, 28 Jun 1996 15:21:19 +0000
 To: tru64-unix-managers
@@ -1120,6 +1142,7 @@ add to it later if you've got the free disk space.
 Avoid links if at all possible, that's just way too ugly.
 
 From tru64-unix-managers  Fri Jun 28 15:20:00 1996
+Message-ID: <96076333621659.tru64-unix-managers.marc@archive.invalid>
 From: Ry Jones <RJONES () hbsi ! com>
 Date: Fri, 28 Jun 1996 15:20:00 +0000
 To: tru64-unix-managers
@@ -1165,6 +1188,7 @@ Bellevue WA 98004-1448
 206.822.6800 x1028
 
 From tru64-unix-managers  Fri Jun 28 14:09:27 1996
+Message-ID: <96076333621645.tru64-unix-managers.marc@archive.invalid>
 From: "Carolyn J. Sienkiewicz" <cjs () mrj ! com>
 Date: Fri, 28 Jun 1996 14:09:27 +0000
 To: tru64-unix-managers
@@ -1198,6 +1222,7 @@ Thanks for any advice you can offer!!
 cjs
 
 From tru64-unix-managers  Fri Jun 28 14:08:43 1996
+Message-ID: <96076333621648.tru64-unix-managers.marc@archive.invalid>
 From: "Dr. Tom Blinn, 603-881-0646" <tpb () zk3 ! dec ! com>
 Date: Fri, 28 Jun 1996 14:08:43 +0000
 To: tru64-unix-managers
@@ -1249,6 +1274,7 @@ Tom
  
 
 From tru64-unix-managers  Fri Jun 28 14:01:34 1996
+Message-ID: <96076333621644.tru64-unix-managers.marc@archive.invalid>
 From: Guy Dallaire <dallaire () megatoon ! com>
 Date: Fri, 28 Jun 1996 14:01:34 +0000
 To: tru64-unix-managers
@@ -1283,6 +1309,7 @@ help.
                                         Thanks AGAIN 
 
 From tru64-unix-managers  Fri Jun 28 13:55:35 1996
+Message-ID: <96076333621643.tru64-unix-managers.marc@archive.invalid>
 From: amw <amw () aber ! ac ! uk>
 Date: Fri, 28 Jun 1996 13:55:35 +0000
 To: tru64-unix-managers
@@ -1306,6 +1333,7 @@ this latest release?
 --------------------------------------------------------------------------
 
 From tru64-unix-managers  Fri Jun 28 13:02:10 1996
+Message-ID: <96076333621642.tru64-unix-managers.marc@archive.invalid>
 From: Chris ruffieux <ruffieux () infi ! net>
 Date: Fri, 28 Jun 1996 13:02:10 +0000
 To: tru64-unix-managers
@@ -1321,6 +1349,7 @@ X-MARC-Message: https://marc.info/?l=tru64-unix-managers&m=96076333621642
    chris
 
 From tru64-unix-managers  Fri Jun 28 12:55:03 1996
+Message-ID: <96076333621641.tru64-unix-managers.marc@archive.invalid>
 From: Paul Sears <sears () egr ! uh ! edu>
 Date: Fri, 28 Jun 1996 12:55:03 +0000
 To: tru64-unix-managers
@@ -1386,6 +1415,7 @@ an ATI Mach64 as soon as I can.
 Has anyone else experienced this?  Any ideas of how to fix it?
 
 From tru64-unix-managers  Fri Jun 28 12:51:35 1996
+Message-ID: <96076333621640.tru64-unix-managers.marc@archive.invalid>
 From: "S.Hergeth" <hergeth () f7axp1 ! informatik ! fh-muenchen ! de>
 Date: Fri, 28 Jun 1996 12:51:35 +0000
 To: tru64-unix-managers
@@ -1473,6 +1503,7 @@ Have a nice day
 Stefan Hergeth
 
 From tru64-unix-managers  Fri Jun 28 11:09:24 1996
+Message-ID: <96076333621638.tru64-unix-managers.marc@archive.invalid>
 From: Baranyai Pal <bp () vma ! bme ! hu>
 Date: Fri, 28 Jun 1996 11:09:24 +0000
 To: tru64-unix-managers
@@ -1498,6 +1529,7 @@ Institute of Mathematics
 Budapest University of Technology
 
 From tru64-unix-managers  Fri Jun 28 09:06:43 1996
+Message-ID: <96076333621637.tru64-unix-managers.marc@archive.invalid>
 From: "S.Hergeth" <hergeth () f7axp1 ! informatik ! fh-muenchen ! de>
 Date: Fri, 28 Jun 1996 09:06:43 +0000
 To: tru64-unix-managers
@@ -1553,6 +1585,7 @@ TIA
    GERMANY
 
 From tru64-unix-managers  Fri Jun 28 09:01:41 1996
+Message-ID: <96076333621636.tru64-unix-managers.marc@archive.invalid>
 From: "Bernt Christandl" <beb () rosat ! mpe-garching ! mpg ! de>
 Date: Fri, 28 Jun 1996 09:01:41 +0000
 To: tru64-unix-managers
@@ -1611,6 +1644,7 @@ Bernt Christandl
 -------------------------------------------------------------------------
 
 From tru64-unix-managers  Fri Jun 28 08:12:17 1996
+Message-ID: <96076333621635.tru64-unix-managers.marc@archive.invalid>
 From: joe () resptk ! bhp ! com ! au
 Date: Fri, 28 Jun 1996 08:12:17 +0000
 To: tru64-unix-managers
@@ -1647,6 +1681,7 @@ Joe Spanicek
 joe@resptk.bhp.com.au
 
 From tru64-unix-managers  Fri Jun 28 06:20:26 1996
+Message-ID: <96076333621634.tru64-unix-managers.marc@archive.invalid>
 From: Chua Koon Teck <koonteck () staff ! singnet ! com ! sg>
 Date: Fri, 28 Jun 1996 06:20:26 +0000
 To: tru64-unix-managers
@@ -1698,6 +1733,7 @@ Mail saved in dead.letter
 --AAA29236.835892685/merlion.singnet.com.sg--
 
 From tru64-unix-managers  Fri Jun 28 05:05:59 1996
+Message-ID: <96076333621633.tru64-unix-managers.marc@archive.invalid>
 From: Erik Green <longshot () IC ! mankato ! mn ! us>
 Date: Fri, 28 Jun 1996 05:05:59 +0000
 To: tru64-unix-managers
@@ -1738,6 +1774,7 @@ Internet Connections
 erik@ic.mankato.mn.us
 
 From tru64-unix-managers  Fri Jun 28 04:51:48 1996
+Message-ID: <96076333621632.tru64-unix-managers.marc@archive.invalid>
 From: "Mohan Mahajan" <MMAHAJAN () anand ! nddb ! ernet ! in>
 Date: Fri, 28 Jun 1996 04:51:48 +0000
 To: tru64-unix-managers
@@ -2025,6 +2062,7 @@ jonathan
     data.... [Surfing the Himalayas, 0-312-14147-5]
 
 From tru64-unix-managers  Fri Jun 28 01:17:06 1996
+Message-ID: <96076333621631.tru64-unix-managers.marc@archive.invalid>
 From: Drew Kramer <kramer () pa ! dec ! com>
 Date: Fri, 28 Jun 1996 01:17:06 +0000
 To: tru64-unix-managers
@@ -2046,6 +2084,7 @@ first case.
 P.S.  This is a Digital UNIX V4.0 system
 
 From tru64-unix-managers  Thu Jun 27 22:49:03 1996
+Message-ID: <96076333621630.tru64-unix-managers.marc@archive.invalid>
 From: Paul Sears <sears () egr ! uh ! edu>
 Date: Thu, 27 Jun 1996 22:49:03 +0000
 To: tru64-unix-managers
@@ -2069,6 +2108,7 @@ an ATI Mach64 as soon as I can.
 Has anyone else experienced this?  Any ideas of how to fix it?
 
 From tru64-unix-managers  Thu Jun 27 20:37:06 1996
+Message-ID: <96076333621629.tru64-unix-managers.marc@archive.invalid>
 From: "Gernot M. Fuchs" <gfuchs () golay ! med ! unc ! edu>
 Date: Thu, 27 Jun 1996 20:37:06 +0000
 To: tru64-unix-managers
@@ -2104,6 +2144,7 @@ email: gfuchs@pasteur.med.unc.edu         CB #7260, Chapel Hill, N.C. 27599
 www  : http://russell.med.unc.edu/~gfuchs
 
 From tru64-unix-managers  Thu Jun 27 19:14:19 1996
+Message-ID: <96076333621628.tru64-unix-managers.marc@archive.invalid>
 From: "Dr. Tom Blinn, 603-881-0646" <tpb () zk3 ! dec ! com>
 Date: Thu, 27 Jun 1996 19:14:19 +0000
 To: tru64-unix-managers
@@ -2194,6 +2235,7 @@ Tom
  
 
 From tru64-unix-managers  Thu Jun 27 18:28:52 1996
+Message-ID: <96076333621626.tru64-unix-managers.marc@archive.invalid>
 From: "Mats G Karlsson" <atomaka () ato ! abb ! se>
 Date: Thu, 27 Jun 1996 18:28:52 +0000
 To: tru64-unix-managers
@@ -2216,6 +2258,7 @@ Sweden                                                           ||---W||  *
 ===============================================================================
 
 From tru64-unix-managers  Thu Jun 27 17:45:23 1996
+Message-ID: <96076333621625.tru64-unix-managers.marc@archive.invalid>
 From: Christophe DIARRA <diarra () ipno ! in2p3 ! fr>
 Date: Thu, 27 Jun 1996 17:45:23 +0000
 To: tru64-unix-managers
@@ -2356,6 +2399,7 @@ E-mail: diarra@ipno.in2p3.fr
 ***
 
 From tru64-unix-managers  Thu Jun 27 17:28:01 1996
+Message-ID: <96076333621623.tru64-unix-managers.marc@archive.invalid>
 From: RAFFAELE CALOGERO <CALOGERO () CHEMNA ! DICHI ! UNINA ! IT>
 Date: Thu, 27 Jun 1996 17:28:01 +0000
 To: tru64-unix-managers
@@ -2390,6 +2434,7 @@ Fax ++39 81 55 27 950
 E_mail calogero@chemna.dichi.unina.it
 
 From tru64-unix-managers  Thu Jun 27 16:41:21 1996
+Message-ID: <96076333621624.tru64-unix-managers.marc@archive.invalid>
 From: David Warren <warren () atmos ! washington ! edu>
 Date: Thu, 27 Jun 1996 16:41:21 +0000
 To: tru64-unix-managers
@@ -2412,6 +2457,7 @@ DECUS E-PUBS Library Committee representative
 SeaLUG DECUS Chair
 
 From tru64-unix-managers  Thu Jun 27 15:50:39 1996
+Message-ID: <96076333621619.tru64-unix-managers.marc@archive.invalid>
 From: twinders () spc ! cc ! tx ! us (Tim Winders)
 Date: Thu, 27 Jun 1996 15:50:39 +0000
 To: tru64-unix-managers
@@ -2451,6 +2497,7 @@ Is this normal behavior?  I may not have a problem after all...
 ---------------------------------------------------------------------
 
 From tru64-unix-managers  Thu Jun 27 15:48:51 1996
+Message-ID: <96076333621620.tru64-unix-managers.marc@archive.invalid>
 From: wkuderka () totaltec ! com (WILLIAM KUDERKA -- TOTAL TEC SYSTEMS, INC ! )
 Date: Thu, 27 Jun 1996 15:48:51 +0000
 To: tru64-unix-managers
@@ -2489,6 +2536,7 @@ notes (I am loading AFA320).
 	wkuderka@totaltec.com
 
 From tru64-unix-managers  Thu Jun 27 15:43:37 1996
+Message-ID: <96076333621621.tru64-unix-managers.marc@archive.invalid>
 From: Jay Shen <jshen () kidsat ! ucsd ! edu>
 Date: Thu, 27 Jun 1996 15:43:37 +0000
 To: tru64-unix-managers
@@ -2516,6 +2564,7 @@ do this?
 Jay
 
 From tru64-unix-managers  Thu Jun 27 14:52:48 1996
+Message-ID: <96076333621614.tru64-unix-managers.marc@archive.invalid>
 From: md () adv ! sbc ! sony ! co ! jp (Mark Dudley)
 Date: Thu, 27 Jun 1996 14:52:48 +0000
 To: tru64-unix-managers
@@ -2533,6 +2582,7 @@ X-MARC-Message: https://marc.info/?l=tru64-unix-managers&m=96076333621614
 \.
 
 From tru64-unix-managers  Thu Jun 27 14:44:23 1996
+Message-ID: <96076333621618.tru64-unix-managers.marc@archive.invalid>
 From: Glenn Schmid <GSCHMID () ccmail ! sunysb ! edu>
 Date: Thu, 27 Jun 1996 14:44:23 +0000
 To: tru64-unix-managers
@@ -2563,6 +2613,7 @@ used server.)
 gschmid@ccmail.sunysb.edu
 
 From tru64-unix-managers  Thu Jun 27 14:27:13 1996
+Message-ID: <96076333621627.tru64-unix-managers.marc@archive.invalid>
 From: Aharon Schkolnik <aharon () healdb ! matat ! health ! gov ! il>
 Date: Thu, 27 Jun 1996 14:27:13 +0000
 To: tru64-unix-managers
@@ -2593,6 +2644,7 @@ TIA.
   impatient. - Ethics Of The Fathers Ch. 2     |
 
 From tru64-unix-managers  Thu Jun 27 14:19:12 1996
+Message-ID: <96076333621617.tru64-unix-managers.marc@archive.invalid>
 From: David Warren <warren () atmos ! washington ! edu>
 Date: Thu, 27 Jun 1996 14:19:12 +0000
 To: tru64-unix-managers
@@ -2620,6 +2672,7 @@ DECUS E-PUBS Library Committee representative
 SeaLUG DECUS Chair
 
 From tru64-unix-managers  Thu Jun 27 14:11:24 1996
+Message-ID: <96076333621616.tru64-unix-managers.marc@archive.invalid>
 From: David R Courtade <drc () amherst ! com>
 Date: Thu, 27 Jun 1996 14:11:24 +0000
 To: tru64-unix-managers
@@ -2668,6 +2721,7 @@ Mike Matthews, Mike_Matthews@sgate.com (NeXTmail accepted)
 PGP public key available on request
 
 From tru64-unix-managers  Thu Jun 27 13:44:03 1996
+Message-ID: <96076333621613.tru64-unix-managers.marc@archive.invalid>
 From: twinders () spc ! cc ! tx ! us (Tim Winders)
 Date: Thu, 27 Jun 1996 13:44:03 +0000
 To: tru64-unix-managers
@@ -2694,6 +2748,7 @@ This is DU3.2c.  TIA!
 ---------------------------------------------------------------------
 
 From tru64-unix-managers  Thu Jun 27 13:43:43 1996
+Message-ID: <96076333621612.tru64-unix-managers.marc@archive.invalid>
 From: Steffen Kluge <kluge () ave ! ac ! agit ! de>
 Date: Thu, 27 Jun 1996 13:43:43 +0000
 To: tru64-unix-managers
@@ -2720,6 +2775,7 @@ Keywords: photography, Mozart, UNIX, Islay Malt
 -----
 
 From tru64-unix-managers  Thu Jun 27 13:33:27 1996
+Message-ID: <96076333621611.tru64-unix-managers.marc@archive.invalid>
 From: David R Courtade <drc () amherst ! com>
 Date: Thu, 27 Jun 1996 13:33:27 +0000
 To: tru64-unix-managers
@@ -2781,6 +2837,7 @@ FAX: (716)631-0629
 Email: drc@amherst.com
 
 From tru64-unix-managers  Thu Jun 27 12:40:19 1996
+Message-ID: <96076333621639.tru64-unix-managers.marc@archive.invalid>
 From: cnbv01 () puck ! eee ! strath ! ac ! uk
 Date: Thu, 27 Jun 1996 12:40:19 +0000
 To: tru64-unix-managers
@@ -2825,6 +2882,7 @@ Graeme
 +------------------------------------------------------------------------+
 
 From tru64-unix-managers  Thu Jun 27 11:39:13 1996
+Message-ID: <96076333621609.tru64-unix-managers.marc@archive.invalid>
 From: Tonny Madsen <Tonny.Madsen () netman ! dk>
 Date: Thu, 27 Jun 1996 11:39:13 +0000
 To: tru64-unix-managers
@@ -2896,6 +2954,7 @@ E-mail: Tonny.Madsen@netman.dk
 Telephone: +45 39 66 40 20 Fax: +45 39 66 06 75
 
 From tru64-unix-managers  Thu Jun 27 11:13:59 1996
+Message-ID: <96076333621608.tru64-unix-managers.marc@archive.invalid>
 From: managers account <managers () mannet ! mcb ! net>
 Date: Thu, 27 Jun 1996 11:13:59 +0000
 To: tru64-unix-managers
@@ -2915,6 +2974,7 @@ Any pointers b4 next week would be very welcome.
 Stuart McKenzie
 
 From tru64-unix-managers  Thu Jun 27 09:50:00 1996
+Message-ID: <96076333621622.tru64-unix-managers.marc@archive.invalid>
 From: "Ta, Chung" <ta.chung () syncrude ! com>
 Date: Thu, 27 Jun 1996 09:50:00 +0000
 To: tru64-unix-managers
@@ -2962,6 +3022,7 @@ Chung Ta
 Syncrude Canada, Edmonton
 
 From tru64-unix-managers  Thu Jun 27 09:16:22 1996
+Message-ID: <96076333621606.tru64-unix-managers.marc@archive.invalid>
 From: Andreas Bunten <andreasb () pz-oekosys ! uni-kiel ! d400 ! de>
 Date: Thu, 27 Jun 1996 09:16:22 +0000
 To: tru64-unix-managers
@@ -2998,6 +3059,7 @@ Andreas
 --------------------------------------------------------------
 
 From tru64-unix-managers  Thu Jun 27 08:59:59 1996
+Message-ID: <96076333621615.tru64-unix-managers.marc@archive.invalid>
 From: grscott () grscott ! is ! ge ! com
 Date: Thu, 27 Jun 1996 08:59:59 +0000
 To: tru64-unix-managers
@@ -3016,6 +3078,7 @@ Is there a fix for this?  Is it still broken in version 4?
 Thanks- Richard
 
 From tru64-unix-managers  Thu Jun 27 08:53:00 1996
+Message-ID: <96076333621610.tru64-unix-managers.marc@archive.invalid>
 From: "King, Arron" <KINGA () msmail ! odc ! edu>
 Date: Thu, 27 Jun 1996 08:53:00 +0000
 To: tru64-unix-managers
@@ -3086,6 +3149,7 @@ Columbus, Ohio 43219
 kinga@odc.edu  
 
 From tru64-unix-managers  Thu Jun 27 08:40:26 1996
+Message-ID: <96076333621605.tru64-unix-managers.marc@archive.invalid>
 From: "U. Schwendener" <schwend () mevaws5 ! ktzh ! ch>
 Date: Thu, 27 Jun 1996 08:40:26 +0000
 To: tru64-unix-managers
@@ -3095,6 +3159,7 @@ X-MARC-Message: https://marc.info/?l=tru64-unix-managers&m=96076333621605
 subscribe alpha-osf-managers
 
 From tru64-unix-managers  Thu Jun 27 07:07:13 1996
+Message-ID: <96076333621604.tru64-unix-managers.marc@archive.invalid>
 From: "Bernt Christandl" <beb () rosat ! mpe-garching ! mpg ! de>
 Date: Thu, 27 Jun 1996 07:07:13 +0000
 To: tru64-unix-managers
@@ -3124,6 +3189,7 @@ Bernt Christandl
 -------------------------------------------------------------------------
 
 From tru64-unix-managers  Thu Jun 27 05:15:45 1996
+Message-ID: <96076333621603.tru64-unix-managers.marc@archive.invalid>
 From: "Mohan Mahajan" <MMAHAJAN () anand ! nddb ! ernet ! in>
 Date: Thu, 27 Jun 1996 05:15:45 +0000
 To: tru64-unix-managers
@@ -3146,6 +3212,7 @@ NDDB, Anand
 Email : mmahajan@anand.nddb.ernet.in
 
 From tru64-unix-managers  Thu Jun 27 02:22:03 1996
+Message-ID: <96076333621602.tru64-unix-managers.marc@archive.invalid>
 From: chu () musp0 ! Jpl ! Nasa ! Gov (Eugene Chu)
 Date: Thu, 27 Jun 1996 02:22:03 +0000
 To: tru64-unix-managers
@@ -3172,6 +3239,7 @@ answers.
 eyc
 
 From tru64-unix-managers  Thu Jun 27 00:37:40 1996
+Message-ID: <96076333621600.tru64-unix-managers.marc@archive.invalid>
 From: mortimer () physics ! uq ! oz ! au
 Date: Thu, 27 Jun 1996 00:37:40 +0000
 To: tru64-unix-managers
@@ -3210,6 +3278,7 @@ Disclaimer: Any opinions expressed are my own and do not represent those
             of the University of Queensland or the Department of Physics.
 
 From tru64-unix-managers  Wed Jun 26 23:18:50 1996
+Message-ID: <96076333621599.tru64-unix-managers.marc@archive.invalid>
 From: rosy () LAGUNA ! EPCC ! EDU
 Date: Wed, 26 Jun 1996 23:18:50 +0000
 To: tru64-unix-managers
@@ -3285,6 +3354,7 @@ Regards,
 Rosy
 
 From tru64-unix-managers  Wed Jun 26 22:35:01 1996
+Message-ID: <96076333621598.tru64-unix-managers.marc@archive.invalid>
 From: pat () krl ! caltech ! edu
 Date: Wed, 26 Jun 1996 22:35:01 +0000
 To: tru64-unix-managers
@@ -3299,6 +3369,7 @@ X-MARC-Message: https://marc.info/?l=tru64-unix-managers&m=96076333621598
 		pat@krl.caltech.edu
 
 From tru64-unix-managers  Wed Jun 26 20:48:34 1996
+Message-ID: <96076333621595.tru64-unix-managers.marc@archive.invalid>
 From: behrooz () rudolf ! nscl ! msu ! edu (Kevin Behrooz)
 Date: Wed, 26 Jun 1996 20:48:34 +0000
 To: tru64-unix-managers
@@ -3490,6 +3561,7 @@ VMS machine. It acts like a PC keypad--2 is down arrow, 8 is up, etc.
 Haven't figured that one out yet, either.
 
 From tru64-unix-managers  Wed Jun 26 19:36:48 1996
+Message-ID: <96076333621592.tru64-unix-managers.marc@archive.invalid>
 From: Arif Vassanji <avassanj () undergrad ! math ! uwaterloo ! ca>
 Date: Wed, 26 Jun 1996 19:36:48 +0000
 To: tru64-unix-managers
@@ -3505,6 +3577,7 @@ Thanks in advance
 avassanji@undergrad.math.uwaterloo.ca
 
 From tru64-unix-managers  Wed Jun 26 19:27:54 1996
+Message-ID: <96076333621590.tru64-unix-managers.marc@archive.invalid>
 From: Todd Acheson <acheson () oak ! cats ! ohiou ! edu>
 Date: Wed, 26 Jun 1996 19:27:54 +0000
 To: tru64-unix-managers
@@ -3561,6 +3634,7 @@ Ohio University
 614-593-0034
 
 From tru64-unix-managers  Wed Jun 26 18:43:02 1996
+Message-ID: <96076333621588.tru64-unix-managers.marc@archive.invalid>
 From: Paul Henderson <pgh () unx ! dec ! com>
 Date: Wed, 26 Jun 1996 18:43:02 +0000
 To: tru64-unix-managers
@@ -3633,6 +3707,7 @@ Details of any problems:
 Comments?
 
 From tru64-unix-managers  Wed Jun 26 18:22:15 1996
+Message-ID: <96076333621589.tru64-unix-managers.marc@archive.invalid>
 From: "Loyd D. Patigayon" <loyd () nangka ! usc ! edu ! ph>
 Date: Wed, 26 Jun 1996 18:22:15 +0000
 To: tru64-unix-managers
@@ -3660,6 +3735,7 @@ Loyd
 :)
 
 From tru64-unix-managers  Wed Jun 26 17:50:09 1996
+Message-ID: <96076333621597.tru64-unix-managers.marc@archive.invalid>
 From: mgaluza () dejarnette ! com (Mike Galuza)
 Date: Wed, 26 Jun 1996 17:50:09 +0000
 To: tru64-unix-managers
@@ -3703,6 +3779,7 @@ Towson, MD 21204                             Fax:   +1(410)583-0696
 ----------------------------------------------------------------------
 
 From tru64-unix-managers  Wed Jun 26 17:09:34 1996
+Message-ID: <96076333621596.tru64-unix-managers.marc@archive.invalid>
 From: Clifford Krieger <ckrieger () psi ! prc ! com>
 Date: Wed, 26 Jun 1996 17:09:34 +0000
 To: tru64-unix-managers
@@ -3754,6 +3831,7 @@ Thanks...of course, will summarize.
 ckrieger@psi.prc.com
 
 From tru64-unix-managers  Wed Jun 26 17:00:05 1996
+Message-ID: <96076333621587.tru64-unix-managers.marc@archive.invalid>
 From: Zhenya Gurvich <gurvich () alphacc ! tau ! ac ! il>
 Date: Wed, 26 Jun 1996 17:00:05 +0000
 To: tru64-unix-managers
@@ -3783,6 +3861,7 @@ Tel Aviv, Israel        !!       http://alphacc.tau.ac.il/~gurvich
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 From tru64-unix-managers  Wed Jun 26 16:47:27 1996
+Message-ID: <96076333621581.tru64-unix-managers.marc@archive.invalid>
 From: Paul Dickison <pauld () mailhost ! clackamas ! cc ! or ! us>
 Date: Wed, 26 Jun 1996 16:47:27 +0000
 To: tru64-unix-managers
@@ -3814,6 +3893,7 @@ Thanks
  My family coat of arms ties in the back. Is this normal? 
 
 From tru64-unix-managers  Wed Jun 26 16:34:56 1996
+Message-ID: <96076333621586.tru64-unix-managers.marc@archive.invalid>
 From: Christophe DIARRA <diarra () ipno ! in2p3 ! fr>
 Date: Wed, 26 Jun 1996 16:34:56 +0000
 To: tru64-unix-managers
@@ -3849,6 +3929,7 @@ E-mail: diarra@ipno.in2p3.fr
 ***
 
 From tru64-unix-managers  Wed Jun 26 16:26:00 1996
+Message-ID: <96076333621594.tru64-unix-managers.marc@archive.invalid>
 From: KPOOTS () gects ! ge ! com (Kent Poots \(416\)491-9318, Systems Support  () SYS$UPDATE:reb
 Date: Wed, 26 Jun 1996 16:26:00 +0000
 To: tru64-unix-managers
@@ -3883,6 +3964,7 @@ Thanks again,
 KP
 
 From tru64-unix-managers  Wed Jun 26 16:25:45 1996
+Message-ID: <96076333621585.tru64-unix-managers.marc@archive.invalid>
 From: 0000-Admin(0000) <root () s1 ! GANet ! NET>
 Date: Wed, 26 Jun 1996 16:25:45 +0000
 To: tru64-unix-managers
@@ -3906,6 +3988,7 @@ type of server.
 Brad Block
 
 From tru64-unix-managers  Wed Jun 26 16:20:35 1996
+Message-ID: <96076333621584.tru64-unix-managers.marc@archive.invalid>
 From: 0000-Admin(0000) <root () s1 ! GANet ! NET>
 Date: Wed, 26 Jun 1996 16:20:35 +0000
 To: tru64-unix-managers
@@ -3923,6 +4006,7 @@ kernel, doconfig -c on your local kernel and voila.
 BRad
 
 From tru64-unix-managers  Wed Jun 26 16:13:32 1996
+Message-ID: <96076333621583.tru64-unix-managers.marc@archive.invalid>
 From: steve timm <timm () charm ! phy ! albany ! edu>
 Date: Wed, 26 Jun 1996 16:13:32 +0000
 To: tru64-unix-managers
@@ -3946,6 +4030,7 @@ you know if all the changes work.
 Steve Timm
 
 From tru64-unix-managers  Wed Jun 26 16:00:47 1996
+Message-ID: <96076333621593.tru64-unix-managers.marc@archive.invalid>
 From: "Dan Lawless" <DAN () coastal ! edu>
 Date: Wed, 26 Jun 1996 16:00:47 +0000
 To: tru64-unix-managers
@@ -3963,6 +4048,7 @@ Dan Lawless
 dan@coastal.edu
 
 From tru64-unix-managers  Wed Jun 26 15:26:26 1996
+Message-ID: <96076333621579.tru64-unix-managers.marc@archive.invalid>
 From: bouchard_l () decus ! fr (Louis Bouchard - Bouygues Telecom)
 Date: Wed, 26 Jun 1996 15:26:26 +0000
 To: tru64-unix-managers
@@ -4007,6 +4093,7 @@ ca recommence, ca me scie.			|	bouchard_l@decusf.fr
 ----------------------------------------------------------------------------
 
 From tru64-unix-managers  Wed Jun 26 15:22:23 1996
+Message-ID: <96076333621580.tru64-unix-managers.marc@archive.invalid>
 From: wkuderka () totaltec ! com (WILLIAM KUDERKA -- TOTAL TEC SYSTEMS, INC ! )
 Date: Wed, 26 Jun 1996 15:22:23 +0000
 To: tru64-unix-managers
@@ -4041,6 +4128,7 @@ information I've seen so far is that swap should be at least 128 MB.
 	wkuderka@totaltec.com
 
 From tru64-unix-managers  Wed Jun 26 14:59:00 1996
+Message-ID: <96076333621591.tru64-unix-managers.marc@archive.invalid>
 From: KPOOTS () gects ! ge ! com ( (Kent Poots \(416\)491-9318, Systems Support  () SYS$UPDATE:r
 Date: Wed, 26 Jun 1996 14:59:00 +0000
 To: tru64-unix-managers
@@ -4058,6 +4146,7 @@ Thanks
 KP
 
 From tru64-unix-managers  Wed Jun 26 14:34:03 1996
+Message-ID: <96076333621578.tru64-unix-managers.marc@archive.invalid>
 From: "Loyd D. Patigayon" <loyd () nangka ! usc ! edu ! ph>
 Date: Wed, 26 Jun 1996 14:34:03 +0000
 To: tru64-unix-managers
@@ -4088,6 +4177,7 @@ Bonn
 :)
 
 From tru64-unix-managers  Wed Jun 26 14:27:14 1996
+Message-ID: <96076333621577.tru64-unix-managers.marc@archive.invalid>
 From: <stroili () padova ! infn ! it> (Roberto Stroili)
 Date: Wed, 26 Jun 1996 14:27:14 +0000
 To: tru64-unix-managers
@@ -4103,6 +4193,7 @@ Is AFS 3.4a (or some other version) working with DU 4.0?
 				Roberto
 
 From tru64-unix-managers  Wed Jun 26 14:22:54 1996
+Message-ID: <96076333621576.tru64-unix-managers.marc@archive.invalid>
 From: steve timm <timm () charm ! phy ! albany ! edu>
 Date: Wed, 26 Jun 1996 14:22:54 +0000
 To: tru64-unix-managers
@@ -4116,6 +4207,7 @@ make such a change, under DU 3.2c?
 Steve Timm
 
 From tru64-unix-managers  Wed Jun 26 13:59:40 1996
+Message-ID: <96076333621575.tru64-unix-managers.marc@archive.invalid>
 From: Guy Dallaire <dallaire () megatoon ! com>
 Date: Wed, 26 Jun 1996 13:59:40 +0000
 To: tru64-unix-managers
@@ -4144,6 +4236,7 @@ would be EXPORTING a file system.
                                 THANKS !
 
 From tru64-unix-managers  Wed Jun 26 13:46:33 1996
+Message-ID: <96076333621573.tru64-unix-managers.marc@archive.invalid>
 From: Guy Dallaire <dallaire () megatoon ! com>
 Date: Wed, 26 Jun 1996 13:46:33 +0000
 To: tru64-unix-managers
@@ -4173,6 +4266,7 @@ script (Actually, someone even submitted his own script ;-))
 PS.: By the way, does Digital Unix 4.0 address that "feature" ?
 
 From tru64-unix-managers  Wed Jun 26 13:45:12 1996
+Message-ID: <96076333621574.tru64-unix-managers.marc@archive.invalid>
 From: Hellebo Knut <Knut.Hellebo () nho ! hydro ! com>
 Date: Wed, 26 Jun 1996 13:45:12 +0000
 To: tru64-unix-managers
@@ -4196,6 +4290,7 @@ them are known to work and which do not ?
       ******************************************************************
 
 From tru64-unix-managers  Wed Jun 26 13:00:39 1996
+Message-ID: <96076333621571.tru64-unix-managers.marc@archive.invalid>
 From: Hellebo Knut <Knut.Hellebo () nho ! hydro ! com>
 Date: Wed, 26 Jun 1996 13:00:39 +0000
 To: tru64-unix-managers
@@ -4232,6 +4327,7 @@ variables ?
       ******************************************************************
 
 From tru64-unix-managers  Wed Jun 26 12:37:11 1996
+Message-ID: <96076333621570.tru64-unix-managers.marc@archive.invalid>
 From: Christophe Wolfhugel <wolf () pasteur ! fr>
 Date: Wed, 26 Jun 1996 12:37:11 +0000
 To: tru64-unix-managers
@@ -4301,6 +4397,7 @@ Christophe Wolfhugel  -+- SIS, Institut Pasteur, Paris
 Boulot : wolf@pasteur.fr,  $HOME : wolf@schnok.fr.net
 
 From tru64-unix-managers  Wed Jun 26 12:23:44 1996
+Message-ID: <96076333621607.tru64-unix-managers.marc@archive.invalid>
 From: Magali.Bernard () univ-st-etienne ! fr (Magali BERNARD)
 Date: Wed, 26 Jun 1996 12:23:44 +0000
 To: tru64-unix-managers
@@ -4340,6 +4437,7 @@ CRITeR - 23 rue du Dr Paul Michelon
 Tel: 77.48.50.62
 
 From tru64-unix-managers  Wed Jun 26 12:04:18 1996
+Message-ID: <96076333621567.tru64-unix-managers.marc@archive.invalid>
 From: Isaac Oribioye <I.O.Oribioye () herts ! ac ! uk>
 Date: Wed, 26 Jun 1996 12:04:18 +0000
 To: tru64-unix-managers
@@ -4375,6 +4473,7 @@ Isaac Oribioye
 manxioa@herts.ac.uk
 
 From tru64-unix-managers  Wed Jun 26 11:36:55 1996
+Message-ID: <96076333621569.tru64-unix-managers.marc@archive.invalid>
 From: wander <wander () cptec ! inpe ! br>
 Date: Wed, 26 Jun 1996 11:36:55 +0000
 To: tru64-unix-managers
@@ -4402,6 +4501,7 @@ Wander
 == My opinions do not necessarily reflect those of my employer ==
 
 From tru64-unix-managers  Wed Jun 26 11:20:44 1996
+Message-ID: <96076333621568.tru64-unix-managers.marc@archive.invalid>
 From: "S.Barbaresi" <s.barbaresi () bangor ! ac ! uk>
 Date: Wed, 26 Jun 1996 11:20:44 +0000
 To: tru64-unix-managers
@@ -4441,6 +4541,7 @@ root
 uucp
 
 From tru64-unix-managers  Wed Jun 26 09:50:27 1996
+Message-ID: <96076333621582.tru64-unix-managers.marc@archive.invalid>
 From: Barb Baker <baker.barb () tchden ! org>
 Date: Wed, 26 Jun 1996 09:50:27 +0000
 To: tru64-unix-managers
@@ -4723,6 +4824,7 @@ Denver, Colorado		Email: baker.barb@tchden.org
 ---------------------------------------------------------------------------
 
 From tru64-unix-managers  Wed Jun 26 09:12:39 1996
+Message-ID: <96076333621565.tru64-unix-managers.marc@archive.invalid>
 From: Manfred Korn <korn () kph ! uni-mainz ! de>
 Date: Wed, 26 Jun 1996 09:12:39 +0000
 To: tru64-unix-managers
@@ -4761,6 +4863,7 @@ D-55099 Mainz
 email korn@kph.uni-mainz.de
 
 From tru64-unix-managers  Wed Jun 26 09:06:00 1996
+Message-ID: <96076333621572.tru64-unix-managers.marc@archive.invalid>
 From: "King, Arron" <KINGA () msmail ! odc ! edu>
 Date: Wed, 26 Jun 1996 09:06:00 +0000
 To: tru64-unix-managers
@@ -4837,6 +4940,7 @@ Ohio Dominican College
 kinga@odc.edu
 
 From tru64-unix-managers  Wed Jun 26 07:20:32 1996
+Message-ID: <96076333621564.tru64-unix-managers.marc@archive.invalid>
 From: Murat Balci <balci () bornova ! ege ! edu ! tr>
 Date: Wed, 26 Jun 1996 07:20:32 +0000
 To: tru64-unix-managers
@@ -4868,6 +4972,7 @@ s-mail : Ege Universitesi B.A.U.M - Bornova, IZMIR, TURKIYE.
 e-mail : balci@bornova.ege.edu.tr   Phone :+(90)(232)3881080-253
 
 From tru64-unix-managers  Wed Jun 26 06:46:57 1996
+Message-ID: <96076333621563.tru64-unix-managers.marc@archive.invalid>
 From: Roger Joss <giarjo () gia ! ch>
 Date: Wed, 26 Jun 1996 06:46:57 +0000
 To: tru64-unix-managers
@@ -4899,6 +5004,7 @@ Thanks in advance
 Roger
 
 From tru64-unix-managers  Wed Jun 26 03:15:38 1996
+Message-ID: <96076333621562.tru64-unix-managers.marc@archive.invalid>
 From: John <john () mail ! terran-int ! com>
 Date: Wed, 26 Jun 1996 03:15:38 +0000
 To: tru64-unix-managers
@@ -4923,6 +5029,7 @@ John
 Terran Interactive
 
 From tru64-unix-managers  Wed Jun 26 02:15:44 1996
+Message-ID: <96076333621561.tru64-unix-managers.marc@archive.invalid>
 From: mortimer () physics ! uq ! oz ! au
 Date: Wed, 26 Jun 1996 02:15:44 +0000
 To: tru64-unix-managers
@@ -5039,6 +5146,7 @@ Disclaimer: Any opinions expressed are my own and do not represent those
             of the University of Queensland or the Department of Physics.
 
 From tru64-unix-managers  Tue Jun 25 19:22:25 1996
+Message-ID: <96076333621560.tru64-unix-managers.marc@archive.invalid>
 From: 0000-Admin(0000) <root () s1 ! GANet ! NET>
 Date: Tue, 25 Jun 1996 19:22:25 +0000
 To: tru64-unix-managers
@@ -5055,6 +5163,7 @@ controller to enable options for.
 Brad Block
 
 From tru64-unix-managers  Tue Jun 25 19:12:53 1996
+Message-ID: <96076333621559.tru64-unix-managers.marc@archive.invalid>
 From: Scooter Morris <scooter () gene ! COM>
 Date: Tue, 25 Jun 1996 19:12:53 +0000
 To: tru64-unix-managers
@@ -5077,6 +5186,7 @@ Thanks!
 -- scooter
 
 From tru64-unix-managers  Tue Jun 25 18:25:00 1996
+Message-ID: <96076333621555.tru64-unix-managers.marc@archive.invalid>
 From: "Bivins, Jeff" <BIVINS () nebeng ! otis ! utc ! com>
 Date: Tue, 25 Jun 1996 18:25:00 +0000
 To: tru64-unix-managers
@@ -5110,6 +5220,7 @@ Phone (812) 331-5911
 email bivins@nebeng.otis.utc.com
 
 From tru64-unix-managers  Tue Jun 25 18:00:43 1996
+Message-ID: <96076333621558.tru64-unix-managers.marc@archive.invalid>
 From: nam () sharpwa ! com
 Date: Tue, 25 Jun 1996 18:00:43 +0000
 To: tru64-unix-managers
@@ -5295,6 +5406,7 @@ W. Hahling - Digital Equipment Corp. - Townsville/Australia
 *****************************************************************************8
 
 From tru64-unix-managers  Tue Jun 25 17:27:45 1996
+Message-ID: <96076333621557.tru64-unix-managers.marc@archive.invalid>
 From: "Marcelo Cuervo B. Administrador de POLLUX." <mcuervo () pollux ! javeriana ! edu ! co>
 Date: Tue, 25 Jun 1996 17:27:45 +0000
 To: tru64-unix-managers
@@ -5345,6 +5457,7 @@ Santafe de Bogota, Colombia.
 mcuervo@pollux.javeriana.edu.co
 
 From tru64-unix-managers  Tue Jun 25 14:53:18 1996
+Message-ID: <96076333621554.tru64-unix-managers.marc@archive.invalid>
 From: Mike Grau <mikeg () wildcat ! kcc ! state ! ks ! us>
 Date: Tue, 25 Jun 1996 14:53:18 +0000
 To: tru64-unix-managers
@@ -5394,6 +5507,7 @@ End of problem.
 ---------------------------------------------------------------------
 
 From tru64-unix-managers  Tue Jun 25 14:34:05 1996
+Message-ID: <96076333621553.tru64-unix-managers.marc@archive.invalid>
 From: Guy Dallaire <dallaire () megatoon ! com>
 Date: Tue, 25 Jun 1996 14:34:05 +0000
 To: tru64-unix-managers
@@ -5418,6 +5532,7 @@ monitor to work on a DecTerm ?
                                                 TIA
 
 From tru64-unix-managers  Tue Jun 25 14:28:32 1996
+Message-ID: <96076333621552.tru64-unix-managers.marc@archive.invalid>
 From: Guy Dallaire <dallaire () megatoon ! com>
 Date: Tue, 25 Jun 1996 14:28:32 +0000
 To: tru64-unix-managers
@@ -5436,6 +5551,7 @@ Is there a way to have a "safer" shutdown ?
                                         TIA
 
 From tru64-unix-managers  Tue Jun 25 13:47:42 1996
+Message-ID: <96076333621551.tru64-unix-managers.marc@archive.invalid>
 From: Ulrike Hanslik-Landry <uhanslik () eagle ! auc ! laurentian ! ca>
 Date: Tue, 25 Jun 1996 13:47:42 +0000
 To: tru64-unix-managers
@@ -5476,6 +5592,7 @@ message into the freenet Pine.
 You must do what you think you cannot do.   Eleanor Roosevelt.
 
 From tru64-unix-managers  Tue Jun 25 13:33:16 1996
+Message-ID: <96076333621550.tru64-unix-managers.marc@archive.invalid>
 From: "Andrew C. Saylor" <asaylor () alpha ! comsource ! net>
 Date: Tue, 25 Jun 1996 13:33:16 +0000
 To: tru64-unix-managers
@@ -5524,6 +5641,7 @@ Thanks to everyone.  I will Summarize.
 |0|-------------------------------------------------------------------|0|
 
 From tru64-unix-managers  Tue Jun 25 13:23:25 1996
+Message-ID: <96076333621548.tru64-unix-managers.marc@archive.invalid>
 From: Justin Richardson <justin.richardson () citicorp ! com>
 Date: Tue, 25 Jun 1996 13:23:25 +0000
 To: tru64-unix-managers
@@ -5555,6 +5673,7 @@ Thanks in advance,
 Justin
 
 From tru64-unix-managers  Tue Jun 25 13:03:16 1996
+Message-ID: <96076333621549.tru64-unix-managers.marc@archive.invalid>
 From: UFPEL - CPMET <ufpelrm () eu ! ansp ! br>
 Date: Tue, 25 Jun 1996 13:03:16 +0000
 To: tru64-unix-managers
@@ -5597,6 +5716,7 @@ Universidade Federal de Pelotas - Centro de Pesquisas Meteorologicas
 Pelotas, RS, Brasil - e-mail: ufpelrm@eu.ansp.br
 
 From tru64-unix-managers  Tue Jun 25 12:05:54 1996
+Message-ID: <96076333621556.tru64-unix-managers.marc@archive.invalid>
 From: mgaluza () dejarnette ! com (Mike Galuza)
 Date: Tue, 25 Jun 1996 12:05:54 +0000
 To: tru64-unix-managers
@@ -5642,6 +5762,7 @@ Towson, MD 21204                             Fax:   +1(410)583-0696
 ----------------------------------------------------------------------
 
 From tru64-unix-managers  Tue Jun 25 07:55:18 1996
+Message-ID: <96076333621546.tru64-unix-managers.marc@archive.invalid>
 From: bjw () anpnt22 ! anp ! ansto ! gov ! au (WHITTAKER, Bruce J)
 Date: Tue, 25 Jun 1996 07:55:18 +0000
 To: tru64-unix-managers
@@ -5706,6 +5827,7 @@ licence (I consider it prohibitively expensive here in Australia), and so
 >Bruce Whittaker
 
 From tru64-unix-managers  Tue Jun 25 06:44:36 1996
+Message-ID: <96076333621544.tru64-unix-managers.marc@archive.invalid>
 From: Harald Lundberg <hl () tekla ! fi>
 Date: Tue, 25 Jun 1996 06:44:36 +0000
 To: tru64-unix-managers
@@ -5775,6 +5897,7 @@ Harald Lundberg <hl@tekla.fi>;Tekla Oy,Koronakatu 1,FIN-02210,ESPOO,FINLAND
 tel +358-{0-8879449work,0-8039489fax,0-8026752,11-2418013res,50-5578303mob)
 
 From tru64-unix-managers  Tue Jun 25 03:04:00 1996
+Message-ID: <96076333621545.tru64-unix-managers.marc@archive.invalid>
 From: Surash Natarajan <SURASH () omc ! otis ! utc ! com>
 Date: Tue, 25 Jun 1996 03:04:00 +0000
 To: tru64-unix-managers
@@ -5923,6 +6046,7 @@ I
 >>surash@omc.otis.utc.com
 
 From tru64-unix-managers  Mon Jun 24 23:55:38 1996
+Message-ID: <96076333621530.tru64-unix-managers.marc@archive.invalid>
 From: Bigatton Elisabetta <bigatton () tolomeo ! it>
 Date: Mon, 24 Jun 1996 23:55:38 +0000
 To: tru64-unix-managers
@@ -5950,6 +6074,7 @@ Tel:  +39 434 560400
 Fax:  +39 434 560383
 
 From tru64-unix-managers  Mon Jun 24 23:25:13 1996
+Message-ID: <96076333621542.tru64-unix-managers.marc@archive.invalid>
 From: mortimer () physics ! uq ! oz ! au
 Date: Mon, 24 Jun 1996 23:25:13 +0000
 To: tru64-unix-managers
@@ -6000,6 +6125,7 @@ Disclaimer: Any opinions expressed are my own and do not represent those
             of the University of Queensland or the Department of Physics.
 
 From tru64-unix-managers  Mon Jun 24 22:59:29 1996
+Message-ID: <96076333621541.tru64-unix-managers.marc@archive.invalid>
 From: wolinski () umaxp4 ! physics ! lsa ! umich ! edu
 Date: Mon, 24 Jun 1996 22:59:29 +0000
 To: tru64-unix-managers
@@ -6024,6 +6150,7 @@ someday, Digital extended the update installation procedure to include DMS.
 	 University of Michigan High Energy Physics
 
 From tru64-unix-managers  Mon Jun 24 21:20:00 1996
+Message-ID: <96076333621543.tru64-unix-managers.marc@archive.invalid>
 From: "Bob.Capps" <Bob.Capps () pscmail ! ps ! net>
 Date: Mon, 24 Jun 1996 21:20:00 +0000
 To: tru64-unix-managers
@@ -6040,6 +6167,7 @@ Bob Capps
 bob.capps@ps.net
 
 From tru64-unix-managers  Mon Jun 24 21:19:29 1996
+Message-ID: <96076333621540.tru64-unix-managers.marc@archive.invalid>
 From: "Dr. Tom Blinn, 603-881-0646" <tpb () zk3 ! dec ! com>
 Date: Mon, 24 Jun 1996 21:19:29 +0000
 To: tru64-unix-managers
@@ -6085,6 +6213,7 @@ Tom
  
 
 From tru64-unix-managers  Mon Jun 24 20:02:19 1996
+Message-ID: <96076333621539.tru64-unix-managers.marc@archive.invalid>
 From: Mike Grau <mikeg () wildcat ! kcc ! state ! ks ! us>
 Date: Mon, 24 Jun 1996 20:02:19 +0000
 To: tru64-unix-managers
@@ -6145,6 +6274,7 @@ question is vague - any help would be greatly appreciated.
 ---------------------------------------------------------------------
 
 From tru64-unix-managers  Mon Jun 24 18:37:43 1996
+Message-ID: <96076333621538.tru64-unix-managers.marc@archive.invalid>
 From: UFPEL - CPMET <ufpelrm () eu ! ansp ! br>
 Date: Mon, 24 Jun 1996 18:37:43 +0000
 To: tru64-unix-managers
@@ -6309,6 +6439,7 @@ Universidade Federal de Pelotas - Centro de Pesquisas Meteorologicas
 Pelotas, RS, Brasil - e-mail: ufpelrm@eu.ansp.br
 
 From tru64-unix-managers  Mon Jun 24 18:11:22 1996
+Message-ID: <96076333621537.tru64-unix-managers.marc@archive.invalid>
 From: Chris ruffieux <ruffieux () infi ! net>
 Date: Mon, 24 Jun 1996 18:11:22 +0000
 To: tru64-unix-managers
@@ -6332,6 +6463,7 @@ X-MARC-Message: https://marc.info/?l=tru64-unix-managers&m=96076333621537
     chris
 
 From tru64-unix-managers  Mon Jun 24 16:43:39 1996
+Message-ID: <96076333621535.tru64-unix-managers.marc@archive.invalid>
 From: nam () sharpwa ! com
 Date: Mon, 24 Jun 1996 16:43:39 +0000
 To: tru64-unix-managers
@@ -6347,6 +6479,7 @@ Nick
 marcelja@sharpwa.com
 
 From tru64-unix-managers  Mon Jun 24 15:57:04 1996
+Message-ID: <96076333621534.tru64-unix-managers.marc@archive.invalid>
 From: James Anderson <anderson () ocaxp1 ! cc ! oberlin ! edu>
 Date: Mon, 24 Jun 1996 15:57:04 +0000
 To: tru64-unix-managers
@@ -6379,6 +6512,7 @@ Jim
 ps - I was reminded to make sure I do the firmware upgrade!
 
 From tru64-unix-managers  Mon Jun 24 15:07:52 1996
+Message-ID: <96076333621531.tru64-unix-managers.marc@archive.invalid>
 From: behrooz () rudolf ! nscl ! msu ! edu (Kevin Behrooz)
 Date: Mon, 24 Jun 1996 15:07:52 +0000
 To: tru64-unix-managers
@@ -6414,6 +6548,7 @@ ghostview).
       Kevin Behrooz
 
 From tru64-unix-managers  Mon Jun 24 14:51:43 1996
+Message-ID: <96076333621532.tru64-unix-managers.marc@archive.invalid>
 From: Han.Weegink () cmg ! nl (Han Weegink)
 Date: Mon, 24 Jun 1996 14:51:43 +0000
 To: tru64-unix-managers
@@ -6445,6 +6580,7 @@ The Netherlands
 __________________________________________________________________
 
 From tru64-unix-managers  Mon Jun 24 14:49:47 1996
+Message-ID: <96076333621529.tru64-unix-managers.marc@archive.invalid>
 From: Jody Housman <jhousman () emerald ! tufts ! edu>
 Date: Mon, 24 Jun 1996 14:49:47 +0000
 To: tru64-unix-managers
@@ -6484,6 +6620,7 @@ Does anybody have any experience/ideas on what the problem may be?
 ***************************************************************************
 
 From tru64-unix-managers  Mon Jun 24 13:40:08 1996
+Message-ID: <96076333621528.tru64-unix-managers.marc@archive.invalid>
 From: guilleme () math ! univ-nantes ! fr (Jean-Pol Guillement)
 Date: Mon, 24 Jun 1996 13:40:08 +0000
 To: tru64-unix-managers
@@ -6503,6 +6640,7 @@ J.-P. Guillement
 guillement@math.univ-nantes.fr 
 
 From tru64-unix-managers  Mon Jun 24 11:45:07 1996
+Message-ID: <96076333621536.tru64-unix-managers.marc@archive.invalid>
 From: rioux () ip6480nl ! ce ! utexas ! edu (Tom Rioux)
 Date: Mon, 24 Jun 1996 11:45:07 +0000
 To: tru64-unix-managers
@@ -6558,6 +6696,7 @@ Austin, Texas  78712
 rioux@mail.utexas.edu
 
 From tru64-unix-managers  Mon Jun 24 11:17:03 1996
+Message-ID: <96076333621533.tru64-unix-managers.marc@archive.invalid>
 From: mgaluza () dejarnette ! com (Mike Galuza)
 Date: Mon, 24 Jun 1996 11:17:03 +0000
 To: tru64-unix-managers
@@ -6592,6 +6731,7 @@ Towson, MD 21204                             Fax:   +1(410)583-0696
 ----------------------------------------------------------------------
 
 From tru64-unix-managers  Mon Jun 24 10:05:15 1996
+Message-ID: <96076333621527.tru64-unix-managers.marc@archive.invalid>
 From: Pete Hendry <pgh () cs ! strath ! ac ! uk>
 Date: Mon, 24 Jun 1996 10:05:15 +0000
 To: tru64-unix-managers
@@ -6620,6 +6760,7 @@ Pete
 UNIX and Networking Consultant
 
 From tru64-unix-managers  Mon Jun 24 09:25:24 1996
+Message-ID: <96076333621526.tru64-unix-managers.marc@archive.invalid>
 From: Harald Lundberg <hl () tekla ! fi>
 Date: Mon, 24 Jun 1996 09:25:24 +0000
 To: tru64-unix-managers
@@ -6676,6 +6817,7 @@ Harald Lundberg <hl@tekla.fi>;Tekla Oy,Koronakatu 1,FIN-02210,ESPOO,FINLAND
 tel +358-{0-8879449work,0-8039489fax,0-8026752,11-2418013res,50-5578303mob)
 
 From tru64-unix-managers  Mon Jun 24 09:15:52 1996
+Message-ID: <96076333621525.tru64-unix-managers.marc@archive.invalid>
 From: Victor Barashco <victor () dbserv ! pnpi ! spb ! ru>
 Date: Mon, 24 Jun 1996 09:15:52 +0000
 To: tru64-unix-managers
@@ -6766,6 +6908,7 @@ Phone :   +7-812-71-469-12
 -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
 
 From tru64-unix-managers  Mon Jun 24 09:07:42 1996
+Message-ID: <96076333621547.tru64-unix-managers.marc@archive.invalid>
 From: Jean-Loup.Risler () genetique ! uvsq ! fr (Jean-Loup Risler)
 Date: Mon, 24 Jun 1996 09:07:42 +0000
 To: tru64-unix-managers
@@ -6807,6 +6950,7 @@ Jean-Loup
 ---------------------------------------------------------------------
 
 From tru64-unix-managers  Mon Jun 24 08:12:29 1996
+Message-ID: <96076333621524.tru64-unix-managers.marc@archive.invalid>
 From: provost () iap ! fr
 Date: Mon, 24 Jun 1996 08:12:29 +0000
 To: tru64-unix-managers
@@ -6844,6 +6988,7 @@ C.N.R.S. / Institut d'Astrophysique de Paris
 e-mail : provost@iap.fr    / Tel : (+33) 1 44-32-81-14
 
 From tru64-unix-managers  Mon Jun 24 06:53:59 1996
+Message-ID: <96076333621523.tru64-unix-managers.marc@archive.invalid>
 From: Dexel - Durban <dexel-db () iafrica ! com>
 Date: Mon, 24 Jun 1996 06:53:59 +0000
 To: tru64-unix-managers
@@ -6874,6 +7019,7 @@ email : carl@dexel.co.za      	| Fax : 27 31 2660340		|
 ----------------------------------------------------------------
 
 From tru64-unix-managers  Mon Jun 24 03:25:17 1996
+Message-ID: <96076333621522.tru64-unix-managers.marc@archive.invalid>
 From: bjw () anpnt22 ! anp ! ansto ! gov ! au (WHITTAKER, Bruce J)
 Date: Mon, 24 Jun 1996 03:25:17 +0000
 To: tru64-unix-managers
@@ -6905,6 +7051,7 @@ Thanks in advance,
 Bruce Whittaker
 
 From tru64-unix-managers  Sun Jun 23 04:13:55 1996
+Message-ID: <96076333621521.tru64-unix-managers.marc@archive.invalid>
 From: Aaron Manzano <amanzano () trinidad ! net>
 Date: Sun, 23 Jun 1996 04:13:55 +0000
 To: tru64-unix-managers
@@ -6933,6 +7080,7 @@ p.s. Are any of you guys running Progress databases and sorry I cannot =
 check the archives for the above, my link is way to slow.
 
 From tru64-unix-managers  Sun Jun 23 02:56:34 1996
+Message-ID: <96076333621520.tru64-unix-managers.marc@archive.invalid>
 From: holtzman () x ! media ! mit ! edu
 Date: Sun, 23 Jun 1996 02:56:34 +0000
 To: tru64-unix-managers
@@ -6979,6 +7127,7 @@ Thanks,
 -Henry
 
 From tru64-unix-managers  Sat Jun 22 11:49:43 1996
+Message-ID: <96076333621518.tru64-unix-managers.marc@archive.invalid>
 From: Christophe Wolfhugel <wolf () pasteur ! fr>
 Date: Sat, 22 Jun 1996 11:49:43 +0000
 To: tru64-unix-managers
@@ -7024,6 +7173,7 @@ Christophe Wolfhugel  -+- SIS, Institut Pasteur, Paris
 Boulot : wolf@pasteur.fr,  $HOME : wolf@schnok.fr.net
 
 From tru64-unix-managers  Sat Jun 22 11:08:41 1996
+Message-ID: <96076333621517.tru64-unix-managers.marc@archive.invalid>
 From: John Schaeffer <jsch () conncoll ! edu>
 Date: Sat, 22 Jun 1996 11:08:41 +0000
 To: tru64-unix-managers
@@ -7067,6 +7217,7 @@ Email: jsch@conncoll.edu              |        270 Mohegan Ave.
 Work: (860)439-2340                   |    New London, CT 06320-4196
 
 From tru64-unix-managers  Sat Jun 22 10:09:07 1996
+Message-ID: <96076333621519.tru64-unix-managers.marc@archive.invalid>
 From: Tim Minton <tminton () GCPL ! LIB ! OH ! US>
 Date: Sat, 22 Jun 1996 10:09:07 +0000
 To: tru64-unix-managers
@@ -7216,6 +7367,7 @@ ADDITIONAL SENSE
 0030:   7E250000  00005E3C  00000000  00000000        *..%~<^..........*
 
 From tru64-unix-managers  Sat Jun 22 06:51:10 1996
+Message-ID: <96076333621516.tru64-unix-managers.marc@archive.invalid>
 From: nvbr () iitk ! ernet ! in
 Date: Sat, 22 Jun 1996 06:51:10 +0000
 To: tru64-unix-managers
@@ -7267,6 +7419,7 @@ IIT
 Kanpur
 
 From tru64-unix-managers  Sat Jun 22 03:13:59 1996
+Message-ID: <96076333621515.tru64-unix-managers.marc@archive.invalid>
 From: Javier Aida <jaida () gmd ! com ! pe>
 Date: Sat, 22 Jun 1996 03:13:59 +0000
 To: tru64-unix-managers
@@ -7305,6 +7458,7 @@ Any clues greatly appreciated.
 TIA
 
 From tru64-unix-managers  Fri Jun 21 19:49:54 1996
+Message-ID: <96076333621514.tru64-unix-managers.marc@archive.invalid>
 From: Craig Rodrigues <craig () cyberplex ! com>
 Date: Fri, 21 Jun 1996 19:49:54 +0000
 To: tru64-unix-managers
@@ -7358,6 +7512,7 @@ Application Programmer              24 Duncan St., Suite 300
 craig@cyberplex.com                 (416) 597-8889(voice)  (416)597-2345(fax)
 
 From tru64-unix-managers  Fri Jun 21 18:13:40 1996
+Message-ID: <96076333621511.tru64-unix-managers.marc@archive.invalid>
 From: James Anderson <anderson () ocaxp1 ! cc ! oberlin ! edu>
 Date: Fri, 21 Jun 1996 18:13:40 +0000
 To: tru64-unix-managers
@@ -7382,6 +7537,7 @@ Oberlin, OH 44074
 _______________________________________________________________________________
 
 From tru64-unix-managers  Fri Jun 21 18:02:59 1996
+Message-ID: <96076333621512.tru64-unix-managers.marc@archive.invalid>
 From: Mandell Degerness of ITSD 389-3539 <MDEGERNESS () galaxy ! gov ! bc ! ca>
 Date: Fri, 21 Jun 1996 18:02:59 +0000
 To: tru64-unix-managers
@@ -7435,6 +7591,7 @@ X-MARC-Message: https://marc.info/?l=tru64-unix-managers&m=96076333621512
     (mdegerness@galaxy.gov.bc.ca)
 
 From tru64-unix-managers  Fri Jun 21 17:59:21 1996
+Message-ID: <96076333621510.tru64-unix-managers.marc@archive.invalid>
 From: "Cenon B.C. Marana Jr." <bonn () durian ! usc ! edu ! ph>
 Date: Fri, 21 Jun 1996 17:59:21 +0000
 To: tru64-unix-managers
@@ -7452,6 +7609,7 @@ Bonn
 :)
 
 From tru64-unix-managers  Fri Jun 21 17:51:18 1996
+Message-ID: <96076333621509.tru64-unix-managers.marc@archive.invalid>
 From: "Cenon B.C. Marana Jr." <bonn () durian ! usc ! edu ! ph>
 Date: Fri, 21 Jun 1996 17:51:18 +0000
 To: tru64-unix-managers
@@ -7539,6 +7697,7 @@ Bonn
 :)
 
 From tru64-unix-managers  Fri Jun 21 17:44:18 1996
+Message-ID: <96076333621508.tru64-unix-managers.marc@archive.invalid>
 From: "Cenon B.C. Marana Jr." <bonn () durian ! usc ! edu ! ph>
 Date: Fri, 21 Jun 1996 17:44:18 +0000
 To: tru64-unix-managers
@@ -7606,6 +7765,7 @@ Bonn
 :)
 
 From tru64-unix-managers  Fri Jun 21 17:35:34 1996
+Message-ID: <96076333621507.tru64-unix-managers.marc@archive.invalid>
 From: "Cenon B.C. Marana Jr." <bonn () durian ! usc ! edu ! ph>
 Date: Fri, 21 Jun 1996 17:35:34 +0000
 To: tru64-unix-managers
@@ -7734,6 +7894,7 @@ Bonn
 :)
 
 From tru64-unix-managers  Fri Jun 21 17:23:54 1996
+Message-ID: <96076333621506.tru64-unix-managers.marc@archive.invalid>
 From: "Cenon B.C. Marana Jr." <bonn () durian ! usc ! edu ! ph>
 Date: Fri, 21 Jun 1996 17:23:54 +0000
 To: tru64-unix-managers
@@ -7786,6 +7947,7 @@ Bonn
 :)
 
 From tru64-unix-managers  Fri Jun 21 15:55:16 1996
+Message-ID: <96076333621513.tru64-unix-managers.marc@archive.invalid>
 From: "Geert.VAN DEN EEDE" () SCIC ! cec ! be
 Date: Fri, 21 Jun 1996 15:55:16 +0000
 To: tru64-unix-managers
@@ -7808,6 +7970,7 @@ Brussels - Belgium
 e-mail: "geert.van den eede"@scic.cec.be
 
 From tru64-unix-managers  Fri Jun 21 15:32:07 1996
+Message-ID: <96076333621505.tru64-unix-managers.marc@archive.invalid>
 From: Todd Acheson <acheson () oak ! cats ! ohiou ! edu>
 Date: Fri, 21 Jun 1996 15:32:07 +0000
 To: tru64-unix-managers
@@ -7829,6 +7992,7 @@ Ohio University
 614-593-0034
 
 From tru64-unix-managers  Fri Jun 21 15:30:45 1996
+Message-ID: <96076333621496.tru64-unix-managers.marc@archive.invalid>
 From: mark_eddy () internet ! bunge ! com ! au
 Date: Fri, 21 Jun 1996 15:30:45 +0000
 To: tru64-unix-managers
@@ -7886,6 +8050,7 @@ Does anybody know why the cd won't mount?
 +==================================================================+
 
 From tru64-unix-managers  Fri Jun 21 13:28:05 1996
+Message-ID: <96076333621502.tru64-unix-managers.marc@archive.invalid>
 From: Paul Key <p.g.key () bham ! ac ! uk>
 Date: Fri, 21 Jun 1996 13:28:05 +0000
 To: tru64-unix-managers
@@ -7967,6 +8132,7 @@ _____________________________________________________________________
 ______________________________________________________________________ 
 
 From tru64-unix-managers  Fri Jun 21 13:00:36 1996
+Message-ID: <96076333621504.tru64-unix-managers.marc@archive.invalid>
 From: Murat Balci <balci () bornova ! ege ! edu ! tr>
 Date: Fri, 21 Jun 1996 13:00:36 +0000
 To: tru64-unix-managers
@@ -7995,6 +8161,7 @@ s-mail : Ege Universitesi B.A.U.M - Bornova, IZMIR, TURKIYE.
 e-mail : balci@bornova.ege.edu.tr   Phone :+(90)(232)3881080-253
 
 From tru64-unix-managers  Fri Jun 21 10:44:26 1996
+Message-ID: <96076333621500.tru64-unix-managers.marc@archive.invalid>
 From: bernards () ecn ! nl (Marcel A !  Bernards)
 Date: Fri, 21 Jun 1996 10:44:26 +0000
 To: tru64-unix-managers
@@ -8027,6 +8194,7 @@ E-Mail: Bernards@ECN.NL, SnailMail: P.O. Box 1, 1755 ZG Petten
 SCREAMNet : AAAAAARGHH!HUH?? : Disclaimer: "The AntiChrist is the Internet !" 
 
 From tru64-unix-managers  Fri Jun 21 10:35:35 1996
+Message-ID: <96076333621498.tru64-unix-managers.marc@archive.invalid>
 From: md () adv ! sbc ! sony ! co ! jp (Mark Dudley)
 Date: Fri, 21 Jun 1996 10:35:35 +0000
 To: tru64-unix-managers
@@ -8042,6 +8210,7 @@ would still have to talk to the rest of the network because our servers tend to 
 Mark Dudley
 
 From tru64-unix-managers  Fri Jun 21 09:44:49 1996
+Message-ID: <96076333621503.tru64-unix-managers.marc@archive.invalid>
 From: "Dan Lawless" <DAN () coastal ! edu>
 Date: Fri, 21 Jun 1996 09:44:49 +0000
 To: tru64-unix-managers
@@ -8062,6 +8231,7 @@ Dan Lawless
 dan@coastal.edu
 
 From tru64-unix-managers  Fri Jun 21 09:42:33 1996
+Message-ID: <96076333621499.tru64-unix-managers.marc@archive.invalid>
 From: Robert Beazley <beazley () ix ! netcom ! com>
 Date: Fri, 21 Jun 1996 09:42:33 +0000
 To: tru64-unix-managers
@@ -8081,6 +8251,7 @@ Regards,
 Robert Beazley
 
 From tru64-unix-managers  Fri Jun 21 09:07:01 1996
+Message-ID: <96076333621494.tru64-unix-managers.marc@archive.invalid>
 From: "Alan Ford" <a.ford () grafton ! northpower ! nsw ! gov ! au>
 Date: Fri, 21 Jun 1996 09:07:01 +0000
 To: tru64-unix-managers
@@ -8119,6 +8290,7 @@ Alf       /\ |||| /\
                 
 
 From tru64-unix-managers  Fri Jun 21 07:33:29 1996
+Message-ID: <96076333621497.tru64-unix-managers.marc@archive.invalid>
 From: Tonny Madsen <Tonny.Madsen () netman ! dk>
 Date: Fri, 21 Jun 1996 07:33:29 +0000
 To: tru64-unix-managers
@@ -8139,6 +8311,7 @@ E-mail: Tonny.Madsen@netman.dk
 Telephone: +45 39 66 40 20 Fax: +45 39 66 06 75
 
 From tru64-unix-managers  Fri Jun 21 04:17:46 1996
+Message-ID: <96076333621495.tru64-unix-managers.marc@archive.invalid>
 From: vitus () usa ! pipeline ! com (vitus)
 Date: Fri, 21 Jun 1996 04:17:46 +0000
 To: tru64-unix-managers
@@ -8148,6 +8321,7 @@ X-MARC-Message: https://marc.info/?l=tru64-unix-managers&m=96076333621495
 subscribe alpha-osf-managers
 
 From tru64-unix-managers  Thu Jun 20 22:01:34 1996
+Message-ID: <96076333621493.tru64-unix-managers.marc@archive.invalid>
 From: "Victor M.J. Ryden" <RYDEN () scag ! ca ! gov>
 Date: Thu, 20 Jun 1996 22:01:34 +0000
 To: tru64-unix-managers
@@ -8177,6 +8351,7 @@ TASC
 Reston, VA tlbarbagallo@tasc.com
 
 From tru64-unix-managers  Thu Jun 20 20:00:02 1996
+Message-ID: <96076333621491.tru64-unix-managers.marc@archive.invalid>
 From: nam () sharpwa ! com
 Date: Thu, 20 Jun 1996 20:00:02 +0000
 To: tru64-unix-managers
@@ -8198,6 +8373,7 @@ router for decnet..
 nick
 
 From tru64-unix-managers  Thu Jun 20 19:45:36 1996
+Message-ID: <96076333621490.tru64-unix-managers.marc@archive.invalid>
 From: David Warren <warren () atmos ! washington ! edu>
 Date: Thu, 20 Jun 1996 19:45:36 +0000
 To: tru64-unix-managers
@@ -8218,6 +8394,7 @@ DECUS E-PUBS Library Committee representative
 SeaLUG DECUS Chair
 
 From tru64-unix-managers  Thu Jun 20 18:56:57 1996
+Message-ID: <96076333621488.tru64-unix-managers.marc@archive.invalid>
 From: kliebert () kgo ! csc ! com (Karl Liebert)
 Date: Thu, 20 Jun 1996 18:56:57 +0000
 To: tru64-unix-managers
@@ -8276,6 +8453,7 @@ Thanks again for the wonderful help.
 Karl
 
 From tru64-unix-managers  Thu Jun 20 18:45:30 1996
+Message-ID: <96076333621487.tru64-unix-managers.marc@archive.invalid>
 From: petersd () novachem ! com (Dan Peters)
 Date: Thu, 20 Jun 1996 18:45:30 +0000
 To: tru64-unix-managers
@@ -8299,6 +8477,7 @@ Novacor Chemicals
 petersd@novachem.com
 
 From tru64-unix-managers  Thu Jun 20 18:15:59 1996
+Message-ID: <96076333621485.tru64-unix-managers.marc@archive.invalid>
 From: mclaughl () nssdc ! gsfc ! nasa ! gov
 Date: Thu, 20 Jun 1996 18:15:59 +0000
 To: tru64-unix-managers
@@ -8328,6 +8507,7 @@ Steve McLaughlin
 mclaughl@nssdc.gsfc.nasa.gov
 
 From tru64-unix-managers  Thu Jun 20 16:35:09 1996
+Message-ID: <96076333621483.tru64-unix-managers.marc@archive.invalid>
 From: John Schaeffer <jsch () conncoll ! edu>
 Date: Thu, 20 Jun 1996 16:35:09 +0000
 To: tru64-unix-managers
@@ -8356,6 +8536,7 @@ Email: jsch@conncoll.edu              |        270 Mohegan Ave.
 Work: (860)439-2340                   |    New London, CT 06320-4196
 
 From tru64-unix-managers  Thu Jun 20 15:25:10 1996
+Message-ID: <96076333621476.tru64-unix-managers.marc@archive.invalid>
 From: "Alan Ford" <a.ford () grafton ! northpower ! nsw ! gov ! au>
 Date: Thu, 20 Jun 1996 15:25:10 +0000
 To: tru64-unix-managers
@@ -8393,6 +8574,7 @@ Alf
 Hairy thing from space that loves cats..........
 
 From tru64-unix-managers  Thu Jun 20 14:56:52 1996
+Message-ID: <96076333621489.tru64-unix-managers.marc@archive.invalid>
 From: "Jocelyn Guay" <guay () cc2smtp ! NRCan ! gc ! ca>
 Date: Thu, 20 Jun 1996 14:56:52 +0000
 To: tru64-unix-managers
@@ -8436,6 +8618,7 @@ X-MARC-Message: https://marc.info/?l=tru64-unix-managers&m=96076333621489
      .          \_)
 
 From tru64-unix-managers  Thu Jun 20 14:33:58 1996
+Message-ID: <96076333621481.tru64-unix-managers.marc@archive.invalid>
 From: kliebert () kgo ! csc ! com (Karl Liebert)
 Date: Thu, 20 Jun 1996 14:33:58 +0000
 To: tru64-unix-managers
@@ -8462,6 +8645,7 @@ Karl
 kliebert@kgo.csc.com
 
 From tru64-unix-managers  Thu Jun 20 13:06:28 1996
+Message-ID: <96076333621480.tru64-unix-managers.marc@archive.invalid>
 From: Roger Joss <giarjo () gia ! ch>
 Date: Thu, 20 Jun 1996 13:06:28 +0000
 To: tru64-unix-managers
@@ -8484,6 +8668,7 @@ Thanks
 Roger
 
 From tru64-unix-managers  Thu Jun 20 12:43:00 1996
+Message-ID: <96076333621479.tru64-unix-managers.marc@archive.invalid>
 From: Surash Natarajan <SURASH () omc ! otis ! utc ! com>
 Date: Thu, 20 Jun 1996 12:43:00 +0000
 To: tru64-unix-managers
@@ -8507,6 +8692,7 @@ OTIS Engineering Center - Penang, Malaysia
 surash@omc.otis.utc.com
 
 From tru64-unix-managers  Thu Jun 20 11:11:52 1996
+Message-ID: <96076333621501.tru64-unix-managers.marc@archive.invalid>
 From: Jean-Loup.Risler () genetique ! uvsq ! fr (Jean-Loup Risler)
 Date: Thu, 20 Jun 1996 11:11:52 +0000
 To: tru64-unix-managers
@@ -8539,6 +8725,7 @@ Jean-Loup
 ---------------------------------------------------------------------
 
 From tru64-unix-managers  Thu Jun 20 11:02:26 1996
+Message-ID: <96076333621482.tru64-unix-managers.marc@archive.invalid>
 From: James B Crouch <jbc () hdrix ! ENET ! dec ! com>
 Date: Thu, 20 Jun 1996 11:02:26 +0000
 To: tru64-unix-managers
@@ -8548,6 +8735,7 @@ X-MARC-Message: https://marc.info/?l=tru64-unix-managers&m=96076333621482
 unsubscribe alpha-osf-managers
 
 From tru64-unix-managers  Thu Jun 20 10:28:59 1996
+Message-ID: <96076333621478.tru64-unix-managers.marc@archive.invalid>
 From: Paul Key <p.g.key () bham ! ac ! uk>
 Date: Thu, 20 Jun 1996 10:28:59 +0000
 To: tru64-unix-managers
@@ -8573,6 +8761,7 @@ Thanks for any help you can provide...
 Paul
 
 From tru64-unix-managers  Thu Jun 20 09:52:52 1996
+Message-ID: <96076333621484.tru64-unix-managers.marc@archive.invalid>
 From: "Rasana P. Atreya" <Rasana.Atreya () library ! ucsf ! edu>
 Date: Thu, 20 Jun 1996 09:52:52 +0000
 To: tru64-unix-managers
@@ -8781,6 +8970,7 @@ user PAK for DEC Unix.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 From tru64-unix-managers  Thu Jun 20 08:47:03 1996
+Message-ID: <96076333621477.tru64-unix-managers.marc@archive.invalid>
 From: "Mohan Mahajan" <MMAHAJAN () anand ! nddb ! ernet ! in>
 Date: Thu, 20 Jun 1996 08:47:03 +0000
 To: tru64-unix-managers
@@ -8821,6 +9011,7 @@ Mohan Mahajan
 Email : mmahajan@anand.nddb.ernet.in
 
 From tru64-unix-managers  Thu Jun 20 04:32:41 1996
+Message-ID: <96076333621475.tru64-unix-managers.marc@archive.invalid>
 From: "Mohan Mahajan" <MMAHAJAN () anand ! nddb ! ernet ! in>
 Date: Thu, 20 Jun 1996 04:32:41 +0000
 To: tru64-unix-managers
@@ -8855,6 +9046,7 @@ Mohan Mahajan
 Email : mmahajan@anand.nddb.ernet.in
 
 From tru64-unix-managers  Thu Jun 20 02:20:58 1996
+Message-ID: <96076333621473.tru64-unix-managers.marc@archive.invalid>
 From: System Manager <sysman () homer ! bus ! miami ! edu>
 Date: Thu, 20 Jun 1996 02:20:58 +0000
 To: tru64-unix-managers
@@ -8881,6 +9073,7 @@ University of Miami
 ____________________________________________________________________
 
 From tru64-unix-managers  Thu Jun 20 02:02:48 1996
+Message-ID: <96076333621472.tru64-unix-managers.marc@archive.invalid>
 From: "Steve Madden (Unix Systems Programmer)" <smadden () csu ! EDU ! AU>
 Date: Thu, 20 Jun 1996 02:02:48 +0000
 To: tru64-unix-managers
@@ -8915,6 +9108,7 @@ Unix Systems Programmer 		     Email: smadden@csu.edu.au
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 From tru64-unix-managers  Thu Jun 20 00:59:17 1996
+Message-ID: <96076333621474.tru64-unix-managers.marc@archive.invalid>
 From: Graeme Griffiths <graemeg () biosci ! uq ! edu ! au>
 Date: Thu, 20 Jun 1996 00:59:17 +0000
 To: tru64-unix-managers
@@ -8924,6 +9118,7 @@ X-MARC-Message: https://marc.info/?l=tru64-unix-managers&m=96076333621474
 subscribe alpha-osf-managers
 
 From tru64-unix-managers  Wed Jun 19 23:45:53 1996
+Message-ID: <96076333621471.tru64-unix-managers.marc@archive.invalid>
 From: "Brian James O'Connor" <boc () ironbark ! bendigo ! latrobe ! edu ! au>
 Date: Wed, 19 Jun 1996 23:45:53 +0000
 To: tru64-unix-managers
@@ -9151,6 +9346,7 @@ at-zis          206/udp
 8/ check the man page for AUFS to make a connection to a directory.
 
 From tru64-unix-managers  Wed Jun 19 21:51:42 1996
+Message-ID: <96076333621470.tru64-unix-managers.marc@archive.invalid>
 From: Angel Li <angel () rrsl ! rsmas ! miami ! edu>
 Date: Wed, 19 Jun 1996 21:51:42 +0000
 To: tru64-unix-managers
@@ -9168,6 +9364,7 @@ Thanks,
 Angel
 
 From tru64-unix-managers  Wed Jun 19 21:15:54 1996
+Message-ID: <96076333621468.tru64-unix-managers.marc@archive.invalid>
 From: Stuart Garner <stuartmg () romeo ! nis ! newscorp ! com>
 Date: Wed, 19 Jun 1996 21:15:54 +0000
 To: tru64-unix-managers
@@ -9191,6 +9388,7 @@ Systems Engineer
 News Internet Services
 
 From tru64-unix-managers  Wed Jun 19 21:02:19 1996
+Message-ID: <96076333621469.tru64-unix-managers.marc@archive.invalid>
 From: thlis () bpc ! co ! nz (Information Systems)
 Date: Wed, 19 Jun 1996 21:02:19 +0000
 To: tru64-unix-managers
@@ -9234,6 +9432,7 @@ New Zealand
 ----------
 
 From tru64-unix-managers  Wed Jun 19 19:34:44 1996
+Message-ID: <96076333621467.tru64-unix-managers.marc@archive.invalid>
 From: Rostan Piccoli <rostan () npd1 ! ufes ! br>
 Date: Wed, 19 Jun 1996 19:34:44 +0000
 To: tru64-unix-managers
@@ -9250,6 +9449,7 @@ TIA
  http://www.ufes.br/~rostan 
 
 From tru64-unix-managers  Wed Jun 19 19:08:48 1996
+Message-ID: <96076333621466.tru64-unix-managers.marc@archive.invalid>
 From: "Dan Cambron (Motorola SPS/CST CIM)" <cambron () cosmo ! sps ! mot ! com>
 Date: Wed, 19 Jun 1996 19:08:48 +0000
 To: tru64-unix-managers
@@ -9268,6 +9468,7 @@ only AlphaServer 400.  Thanks for any help.
 dan
 
 From tru64-unix-managers  Wed Jun 19 18:52:07 1996
+Message-ID: <96076333621465.tru64-unix-managers.marc@archive.invalid>
 From: John Schaeffer <jsch () conncoll ! edu>
 Date: Wed, 19 Jun 1996 18:52:07 +0000
 To: tru64-unix-managers
@@ -9290,6 +9491,7 @@ Email: jsch@conncoll.edu              |        270 Mohegan Ave.
 Work: (860)439-2340                   |    New London, CT 06320-4196
 
 From tru64-unix-managers  Wed Jun 19 17:20:58 1996
+Message-ID: <96076333621464.tru64-unix-managers.marc@archive.invalid>
 From: Mandell Degerness of ITSD 389-3539 <MDEGERNESS () galaxy ! gov ! bc ! ca>
 Date: Wed, 19 Jun 1996 17:20:58 +0000
 To: tru64-unix-managers
@@ -9317,6 +9519,7 @@ X-MARC-Message: https://marc.info/?l=tru64-unix-managers&m=96076333621464
     
 
 From tru64-unix-managers  Wed Jun 19 17:03:28 1996
+Message-ID: <96076333621463.tru64-unix-managers.marc@archive.invalid>
 From: Clovis Lacerda <clovis () elogica ! com ! br>
 Date: Wed, 19 Jun 1996 17:03:28 +0000
 To: tru64-unix-managers
@@ -9343,6 +9546,7 @@ Fax: 416-5333
 Pager: 423-2222 codigo: 173726
 
 From tru64-unix-managers  Wed Jun 19 16:49:55 1996
+Message-ID: <96076333621459.tru64-unix-managers.marc@archive.invalid>
 From: depaz () tendilla ! qfa ! uam ! es
 Date: Wed, 19 Jun 1996 16:49:55 +0000
 To: tru64-unix-managers
@@ -9734,6 +9938,7 @@ This is a STARS article extract - Marts 94 \by Jeff Finkelstein (310695)
  
 
 From tru64-unix-managers  Wed Jun 19 16:29:40 1996
+Message-ID: <96076333621462.tru64-unix-managers.marc@archive.invalid>
 From: Larry Griffith <larry () garfield ! wsc ! mass ! edu>
 Date: Wed, 19 Jun 1996 16:29:40 +0000
 To: tru64-unix-managers
@@ -9832,6 +10037,7 @@ PGP public key available at: http://garfield.wsc.mass.edu/dcis/griffith.html
 ============================================================================
 
 From tru64-unix-managers  Wed Jun 19 16:03:28 1996
+Message-ID: <96076333621460.tru64-unix-managers.marc@archive.invalid>
 From: Isaac Oribioye <I.O.Oribioye () herts ! ac ! uk>
 Date: Wed, 19 Jun 1996 16:03:28 +0000
 To: tru64-unix-managers
@@ -9887,6 +10093,7 @@ University of Hertfordshire
 manxioa@herts.ac.uk
 
 From tru64-unix-managers  Wed Jun 19 15:27:03 1996
+Message-ID: <96076333621458.tru64-unix-managers.marc@archive.invalid>
 From: Pascal =?iso-8859-1?Q?Ourdouill=E9?=  <Pascal.Ourdouille () cetim ! fr>
 Date: Wed, 19 Jun 1996 15:27:03 +0000
 To: tru64-unix-managers
@@ -9922,6 +10129,7 @@ or Window parameter )
 ............................................................................
 
 From tru64-unix-managers  Wed Jun 19 15:15:03 1996
+Message-ID: <96076333621461.tru64-unix-managers.marc@archive.invalid>
 From: wolfston () headlands ! com (Carl Wolfston)
 Date: Wed, 19 Jun 1996 15:15:03 +0000
 To: tru64-unix-managers
@@ -9940,6 +10148,7 @@ Fax: 	415-592-2236
 Email:	wolfston@headlands.com
 
 From tru64-unix-managers  Wed Jun 19 08:39:09 1996
+Message-ID: <96076333621457.tru64-unix-managers.marc@archive.invalid>
 From: Lukas Rosenthaler <rosenth () foto ! chemie ! unibas ! ch>
 Date: Wed, 19 Jun 1996 08:39:09 +0000
 To: tru64-unix-managers
@@ -9997,6 +10206,7 @@ directly:
  +----------------------------------------------------------------------------+
 
 From tru64-unix-managers  Wed Jun 19 07:16:49 1996
+Message-ID: <96076333621455.tru64-unix-managers.marc@archive.invalid>
 From: Michael Rush <Michael.Rush () jcu ! edu ! au>
 Date: Wed, 19 Jun 1996 07:16:49 +0000
 To: tru64-unix-managers
@@ -10069,6 +10279,7 @@ Michael
 =========================================================================
 
 From tru64-unix-managers  Wed Jun 19 03:51:16 1996
+Message-ID: <96076333621454.tru64-unix-managers.marc@archive.invalid>
 From: "Brian James O'Connor" <boc () ironbark ! bendigo ! latrobe ! edu ! au>
 Date: Wed, 19 Jun 1996 03:51:16 +0000
 To: tru64-unix-managers
@@ -10104,6 +10315,7 @@ boc
 --------------------------------------------------------------------------------
 
 From tru64-unix-managers  Wed Jun 19 00:51:11 1996
+Message-ID: <96076333621456.tru64-unix-managers.marc@archive.invalid>
 From: "David A. Nicholson" <davidn () zeus ! mentor ! co ! nz>
 Date: Wed, 19 Jun 1996 00:51:11 +0000
 To: tru64-unix-managers
@@ -10132,6 +10344,7 @@ Internet Sales/Support: <internet@mentor.co.nz>
 Anonymous FTP: <ftp.mentor.co.nz> WWW <http://www.mentor.co.nz>
 
 From tru64-unix-managers  Tue Jun 18 23:05:09 1996
+Message-ID: <96076333621452.tru64-unix-managers.marc@archive.invalid>
 From: Wu Wei 314-935-4746 <wwu () thrym ! wustl ! edu>
 Date: Tue, 18 Jun 1996 23:05:09 +0000
 To: tru64-unix-managers
@@ -10163,6 +10376,7 @@ fax   (1)314-935-6219
 --------------------------------------
 
 From tru64-unix-managers  Tue Jun 18 20:05:27 1996
+Message-ID: <96076333621451.tru64-unix-managers.marc@archive.invalid>
 From: Mariano Goluboff <goluboff () cuhep ! Colorado ! EDU>
 Date: Tue, 18 Jun 1996 20:05:27 +0000
 To: tru64-unix-managers
@@ -10198,6 +10412,7 @@ PGP public key and blue ribbon link for freedom of speech on:
 http://hep-www.Colorado.EDU/~goluboff/
 
 From tru64-unix-managers  Tue Jun 18 20:04:24 1996
+Message-ID: <96076333621453.tru64-unix-managers.marc@archive.invalid>
 From: Bob Young <young () fp ! com>
 Date: Tue, 18 Jun 1996 20:04:24 +0000
 To: tru64-unix-managers
@@ -10238,6 +10453,7 @@ Warminster, PA, USA 18974
 -------------------------------------------------------------------------
 
 From tru64-unix-managers  Tue Jun 18 18:30:56 1996
+Message-ID: <96076333621450.tru64-unix-managers.marc@archive.invalid>
 From: Param Bedi <bedi () castle ! beaver ! edu>
 Date: Tue, 18 Jun 1996 18:30:56 +0000
 To: tru64-unix-managers
@@ -10268,6 +10484,7 @@ wife asks for nothing
 *****************************************************************************
 
 From tru64-unix-managers  Tue Jun 18 18:12:42 1996
+Message-ID: <96076333621437.tru64-unix-managers.marc@archive.invalid>
 From: masahiro () barclays ! co ! jp (Masahiro Yanagisawa)
 Date: Tue, 18 Jun 1996 18:12:42 +0000
 To: tru64-unix-managers
@@ -10375,6 +10592,7 @@ Information Technology Dept.  BARCLAYS SERVICES (JAPAN) LIMITED.
 # author and do not necessarily represent those of the Barclays Group.
 
 From tru64-unix-managers  Tue Jun 18 16:57:59 1996
+Message-ID: <96076333621446.tru64-unix-managers.marc@archive.invalid>
 From: Wandfluh Roland/4395
 Date: Tue, 18 Jun 1996 16:57:59 +0000
 To: tru64-unix-managers
@@ -10404,6 +10622,7 @@ Many greetings from the beautiful Switzerland !
 Roland Wandfluh / 4395 / Landis & Gyr (Schweiz) AG
 
 From tru64-unix-managers  Tue Jun 18 16:43:28 1996
+Message-ID: <96076333621449.tru64-unix-managers.marc@archive.invalid>
 From: rosy () LAGUNA ! EPCC ! EDU
 Date: Tue, 18 Jun 1996 16:43:28 +0000
 To: tru64-unix-managers
@@ -10424,6 +10643,7 @@ Regards,
 Rosy
 
 From tru64-unix-managers  Tue Jun 18 15:56:54 1996
+Message-ID: <96076333621444.tru64-unix-managers.marc@archive.invalid>
 From: Jody Housman <jhousman () emerald ! tufts ! edu>
 Date: Tue, 18 Jun 1996 15:56:54 +0000
 To: tru64-unix-managers
@@ -10444,6 +10664,7 @@ pointers / helpful hints would be appreciated.
 ***************************************************************************
 
 From tru64-unix-managers  Tue Jun 18 15:50:05 1996
+Message-ID: <96076333621448.tru64-unix-managers.marc@archive.invalid>
 From: Cardell Orrin <corrin () mecca ! mecca ! org>
 Date: Tue, 18 Jun 1996 15:50:05 +0000
 To: tru64-unix-managers
@@ -10757,6 +10978,7 @@ Let me know if you have any questions.  I am running C2 on a 4.0 system.
 Tony Hoffman
 
 From tru64-unix-managers  Tue Jun 18 15:18:10 1996
+Message-ID: <96076333621443.tru64-unix-managers.marc@archive.invalid>
 From: rosy () LAGUNA ! EPCC ! EDU
 Date: Tue, 18 Jun 1996 15:18:10 +0000
 To: tru64-unix-managers
@@ -10800,6 +11022,7 @@ Thanks again. Regards,
 Rosy                         
 
 From tru64-unix-managers  Tue Jun 18 14:48:00 1996
+Message-ID: <96076333621442.tru64-unix-managers.marc@archive.invalid>
 From: dtpdgkd () chpd26 ! dot ! state ! ga ! us
 Date: Tue, 18 Jun 1996 14:48:00 +0000
 To: tru64-unix-managers
@@ -10820,6 +11043,7 @@ GaDOT GIS Liaison UGA
 Chamblee, GA
 
 From tru64-unix-managers  Tue Jun 18 14:04:19 1996
+Message-ID: <96076333621441.tru64-unix-managers.marc@archive.invalid>
 From: Larry Griffith <larry () garfield ! wsc ! mass ! edu>
 Date: Tue, 18 Jun 1996 14:04:19 +0000
 To: tru64-unix-managers
@@ -10871,6 +11095,7 @@ PGP public key available at: http://garfield.wsc.mass.edu/dcis/griffith.html
 ============================================================================
 
 From tru64-unix-managers  Tue Jun 18 13:27:33 1996
+Message-ID: <96076333621440.tru64-unix-managers.marc@archive.invalid>
 From: UFPEL - CPMET <ufpelrm () eu ! ansp ! br>
 Date: Tue, 18 Jun 1996 13:27:33 +0000
 To: tru64-unix-managers
@@ -11017,6 +11242,7 @@ Universidade Federal de Pelotas - Centro de Pesquisas Meteorologicas
 Pelotas, RS, Brasil - e-mail: ufpelrm@eu.ansp.br
 
 From tru64-unix-managers  Tue Jun 18 11:30:24 1996
+Message-ID: <96076333621438.tru64-unix-managers.marc@archive.invalid>
 From: Karen Byrd <BYRD () mscf ! med ! upenn ! edu>
 Date: Tue, 18 Jun 1996 11:30:24 +0000
 To: tru64-unix-managers
@@ -11046,6 +11272,7 @@ We're running DU 3.2a if that matters.
        |___________________________________|
 
 From tru64-unix-managers  Tue Jun 18 11:28:30 1996
+Message-ID: <96076333621447.tru64-unix-managers.marc@archive.invalid>
 From: rioux () ip6480nl ! ce ! utexas ! edu (Tom Rioux)
 Date: Tue, 18 Jun 1996 11:28:30 +0000
 To: tru64-unix-managers
@@ -11095,6 +11322,7 @@ Austin, Texas  78712
 rioux@mail.utexas.edu
 
 From tru64-unix-managers  Tue Jun 18 09:53:48 1996
+Message-ID: <96076333621432.tru64-unix-managers.marc@archive.invalid>
 From: masahiro () barclays ! co ! jp (Masahiro Yanagisawa)
 Date: Tue, 18 Jun 1996 09:53:48 +0000
 To: tru64-unix-managers
@@ -11121,6 +11349,7 @@ Information Technology Dept.  BARCLAYS SERVICES (JAPAN) LIMITED.
 # author and do not necessarily represent those of the Barclays Group.
 
 From tru64-unix-managers  Tue Jun 18 08:36:13 1996
+Message-ID: <96076333621436.tru64-unix-managers.marc@archive.invalid>
 From: Lukas Rosenthaler <rosenth () foto ! chemie ! unibas ! ch>
 Date: Tue, 18 Jun 1996 08:36:13 +0000
 To: tru64-unix-managers
@@ -11148,6 +11377,7 @@ Thanks a lot,
  +----------------------------------------------------------------------------+
 
 From tru64-unix-managers  Tue Jun 18 08:30:40 1996
+Message-ID: <96076333621439.tru64-unix-managers.marc@archive.invalid>
 From: pcwood () uniblab ! ocis ! temple ! edu (Paul Wood)
 Date: Tue, 18 Jun 1996 08:30:40 +0000
 To: tru64-unix-managers
@@ -11293,6 +11523,7 @@ Thanks again.
 -=( pcwood@uniblab.ocis.temple.edu     Temple University Computer Services)=-
 
 From tru64-unix-managers  Tue Jun 18 07:57:45 1996
+Message-ID: <96076333621435.tru64-unix-managers.marc@archive.invalid>
 From: Michael Rush <Michael.Rush () jcu ! edu ! au>
 Date: Tue, 18 Jun 1996 07:57:45 +0000
 To: tru64-unix-managers
@@ -11335,6 +11566,7 @@ Michael
 =========================================================================
 
 From tru64-unix-managers  Tue Jun 18 07:16:12 1996
+Message-ID: <96076333621434.tru64-unix-managers.marc@archive.invalid>
 From: Roger Joss <giarjo () gia ! ch>
 Date: Tue, 18 Jun 1996 07:16:12 +0000
 To: tru64-unix-managers
@@ -11368,6 +11600,7 @@ Any Ideas about the syslog or the FDDI problem ?
 Thanks, Roger
 
 From tru64-unix-managers  Tue Jun 18 06:38:57 1996
+Message-ID: <96076333621433.tru64-unix-managers.marc@archive.invalid>
 From: System Manager <sysman () homer ! bus ! miami ! edu>
 Date: Tue, 18 Jun 1996 06:38:57 +0000
 To: tru64-unix-managers
@@ -11405,6 +11638,7 @@ University of Miami
 ____________________________________________________________________
 
 From tru64-unix-managers  Mon Jun 17 23:32:29 1996
+Message-ID: <96076333621431.tru64-unix-managers.marc@archive.invalid>
 From: Dan Notov <danno () large ! com>
 Date: Mon, 17 Jun 1996 23:32:29 +0000
 To: tru64-unix-managers
@@ -11452,6 +11686,7 @@ main()
      +-----------------------------------------------------------+
 
 From tru64-unix-managers  Mon Jun 17 21:54:55 1996
+Message-ID: <96076333621430.tru64-unix-managers.marc@archive.invalid>
 From: Cardell Orrin <corrin () mecca ! mecca ! org>
 Date: Mon, 17 Jun 1996 21:54:55 +0000
 To: tru64-unix-managers
@@ -11481,6 +11716,7 @@ corrin@mecca.mecca.org
 cardell@eniac.seas.upenn.edu
 
 From tru64-unix-managers  Mon Jun 17 20:52:49 1996
+Message-ID: <96076333621429.tru64-unix-managers.marc@archive.invalid>
 From: "Sheryl A. Campbell" <campbell () lvc ! edu>
 Date: Mon, 17 Jun 1996 20:52:49 +0000
 To: tru64-unix-managers
@@ -11558,6 +11794,7 @@ At 03:51 PM 6/17/96 -0500, you wrote:
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 From tru64-unix-managers  Mon Jun 17 20:37:36 1996
+Message-ID: <96076333621428.tru64-unix-managers.marc@archive.invalid>
 From: "Sheryl A. Campbell" <campbell () lvc ! edu>
 Date: Mon, 17 Jun 1996 20:37:36 +0000
 To: tru64-unix-managers
@@ -11599,6 +11836,7 @@ sought. Thanks!
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 From tru64-unix-managers  Mon Jun 17 20:14:21 1996
+Message-ID: <96076333621427.tru64-unix-managers.marc@archive.invalid>
 From: Mariano Goluboff <goluboff () cuhep ! Colorado ! EDU>
 Date: Mon, 17 Jun 1996 20:14:21 +0000
 To: tru64-unix-managers
@@ -11625,6 +11863,7 @@ PGP public key and blue ribbon link for freedom of speech on:
 http://hep-www.Colorado.EDU/~goluboff/
 
 From tru64-unix-managers  Mon Jun 17 19:48:23 1996
+Message-ID: <96076333621426.tru64-unix-managers.marc@archive.invalid>
 From: "Antonio S. Martins Jr." <shadow () wnet ! com ! br>
 Date: Mon, 17 Jun 1996 19:48:23 +0000
 To: tru64-unix-managers
@@ -11666,6 +11905,7 @@ Hi Gurus,
         "Only The Shadow Knows what evil lurks in the Heart of Men!"
 
 From tru64-unix-managers  Mon Jun 17 19:41:32 1996
+Message-ID: <96076333621425.tru64-unix-managers.marc@archive.invalid>
 From: "Andrew C. Saylor" <asaylor () alpha ! comsource ! net>
 Date: Mon, 17 Jun 1996 19:41:32 +0000
 To: tru64-unix-managers
@@ -11699,6 +11939,7 @@ drain!"
 -Andy Saylor, Systems Admin
 
 From tru64-unix-managers  Mon Jun 17 18:18:00 1996
+Message-ID: <96076333621424.tru64-unix-managers.marc@archive.invalid>
 From: "Stephen L. LaBelle" <labelles () mscd ! edu>
 Date: Mon, 17 Jun 1996 18:18:00 +0000
 To: tru64-unix-managers
@@ -11739,6 +11980,7 @@ Thanks again to everyone whom responded!
 ##############################################################################
 
 From tru64-unix-managers  Mon Jun 17 16:50:53 1996
+Message-ID: <96076333621423.tru64-unix-managers.marc@archive.invalid>
 From: Ed Jones <ejones16 () ford ! com>
 Date: Mon, 17 Jun 1996 16:50:53 +0000
 To: tru64-unix-managers
@@ -11772,6 +12014,7 @@ CAD/CAM/PIM     Internal email:  ejones16@cadcam.pms.ford.com
 313-845-6068    B220 Suite 100 ALPHA
 
 From tru64-unix-managers  Mon Jun 17 16:17:32 1996
+Message-ID: <96076333621417.tru64-unix-managers.marc@archive.invalid>
 From: Neil Movold <nmovold () ibl ! bm>
 Date: Mon, 17 Jun 1996 16:17:32 +0000
 To: tru64-unix-managers
@@ -11800,6 +12043,7 @@ Hamilton, Bermuda
 HM JX
 
 From tru64-unix-managers  Mon Jun 17 15:44:19 1996
+Message-ID: <96076333621420.tru64-unix-managers.marc@archive.invalid>
 From: "Andrew C. Saylor" <asaylor () alpha ! comsource ! net>
 Date: Mon, 17 Jun 1996 15:44:19 +0000
 To: tru64-unix-managers
@@ -11844,6 +12088,7 @@ Let me know if anyone else has seen this....
 |0|-------------------------------------------------------------------|0|
 
 From tru64-unix-managers  Mon Jun 17 15:26:09 1996
+Message-ID: <96076333621419.tru64-unix-managers.marc@archive.invalid>
 From: "DEBRULER, BONNIE" <DEBRULER () eglin ! af ! mil>
 Date: Mon, 17 Jun 1996 15:26:09 +0000
 To: tru64-unix-managers
@@ -11986,6 +12231,7 @@ programming
 > 
 
 From tru64-unix-managers  Mon Jun 17 15:22:00 1996
+Message-ID: <96076333621418.tru64-unix-managers.marc@archive.invalid>
 From: "Stephen L. LaBelle" <labelles () mscd ! edu>
 Date: Mon, 17 Jun 1996 15:22:00 +0000
 To: tru64-unix-managers
@@ -12011,6 +12257,7 @@ Any info appreciated. I will summarize.
 ##############################################################################
 
 From tru64-unix-managers  Mon Jun 17 15:09:21 1996
+Message-ID: <96076333621416.tru64-unix-managers.marc@archive.invalid>
 From: "Yasufumi Haga" <yhaga () po ! iijnet ! or ! jp>
 Date: Mon, 17 Jun 1996 15:09:21 +0000
 To: tru64-unix-managers
@@ -12045,6 +12292,7 @@ Yasufumi Haga
  P-mail: 1709-10 Otsuka, Hachioji-Shi, Tokyo, 192-03 Japan
 
 From tru64-unix-managers  Mon Jun 17 14:41:03 1996
+Message-ID: <96076333621415.tru64-unix-managers.marc@archive.invalid>
 From: John Kohl <jtk () atria ! com>
 Date: Mon, 17 Jun 1996 14:41:03 +0000
 To: tru64-unix-managers
@@ -12068,6 +12316,7 @@ well as firmware revisions.
 ==John
 
 From tru64-unix-managers  Mon Jun 17 14:33:15 1996
+Message-ID: <96076333621410.tru64-unix-managers.marc@archive.invalid>
 From: Darryl Cook <pgmr () ppalf ! appstate ! edu>
 Date: Mon, 17 Jun 1996 14:33:15 +0000
 To: tru64-unix-managers
@@ -12082,6 +12331,7 @@ terminfo entries that I have.  Thanks for any suggestions.
 Darryl
 
 From tru64-unix-managers  Mon Jun 17 13:30:48 1996
+Message-ID: <96076333621414.tru64-unix-managers.marc@archive.invalid>
 From: "Andrew C. Saylor" <asaylor () alpha ! comsource ! net>
 Date: Mon, 17 Jun 1996 13:30:48 +0000
 To: tru64-unix-managers
@@ -12188,6 +12438,7 @@ acs> code and have to hack it?
 acs> 
 
 From tru64-unix-managers  Mon Jun 17 13:15:48 1996
+Message-ID: <96076333621411.tru64-unix-managers.marc@archive.invalid>
 From: Jean Claude PETIOT <jean-claude.petiot () iea ! org>
 Date: Mon, 17 Jun 1996 13:15:48 +0000
 To: tru64-unix-managers
@@ -12239,6 +12490,7 @@ X400: C=FR;A=ATLAS;P=IEA;O=IEA;S=PETIOT;G=JEAN-CLAUDE
 Internet: Jean-Claude.Petiot@iea.org
 
 From tru64-unix-managers  Mon Jun 17 12:30:10 1996
+Message-ID: <96076333621413.tru64-unix-managers.marc@archive.invalid>
 From: marco () gore ! afep ! cornell ! edu
 Date: Mon, 17 Jun 1996 12:30:10 +0000
 To: tru64-unix-managers
@@ -12347,6 +12599,7 @@ Thanks to all that replied.  I think that I may wait a while to upgrade to V4.0
 after some of these emails.  Thanks again.  Marco.
 
 From tru64-unix-managers  Mon Jun 17 10:14:37 1996
+Message-ID: <96076333621409.tru64-unix-managers.marc@archive.invalid>
 From: Wandfluh Roland/4395
 Date: Mon, 17 Jun 1996 10:14:37 +0000
 To: tru64-unix-managers
@@ -12440,6 +12693,7 @@ Signal Check,  Verification
 Local>
 
 From tru64-unix-managers  Mon Jun 17 09:10:04 1996
+Message-ID: <96076333621422.tru64-unix-managers.marc@archive.invalid>
 From: mbuckle () moh ! hnet ! bc ! ca
 Date: Mon, 17 Jun 1996 09:10:04 +0000
 To: tru64-unix-managers
@@ -12482,6 +12736,7 @@ Workstation Services, Computer and Network Services
 British Columbia Ministry of Health
 
 From tru64-unix-managers  Mon Jun 17 09:06:00 1996
+Message-ID: <96076333621421.tru64-unix-managers.marc@archive.invalid>
 From: "Hornby, Russ Mr." <HORNBY () fsc ! vafb ! af ! mil>
 Date: Mon, 17 Jun 1996 09:06:00 +0000
 To: tru64-unix-managers
@@ -12520,6 +12775,7 @@ and
 Thanks
 
 From tru64-unix-managers  Mon Jun 17 08:10:14 1996
+Message-ID: <96076333621408.tru64-unix-managers.marc@archive.invalid>
 From: Harald Lundberg <hl () tekla ! fi>
 Date: Mon, 17 Jun 1996 08:10:14 +0000
 To: tru64-unix-managers
@@ -12558,6 +12814,7 @@ Harald Lundberg <hl@tekla.fi>;Tekla Oy,Koronakatu 1,FIN-02210,ESPOO,FINLAND
 tel +358-{0-8879449work,0-8039489fax,0-8026752,11-2418013res,50-5578303mob)
 
 From tru64-unix-managers  Mon Jun 17 07:40:37 1996
+Message-ID: <96076333621407.tru64-unix-managers.marc@archive.invalid>
 From: "Steve Madden (Unix Systems Programmer)" <smadden () csu ! EDU ! AU>
 Date: Mon, 17 Jun 1996 07:40:37 +0000
 To: tru64-unix-managers
@@ -12607,6 +12864,7 @@ Unix Systems Programmer 		     Email: smadden@csu.edu.au
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 From tru64-unix-managers  Mon Jun 17 04:47:28 1996
+Message-ID: <96076333621406.tru64-unix-managers.marc@archive.invalid>
 From: Kent Adams <Kent.Adams () jcu ! edu ! au>
 Date: Mon, 17 Jun 1996 04:47:28 +0000
 To: tru64-unix-managers
@@ -12709,6 +12967,7 @@ snail: James Cook University of North Queensland, Townsville, Australia..4811
 email: Kent.Adams@jcu.edu.au	phone:+61 077 814255	fax:+61 077 815230
 
 From tru64-unix-managers  Mon Jun 17 02:20:52 1996
+Message-ID: <96076333621405.tru64-unix-managers.marc@archive.invalid>
 From: bdi () thecore ! com
 Date: Mon, 17 Jun 1996 02:20:52 +0000
 To: tru64-unix-managers
@@ -12730,6 +12989,7 @@ Chris Rossi (spicoli)
 bdi@thecore.com
 
 From tru64-unix-managers  Sun Jun 16 22:12:04 1996
+Message-ID: <96076333621404.tru64-unix-managers.marc@archive.invalid>
 From: Mariano Goluboff <goluboff () cuhep ! Colorado ! EDU>
 Date: Sun, 16 Jun 1996 22:12:04 +0000
 To: tru64-unix-managers
@@ -12767,6 +13027,7 @@ PGP public key and blue ribbon link for freedom of speech on:
 http://hep-www.Colorado.EDU/~goluboff/
 
 From tru64-unix-managers  Sun Jun 16 17:09:42 1996
+Message-ID: <96076333621403.tru64-unix-managers.marc@archive.invalid>
 From: Aharon Schkolnik <aharon () healdb ! matat ! health ! gov ! il>
 Date: Sun, 16 Jun 1996 17:09:42 +0000
 To: tru64-unix-managers
@@ -12946,6 +13207,7 @@ TIA.
   impatient. - Ethics Of The Fathers Ch. 2     |
 
 From tru64-unix-managers  Sun Jun 16 11:29:14 1996
+Message-ID: <96076333621402.tru64-unix-managers.marc@archive.invalid>
 From: yhaga () po ! iijnet ! or ! jp
 Date: Sun, 16 Jun 1996 11:29:14 +0000
 To: tru64-unix-managers
@@ -13009,6 +13271,7 @@ figure it out). You can also get out geometry info with the 'scu' utility.
   P-mail: 1709-10 Otsuka, Hachioji-shi, Tokyo, 192-03, Japan
 
 From tru64-unix-managers  Sun Jun 16 02:25:16 1996
+Message-ID: <96076333621401.tru64-unix-managers.marc@archive.invalid>
 From: "Yasufumi Haga" <yhaga () po ! iijnet ! or ! jp>
 Date: Sun, 16 Jun 1996 02:25:16 +0000
 To: tru64-unix-managers
@@ -13042,6 +13305,7 @@ Yasufumi Haga
  P-mail: 1709-10 Otsuka, Hachioji-Shi, Tokyo, 192-03 Japan
 
 From tru64-unix-managers  Sat Jun 15 12:54:00 1996
+Message-ID: <96076333621400.tru64-unix-managers.marc@archive.invalid>
 From: Ry Jones <RJONES () hbsi ! com>
 Date: Sat, 15 Jun 1996 12:54:00 +0000
 To: tru64-unix-managers
@@ -13066,6 +13330,7 @@ rjones@hbsi.com, rjones@wicker.com (http://www.wicker.com)
 HBSI, 411-108th Avenue NE, Suite 800, Bellevue, WA 98004  
 
 From tru64-unix-managers  Sat Jun 15 04:00:03 1996
+Message-ID: <96076333621399.tru64-unix-managers.marc@archive.invalid>
 From: Chua Koon Teck <koonteck () staff ! singnet ! com ! sg>
 Date: Sat, 15 Jun 1996 04:00:03 +0000
 To: tru64-unix-managers
@@ -13123,6 +13388,7 @@ tChDaHVhIEtvb24gVGVjayA8a29vbnRlY2tAc2luZ25ldC5jb20uc2c+
 -----END PGP PUBLIC KEY BLOCK-----
 
 From tru64-unix-managers  Fri Jun 14 21:34:43 1996
+Message-ID: <96076333621397.tru64-unix-managers.marc@archive.invalid>
 From: aaustin () cmr ! com
 Date: Fri, 14 Jun 1996 21:34:43 +0000
 To: tru64-unix-managers
@@ -13169,6 +13435,7 @@ can find a big enough stick.
 -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 
 From tru64-unix-managers  Fri Jun 14 19:49:37 1996
+Message-ID: <96076333621395.tru64-unix-managers.marc@archive.invalid>
 From: Fred Lance <f_lance () tec ! nh ! us>
 Date: Fri, 14 Jun 1996 19:49:37 +0000
 To: tru64-unix-managers
@@ -13208,6 +13475,7 @@ NH Technical College System
 f_lance@tec.nh.us
 
 From tru64-unix-managers  Fri Jun 14 19:06:32 1996
+Message-ID: <96076333621393.tru64-unix-managers.marc@archive.invalid>
 From: aaustin () cmr ! com
 Date: Fri, 14 Jun 1996 19:06:32 +0000
 To: tru64-unix-managers
@@ -13254,6 +13522,7 @@ can find a big enough stick.
 -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 
 From tru64-unix-managers  Fri Jun 14 18:24:01 1996
+Message-ID: <96076333621394.tru64-unix-managers.marc@archive.invalid>
 From: Daniel Oleyar 301-846-5793 <OLEYAR () FCRFV2 ! NCIFCRF ! GOV>
 Date: Fri, 14 Jun 1996 18:24:01 +0000
 To: tru64-unix-managers
@@ -13263,6 +13532,7 @@ X-MARC-Message: https://marc.info/?l=tru64-unix-managers&m=96076333621394
 subscribe alpha-osf-managers
 
 From tru64-unix-managers  Fri Jun 14 17:34:31 1996
+Message-ID: <96076333621392.tru64-unix-managers.marc@archive.invalid>
 From: System Manager <sysman () homer ! bus ! miami ! edu>
 Date: Fri, 14 Jun 1996 17:34:31 +0000
 To: tru64-unix-managers
@@ -13294,6 +13564,7 @@ University of Miami
 ____________________________________________________________________
 
 From tru64-unix-managers  Fri Jun 14 17:23:54 1996
+Message-ID: <96076333621391.tru64-unix-managers.marc@archive.invalid>
 From: Roddy McColl <roddy () visual-ra ! swmed ! edu>
 Date: Fri, 14 Jun 1996 17:23:54 +0000
 To: tru64-unix-managers
@@ -13329,6 +13600,7 @@ Any hints gratefully received, will summarize etc etc.
        -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 
 From tru64-unix-managers  Fri Jun 14 16:39:49 1996
+Message-ID: <96076333621390.tru64-unix-managers.marc@archive.invalid>
 From: Bryan Rawson <rawson () ocean ! washington ! edu>
 Date: Fri, 14 Jun 1996 16:39:49 +0000
 To: tru64-unix-managers
@@ -13356,6 +13628,7 @@ Seattle WA 98195-7940
 http://www.ocean.washington.edu/people/staff/rawson/Rawson.html
 
 From tru64-unix-managers  Fri Jun 14 16:28:23 1996
+Message-ID: <96076333621383.tru64-unix-managers.marc@archive.invalid>
 From: "Javier M. Pereira" <javier () sobrino ! eui ! upm ! es>
 Date: Fri, 14 Jun 1996 16:28:23 +0000
 To: tru64-unix-managers
@@ -13403,6 +13676,7 @@ Responses:
   _/_/   _/_/ 		 |   		Just ones & zeros
 
 From tru64-unix-managers  Fri Jun 14 16:24:47 1996
+Message-ID: <96076333621389.tru64-unix-managers.marc@archive.invalid>
 From: danno () large ! com (Daniel S !  Notov)
 Date: Fri, 14 Jun 1996 16:24:47 +0000
 To: tru64-unix-managers
@@ -13433,6 +13707,7 @@ Are we missing something? Like the correct input/output block sizes?
      +-----------------------------------------------------------+
 
 From tru64-unix-managers  Fri Jun 14 16:07:09 1996
+Message-ID: <96076333621387.tru64-unix-managers.marc@archive.invalid>
 From: Javier Aida <jaida () gmd ! com ! pe>
 Date: Fri, 14 Jun 1996 16:07:09 +0000
 To: tru64-unix-managers
@@ -13462,6 +13737,7 @@ Lima - PERU
 %%%%%%%%%%%%%%%%%%%%%%%%%
 
 From tru64-unix-managers  Fri Jun 14 16:01:12 1996
+Message-ID: <96076333621388.tru64-unix-managers.marc@archive.invalid>
 From: Javier Aida <jaida () gmd ! com ! pe>
 Date: Fri, 14 Jun 1996 16:01:12 +0000
 To: tru64-unix-managers
@@ -13492,6 +13768,7 @@ Lima - PERU
 %%%%%%%%%%%%%%%%%%%%%%%%%
 
 From tru64-unix-managers  Fri Jun 14 15:57:09 1996
+Message-ID: <96076333621386.tru64-unix-managers.marc@archive.invalid>
 From: Javier Aida <jaida () gmd ! com ! pe>
 Date: Fri, 14 Jun 1996 15:57:09 +0000
 To: tru64-unix-managers
@@ -13530,6 +13807,7 @@ Lima - PERU
 %%%%%%%%%%%%%%%%%%%%%%%%%
 
 From tru64-unix-managers  Fri Jun 14 15:27:15 1996
+Message-ID: <96076333621385.tru64-unix-managers.marc@archive.invalid>
 From: Gyula Szokoly <szgyula () skysrv ! Pha ! Jhu ! EDU>
 Date: Fri, 14 Jun 1996 15:27:15 +0000
 To: tru64-unix-managers
@@ -13574,6 +13852,7 @@ Thanks to everybody who replied,
   Gyula
 
 From tru64-unix-managers  Fri Jun 14 14:50:12 1996
+Message-ID: <96076333621384.tru64-unix-managers.marc@archive.invalid>
 From: "Andrew C. Saylor" <asaylor () alpha ! comsource ! net>
 Date: Fri, 14 Jun 1996 14:50:12 +0000
 To: tru64-unix-managers
@@ -13607,6 +13886,7 @@ TIA!  -Andy Saylor
 |0|-------------------------------------------------------------------|0|
 
 From tru64-unix-managers  Fri Jun 14 13:10:54 1996
+Message-ID: <96076333621382.tru64-unix-managers.marc@archive.invalid>
 From: "Randy M. Hayman" <haymanr () icefog ! sois ! alaska ! edu>
 Date: Fri, 14 Jun 1996 13:10:54 +0000
 To: tru64-unix-managers
@@ -13722,6 +14002,7 @@ Randy M. Hayman
 haymanr@icefog.alaska.edu
 
 From tru64-unix-managers  Fri Jun 14 12:53:15 1996
+Message-ID: <96076333621380.tru64-unix-managers.marc@archive.invalid>
 From: Aharon Schkolnik <aharon () healdb ! matat ! health ! gov ! il>
 Date: Fri, 14 Jun 1996 12:53:15 +0000
 To: tru64-unix-managers
@@ -13744,6 +14025,7 @@ TIA.
   impatient. - Ethics Of The Fathers Ch. 2     |
 
 From tru64-unix-managers  Fri Jun 14 11:00:07 1996
+Message-ID: <96076333621379.tru64-unix-managers.marc@archive.invalid>
 From: Paul David Fardy <pdf () morgan ! ucs ! mun ! ca>
 Date: Fri, 14 Jun 1996 11:00:07 +0000
 To: tru64-unix-managers
@@ -13765,6 +14047,7 @@ Thanks,
 Paul Fardy
 
 From tru64-unix-managers  Fri Jun 14 09:55:54 1996
+Message-ID: <96076333621378.tru64-unix-managers.marc@archive.invalid>
 From: Paul Key <p.g.key () bham ! ac ! uk>
 Date: Fri, 14 Jun 1996 09:55:54 +0000
 To: tru64-unix-managers
@@ -13792,6 +14075,7 @@ fix it ??!
 Paul
 
 From tru64-unix-managers  Fri Jun 14 07:33:55 1996
+Message-ID: <96076333621377.tru64-unix-managers.marc@archive.invalid>
 From: Rudi Boerner <rb () mpib-tuebingen ! mpg ! de>
 Date: Fri, 14 Jun 1996 07:33:55 +0000
 To: tru64-unix-managers
@@ -13824,6 +14108,7 @@ rb
        :-) :-) :-) :-) :-) :-) :-) :-) :-) :-) :-) :-) :-) :-) :-) :-) :-)
 
 From tru64-unix-managers  Fri Jun 14 05:27:25 1996
+Message-ID: <96076333621376.tru64-unix-managers.marc@archive.invalid>
 From: Holger Bauer <bauer () itsm ! uni-stuttgart ! de>
 Date: Fri, 14 Jun 1996 05:27:25 +0000
 To: tru64-unix-managers
@@ -13864,6 +14149,7 @@ I would appreciate any hints and suggestions.
 Holger Bauer
 
 From tru64-unix-managers  Fri Jun 14 04:38:01 1996
+Message-ID: <96076333621375.tru64-unix-managers.marc@archive.invalid>
 From: spicoli <bdi () thecore ! com>
 Date: Fri, 14 Jun 1996 04:38:01 +0000
 To: tru64-unix-managers
@@ -13882,6 +14168,7 @@ Thanx in advance,
 Chris Rossi
 
 From tru64-unix-managers  Fri Jun 14 02:07:59 1996
+Message-ID: <96076333621364.tru64-unix-managers.marc@archive.invalid>
 From: "Franco Tassone" <franco () dns ! rgn ! it>
 Date: Fri, 14 Jun 1996 02:07:59 +0000
 To: tru64-unix-managers
@@ -13910,6 +14197,7 @@ Were I was wrong ?
 ------------------------------------------------------------
 
 From tru64-unix-managers  Fri Jun 14 01:29:55 1996
+Message-ID: <96076333621373.tru64-unix-managers.marc@archive.invalid>
 From: "Pam Woods, Systems Manager" <axsymgr () UAA ! ALASKA ! EDU>
 Date: Fri, 14 Jun 1996 01:29:55 +0000
 To: tru64-unix-managers
@@ -13935,6 +14223,7 @@ command... I'll try that thanks! ...
 > 
 
 From tru64-unix-managers  Fri Jun 14 01:07:36 1996
+Message-ID: <96076333621372.tru64-unix-managers.marc@archive.invalid>
 From: "Randy M. Hayman" <haymanr () icefog ! sois ! alaska ! edu>
 Date: Fri, 14 Jun 1996 01:07:36 +0000
 To: tru64-unix-managers
@@ -13966,6 +14255,7 @@ Randy M. Hayman
 haymanr@icefog.alaska.edu
 
 From tru64-unix-managers  Fri Jun 14 00:19:29 1996
+Message-ID: <96076333621371.tru64-unix-managers.marc@archive.invalid>
 From: "Pam Woods, Systems Manager" <axsymgr () UAA ! ALASKA ! EDU>
 Date: Fri, 14 Jun 1996 00:19:29 +0000
 To: tru64-unix-managers
@@ -14012,6 +14302,7 @@ was fine... he came into day and it was down down down!
 thanks Pam
 
 From tru64-unix-managers  Thu Jun 13 22:57:09 1996
+Message-ID: <96076333621370.tru64-unix-managers.marc@archive.invalid>
 From: "Steve Madden (Unix Systems Programmer)" <smadden () csu ! EDU ! AU>
 Date: Thu, 13 Jun 1996 22:57:09 +0000
 To: tru64-unix-managers
@@ -14050,6 +14341,7 @@ Unix Systems Programmer 		     Email: smadden@csu.edu.au
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 From tru64-unix-managers  Thu Jun 13 21:55:20 1996
+Message-ID: <96076333621369.tru64-unix-managers.marc@archive.invalid>
 From: "Antonio S. Martins Jr." <shadow () wnet ! com ! br>
 Date: Thu, 13 Jun 1996 21:55:20 +0000
 To: tru64-unix-managers
@@ -14080,6 +14372,7 @@ connection for the packets with pass trought it.
         "Only The Shadow Knows what evil lurks in the Heart of Men!"
 
 From tru64-unix-managers  Thu Jun 13 21:24:37 1996
+Message-ID: <96076333621374.tru64-unix-managers.marc@archive.invalid>
 From: mbuckle () moh ! hnet ! bc ! ca
 Date: Thu, 13 Jun 1996 21:24:37 +0000
 To: tru64-unix-managers
@@ -14111,6 +14404,7 @@ Workstation Services, Computer and Network Services
 British Columbia Ministry of Health
 
 From tru64-unix-managers  Thu Jun 13 21:00:24 1996
+Message-ID: <96076333621368.tru64-unix-managers.marc@archive.invalid>
 From: thlis () bpc ! co ! nz (Information Systems)
 Date: Thu, 13 Jun 1996 21:00:24 +0000
 To: tru64-unix-managers
@@ -14290,6 +14584,7 @@ New Zealand
 ----------
 
 From tru64-unix-managers  Thu Jun 13 19:26:40 1996
+Message-ID: <96076333621366.tru64-unix-managers.marc@archive.invalid>
 From: "Edward C. Bailey" <ed () pigdog ! niehs ! nih ! gov>
 Date: Thu, 13 Jun 1996 19:26:40 +0000
 To: tru64-unix-managers
@@ -14369,6 +14664,7 @@ Durham, NC 27713
       FAX: (919)544-6642
 
 From tru64-unix-managers  Thu Jun 13 19:18:26 1996
+Message-ID: <96076333621365.tru64-unix-managers.marc@archive.invalid>
 From: Utility Muffin Research Kitchen <ddiehl () carleton ! edu>
 Date: Thu, 13 Jun 1996 19:18:26 +0000
 To: tru64-unix-managers
@@ -14545,6 +14841,7 @@ credits his colleague Malcolm Beattie.
 + #endif /* OSF_AUTH */
 
 From tru64-unix-managers  Thu Jun 13 18:00:45 1996
+Message-ID: <96076333621350.tru64-unix-managers.marc@archive.invalid>
 From: "Franco Tassone" <franco () dns ! rgn ! it>
 Date: Thu, 13 Jun 1996 18:00:45 +0000
 To: tru64-unix-managers
@@ -14583,6 +14880,7 @@ Anybody can help me please ?
 ------------------------------------------------------------
 
 From tru64-unix-managers  Thu Jun 13 16:56:06 1996
+Message-ID: <96076333621362.tru64-unix-managers.marc@archive.invalid>
 From: Cardell Orrin <corrin () mecca ! mecca ! org>
 Date: Thu, 13 Jun 1996 16:56:06 +0000
 To: tru64-unix-managers
@@ -14628,6 +14926,7 @@ Cardell
 > 
 
 From tru64-unix-managers  Thu Jun 13 16:45:22 1996
+Message-ID: <96076333621367.tru64-unix-managers.marc@archive.invalid>
 From: Clifford Krieger <ckrieger () psi ! prc ! com>
 Date: Thu, 13 Jun 1996 16:45:22 +0000
 To: tru64-unix-managers
@@ -14720,6 +15019,7 @@ Thanks again for all the assistance.
 ckrieger@psi.prc.com
 
 From tru64-unix-managers  Thu Jun 13 16:24:40 1996
+Message-ID: <96076333621361.tru64-unix-managers.marc@archive.invalid>
 From: "Edward C. Bailey" <ed () pigdog ! niehs ! nih ! gov>
 Date: Thu, 13 Jun 1996 16:24:40 +0000
 To: tru64-unix-managers
@@ -14759,6 +15059,7 @@ Durham, NC 27713
       FAX: (919)544-6642
 
 From tru64-unix-managers  Thu Jun 13 16:04:08 1996
+Message-ID: <96076333621360.tru64-unix-managers.marc@archive.invalid>
 From: "Paul N. Youngblood" <youngbp () email ! uah ! edu>
 Date: Thu, 13 Jun 1996 16:04:08 +0000
 To: tru64-unix-managers
@@ -14786,6 +15087,7 @@ University of Alabama in Huntsville
 (205) 895-6347 Ext 245
 
 From tru64-unix-managers  Thu Jun 13 15:37:04 1996
+Message-ID: <96076333621359.tru64-unix-managers.marc@archive.invalid>
 From: Cardell Orrin <corrin () mecca ! mecca ! org>
 Date: Thu, 13 Jun 1996 15:37:04 +0000
 To: tru64-unix-managers
@@ -14820,6 +15122,7 @@ corrin@mecca.mecca.org
 cardell@eniac.seas.upenn.edu
 
 From tru64-unix-managers  Thu Jun 13 15:18:02 1996
+Message-ID: <96076333621358.tru64-unix-managers.marc@archive.invalid>
 From: Javier Aida <jaida () gmd ! com ! pe>
 Date: Thu, 13 Jun 1996 15:18:02 +0000
 To: tru64-unix-managers
@@ -14854,6 +15157,7 @@ Lima - PERU
 %%%%%%%%%%%%%%%%%%%%%%%%%
 
 From tru64-unix-managers  Thu Jun 13 14:17:39 1996
+Message-ID: <96076333621356.tru64-unix-managers.marc@archive.invalid>
 From: Hongqing Liu <liuhq () tuns ! ca>
 Date: Thu, 13 Jun 1996 14:17:39 +0000
 To: tru64-unix-managers
@@ -14867,6 +15171,7 @@ We have a Alpha 2000 with OSF/1 V2.0 for the professors doing research. But now 
 Hongqing 
 
 From tru64-unix-managers  Thu Jun 13 14:15:36 1996
+Message-ID: <96076333621357.tru64-unix-managers.marc@archive.invalid>
 From: Washburn Family <root () toccoafalls ! edu>
 Date: Thu, 13 Jun 1996 14:15:36 +0000
 To: tru64-unix-managers
@@ -14893,6 +15198,7 @@ Systems Administrator
 <samw@toccoafalls.edu>
 
 From tru64-unix-managers  Thu Jun 13 13:44:26 1996
+Message-ID: <96076333621352.tru64-unix-managers.marc@archive.invalid>
 From: Christophe Prevotaux <nighty () ebc ! net>
 Date: Thu, 13 Jun 1996 13:44:26 +0000
 To: tru64-unix-managers
@@ -14923,6 +15229,7 @@ www:http://www.ebc.net   |       tel: + 33 26 49 99 00
 =====================================================================
 
 From tru64-unix-managers  Thu Jun 13 13:35:01 1996
+Message-ID: <96076333621351.tru64-unix-managers.marc@archive.invalid>
 From: Christian Bonhomme <cb () www ! web-data ! fr>
 Date: Thu, 13 Jun 1996 13:35:01 +0000
 To: tru64-unix-managers
@@ -14955,6 +15262,7 @@ you can get xtrlock <URL:ftp://www.web-data.fr/pub/>
 	<URL:http://www.web-data.fr/english/>
 
 From tru64-unix-managers  Thu Jun 13 13:10:42 1996
+Message-ID: <96076333621348.tru64-unix-managers.marc@archive.invalid>
 From: nelixer () nbs ! co ! za (Norman Elixer)
 Date: Thu, 13 Jun 1996 13:10:42 +0000
 To: tru64-unix-managers
@@ -14964,6 +15272,7 @@ X-MARC-Message: https://marc.info/?l=tru64-unix-managers&m=96076333621348
 help
 
 From tru64-unix-managers  Thu Jun 13 12:38:13 1996
+Message-ID: <96076333621353.tru64-unix-managers.marc@archive.invalid>
 From: Ray Bellis <Ray.Bellis () psy ! ox ! ac ! uk>
 Date: Thu, 13 Jun 1996 12:38:13 +0000
 To: tru64-unix-managers
@@ -14988,6 +15297,7 @@ Ray.
 / \ / /  /  <http://www.mrc-bbc.ox.ac.uk/~rpb> <mailto:Ray.Bellis@psy.ox.ac.uk>
 
 From tru64-unix-managers  Thu Jun 13 12:12:00 1996
+Message-ID: <96076333621355.tru64-unix-managers.marc@archive.invalid>
 From: "Daniel M. Queiroz" <queiroz () mail ! ufv ! br>
 Date: Thu, 13 Jun 1996 12:12:00 +0000
 To: tru64-unix-managers
@@ -15001,6 +15311,7 @@ Thanks
 Daniel M. Queiroz
 
 From tru64-unix-managers  Thu Jun 13 11:24:01 1996
+Message-ID: <96076333621347.tru64-unix-managers.marc@archive.invalid>
 From: depaz () tendilla ! qfa ! uam ! es
 Date: Thu, 13 Jun 1996 11:24:01 +0000
 To: tru64-unix-managers
@@ -15031,6 +15342,7 @@ http://www.uam.es/qfa/depaz.html
 http://www.adi.uam.es/~depaz
 
 From tru64-unix-managers  Thu Jun 13 09:52:07 1996
+Message-ID: <96076333621363.tru64-unix-managers.marc@archive.invalid>
 From: "Keith Chiles" <kchiles () hccsf ! com>
 Date: Thu, 13 Jun 1996 09:52:07 +0000
 To: tru64-unix-managers
@@ -15074,6 +15386,7 @@ My Original Posing:
      
 
 From tru64-unix-managers  Thu Jun 13 09:31:03 1996
+Message-ID: <96076333621349.tru64-unix-managers.marc@archive.invalid>
 From: dexel-db () iafrica ! com (Dexel )
 Date: Thu, 13 Jun 1996 09:31:03 +0000
 To: tru64-unix-managers
@@ -15105,6 +15418,7 @@ ANY help would be appreciated.
 PS. If you don't mind me calling you, supply a telephonephone number !
 
 From tru64-unix-managers  Thu Jun 13 09:00:00 1996
+Message-ID: <96076333621354.tru64-unix-managers.marc@archive.invalid>
 From: "Mudge, Ron" <MUDGER () msmail ! odc ! edu>
 Date: Thu, 13 Jun 1996 09:00:00 +0000
 To: tru64-unix-managers
@@ -15126,6 +15440,7 @@ mudger@odc.edu
 Ohio Dominican College
 
 From tru64-unix-managers  Thu Jun 13 06:10:47 1996
+Message-ID: <96076333621345.tru64-unix-managers.marc@archive.invalid>
 From: Jonathan Pearl <J.Pearl () bendigo ! latrobe ! edu ! au>
 Date: Thu, 13 Jun 1996 06:10:47 +0000
 To: tru64-unix-managers
@@ -15155,6 +15470,7 @@ Thanks in advance
   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 From tru64-unix-managers  Thu Jun 13 05:18:35 1996
+Message-ID: <96076333621346.tru64-unix-managers.marc@archive.invalid>
 From: Dexel - Durban <dexel-db () iafrica ! com>
 Date: Thu, 13 Jun 1996 05:18:35 +0000
 To: tru64-unix-managers
@@ -15230,6 +15546,7 @@ email : carl@dexel.co.za      	| Fax : 27 31 2660340		|
 ----------------------------------------------------------------
 
 From tru64-unix-managers  Thu Jun 13 03:41:03 1996
+Message-ID: <96076333621344.tru64-unix-managers.marc@archive.invalid>
 From: Eric Bennett <bennett () hpel ! cees ! edu>
 Date: Thu, 13 Jun 1996 03:41:03 +0000
 To: tru64-unix-managers
@@ -15249,6 +15566,7 @@ references, or RTFMs greatly appreciated.
 	Eric B.
 
 From tru64-unix-managers  Wed Jun 12 22:56:26 1996
+Message-ID: <96076333621343.tru64-unix-managers.marc@archive.invalid>
 From: Mariano Goluboff <goluboff () cuhep ! Colorado ! EDU>
 Date: Wed, 12 Jun 1996 22:56:26 +0000
 To: tru64-unix-managers
@@ -15275,6 +15593,7 @@ PGP public key and blue ribbon link for freedom of speech on:
 http://hep-www.Colorado.EDU/~goluboff/
 
 From tru64-unix-managers  Wed Jun 12 19:44:15 1996
+Message-ID: <96076333621337.tru64-unix-managers.marc@archive.invalid>
 From: david barnhill <barnhill () oz ! sunflower ! org>
 Date: Wed, 12 Jun 1996 19:44:15 +0000
 To: tru64-unix-managers
@@ -15296,6 +15615,7 @@ Director, Technical Services			www.sunflower.org/~barnhill
 Sunflower Network, Inc.				webman@oz.sunflower.org
 
 From tru64-unix-managers  Wed Jun 12 19:34:25 1996
+Message-ID: <96076333621326.tru64-unix-managers.marc@archive.invalid>
 From: Pedro Miranda <pedro.miranda () citicorp ! com>
 Date: Wed, 12 Jun 1996 19:34:25 +0000
 To: tru64-unix-managers
@@ -15326,6 +15646,7 @@ Vince,
 	Pedro
 
 From tru64-unix-managers  Wed Jun 12 19:18:27 1996
+Message-ID: <96076333621336.tru64-unix-managers.marc@archive.invalid>
 From: steve timm <timm () charm ! phy ! albany ! edu>
 Date: Wed, 12 Jun 1996 19:18:27 +0000
 To: tru64-unix-managers
@@ -15348,6 +15669,7 @@ CMUTek or its successor.)
 Steve Timm
 
 From tru64-unix-managers  Wed Jun 12 18:53:09 1996
+Message-ID: <96076333621335.tru64-unix-managers.marc@archive.invalid>
 From: jjb13 () psu ! edu (Jim Beatty)
 Date: Wed, 12 Jun 1996 18:53:09 +0000
 To: tru64-unix-managers
@@ -15386,6 +15708,7 @@ Thanks!
                                         Penn State Physics Dept.
 
 From tru64-unix-managers  Wed Jun 12 18:23:28 1996
+Message-ID: <96076333621333.tru64-unix-managers.marc@archive.invalid>
 From: Ed Jones <ejones16 () ford ! com>
 Date: Wed, 12 Jun 1996 18:23:28 +0000
 To: tru64-unix-managers
@@ -15401,6 +15724,7 @@ CAD/CAM/PIM     Internal email:  ejones16@cadcam.pms.ford.com
 313-845-6068    B220 Suite 100 ALPHA
 
 From tru64-unix-managers  Wed Jun 12 18:08:58 1996
+Message-ID: <96076333621331.tru64-unix-managers.marc@archive.invalid>
 From: marco () gore ! afep ! cornell ! edu
 Date: Wed, 12 Jun 1996 18:08:58 +0000
 To: tru64-unix-managers
@@ -15415,6 +15739,7 @@ advance.
 Marco.
 
 From tru64-unix-managers  Wed Jun 12 18:04:52 1996
+Message-ID: <96076333621330.tru64-unix-managers.marc@archive.invalid>
 From: Guy Dallaire <dallaire () megatoon ! com>
 Date: Wed, 12 Jun 1996 18:04:52 +0000
 To: tru64-unix-managers
@@ -15437,6 +15762,7 @@ plug the printers directly if need be...
                                                         Many TIA !
 
 From tru64-unix-managers  Wed Jun 12 18:03:43 1996
+Message-ID: <96076333621332.tru64-unix-managers.marc@archive.invalid>
 From: Martin Phillips <mtp0f () avery ! med ! virginia ! edu>
 Date: Wed, 12 Jun 1996 18:03:43 +0000
 To: tru64-unix-managers
@@ -15462,6 +15788,7 @@ Thanks.
         Charlottesville, VA 22908
 
 From tru64-unix-managers  Wed Jun 12 17:28:04 1996
+Message-ID: <96076333621329.tru64-unix-managers.marc@archive.invalid>
 From: John Banghart <john () success ! net>
 Date: Wed, 12 Jun 1996 17:28:04 +0000
 To: tru64-unix-managers
@@ -15481,6 +15808,7 @@ http://www.redrose.net/john
 john@success.net
 
 From tru64-unix-managers  Wed Jun 12 17:20:27 1996
+Message-ID: <96076333621324.tru64-unix-managers.marc@archive.invalid>
 From: "Javier M. Pereira" <javier () sobrino ! eui ! upm ! es>
 Date: Wed, 12 Jun 1996 17:20:27 +0000
 To: tru64-unix-managers
@@ -15510,6 +15838,7 @@ Hi,
   _/_/   _/_/ 		 |   		Just ones & zeros
 
 From tru64-unix-managers  Wed Jun 12 16:47:25 1996
+Message-ID: <96076333621327.tru64-unix-managers.marc@archive.invalid>
 From: Javier Aida <jaida () gmd ! com ! pe>
 Date: Wed, 12 Jun 1996 16:47:25 +0000
 To: tru64-unix-managers
@@ -15534,6 +15863,7 @@ Lima - PERU
 %%%%%%%%%%%%%%%%%%%%%%%%%
 
 From tru64-unix-managers  Wed Jun 12 16:46:00 1996
+Message-ID: <96076333621338.tru64-unix-managers.marc@archive.invalid>
 From: KPOOTS () gects ! ge ! com ( (Kent Poots \(416\)491-9318, Systems Support  () SYS$UPDATE:r
 Date: Wed, 12 Jun 1996 16:46:00 +0000
 To: tru64-unix-managers
@@ -15560,6 +15890,7 @@ GE Capital Technology Services
 Unix Gopher ;-)
 
 From tru64-unix-managers  Wed Jun 12 16:06:32 1996
+Message-ID: <96076333621316.tru64-unix-managers.marc@archive.invalid>
 From: Stephane.Branchoux () univ-perp ! fr (stephane BRANCHOUX)
 Date: Wed, 12 Jun 1996 16:06:32 +0000
 To: tru64-unix-managers
@@ -15579,6 +15910,7 @@ Thanks in advance.
                    stephane BRANCHOUX
 
 From tru64-unix-managers  Wed Jun 12 15:42:20 1996
+Message-ID: <96076333621339.tru64-unix-managers.marc@archive.invalid>
 From: Clifford Krieger <ckrieger () psi ! prc ! com>
 Date: Wed, 12 Jun 1996 15:42:20 +0000
 To: tru64-unix-managers
@@ -15609,6 +15941,7 @@ Thanks,
 ckrieger@psi.prc.com
 
 From tru64-unix-managers  Wed Jun 12 15:25:49 1996
+Message-ID: <96076333621323.tru64-unix-managers.marc@archive.invalid>
 From: "Sheryl A. Campbell" <campbell () lvc ! edu>
 Date: Wed, 12 Jun 1996 15:25:49 +0000
 To: tru64-unix-managers
@@ -15651,6 +15984,7 @@ Thanks for your expertise!
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 From tru64-unix-managers  Wed Jun 12 14:59:26 1996
+Message-ID: <96076333621322.tru64-unix-managers.marc@archive.invalid>
 From: jain () smuhep1 ! physics ! smu ! edu (Rakesh Jain)
 Date: Wed, 12 Jun 1996 14:59:26 +0000
 To: tru64-unix-managers
@@ -15670,6 +16004,7 @@ Rakesh
 ----
 
 From tru64-unix-managers  Wed Jun 12 14:46:59 1996
+Message-ID: <96076333621341.tru64-unix-managers.marc@archive.invalid>
 From: bull () storm ! simpson ! edu (Troy Bull)
 Date: Wed, 12 Jun 1996 14:46:59 +0000
 To: tru64-unix-managers
@@ -15689,6 +16024,7 @@ update these?
  * *       http://www.simpson.edu/~bull
 
 From tru64-unix-managers  Wed Jun 12 14:34:33 1996
+Message-ID: <96076333621321.tru64-unix-managers.marc@archive.invalid>
 From: Kalle.Flodkvist () its ! uu ! se (Kalle Flodkvist)
 Date: Wed, 12 Jun 1996 14:34:33 +0000
 To: tru64-unix-managers
@@ -15741,6 +16077,7 @@ Sweden                Telephone:      +46 18 18 78 63
 ********************************************************************
 
 From tru64-unix-managers  Wed Jun 12 14:26:16 1996
+Message-ID: <96076333621318.tru64-unix-managers.marc@archive.invalid>
 From: Don Newcomer <newcomer () dickinson ! edu>
 Date: Wed, 12 Jun 1996 14:26:16 +0000
 To: tru64-unix-managers
@@ -15771,6 +16108,7 @@ newcomer@dickinson.edu                                       P.O. Box 1773
                    "If God is your co-pilot, switch seats!"
 
 From tru64-unix-managers  Wed Jun 12 14:22:06 1996
+Message-ID: <96076333621334.tru64-unix-managers.marc@archive.invalid>
 From: "Samuel R. Washburn" <samw () toccoafalls ! edu>
 Date: Wed, 12 Jun 1996 14:22:06 +0000
 To: tru64-unix-managers
@@ -15784,6 +16122,7 @@ Samuel R. Washburn  <samw@toccoafalls.edu>
 Toccoa Falls College -- Internet Systems Operations
 
 From tru64-unix-managers  Wed Jun 12 14:14:53 1996
+Message-ID: <96076333621317.tru64-unix-managers.marc@archive.invalid>
 From: bull () storm ! simpson ! edu (Troy Bull)
 Date: Wed, 12 Jun 1996 14:14:53 +0000
 To: tru64-unix-managers
@@ -15802,6 +16141,7 @@ Thanks in Advance
  * *       http://www.simpson.edu/~bull
 
 From tru64-unix-managers  Wed Jun 12 14:11:00 1996
+Message-ID: <96076333621340.tru64-unix-managers.marc@archive.invalid>
 From: Ry Jones <RJONES () hbsi ! com>
 Date: Wed, 12 Jun 1996 14:11:00 +0000
 To: tru64-unix-managers
@@ -15836,6 +16176,7 @@ rjones@hbsi.com, rjones@wicker.com (http://www.wicker.com)
 HBSI, 411-108th Avenue NE, Suite 800, Bellevue, WA 98004  
 
 From tru64-unix-managers  Wed Jun 12 13:43:46 1996
+Message-ID: <96076333621313.tru64-unix-managers.marc@archive.invalid>
 From: M.C.PIETERS () sc ! dlo ! nl
 Date: Wed, 12 Jun 1996 13:43:46 +0000
 To: tru64-unix-managers
@@ -15857,6 +16198,7 @@ SC-DLO
 the Netherlands
 
 From tru64-unix-managers  Wed Jun 12 13:43:03 1996
+Message-ID: <96076333621315.tru64-unix-managers.marc@archive.invalid>
 From: Aharon Schkolnik <aharon () healdb ! matat ! health ! gov ! il>
 Date: Wed, 12 Jun 1996 13:43:03 +0000
 To: tru64-unix-managers
@@ -15886,6 +16228,7 @@ Steffen's was the one that worked.
   impatient. - Ethics Of The Fathers Ch. 2     |
 
 From tru64-unix-managers  Wed Jun 12 13:24:43 1996
+Message-ID: <96076333621328.tru64-unix-managers.marc@archive.invalid>
 From: pcwood () uniblab ! ocis ! temple ! edu (Paul Wood)
 Date: Wed, 12 Jun 1996 13:24:43 +0000
 To: tru64-unix-managers
@@ -15915,6 +16258,7 @@ We are running OSF3.2 on an AlphaServer 2100 4/200.
 -=( pcwood@uniblab.ocis.temple.edu     Temple University Computer Services)=-
 
 From tru64-unix-managers  Wed Jun 12 13:24:18 1996
+Message-ID: <96076333621314.tru64-unix-managers.marc@archive.invalid>
 From: jjb13 () psu ! edu (Jim Beatty)
 Date: Wed, 12 Jun 1996 13:24:18 +0000
 To: tru64-unix-managers
@@ -15940,6 +16284,7 @@ Thanks!
                                         Penn State Physics Dept.
 
 From tru64-unix-managers  Wed Jun 12 12:08:45 1996
+Message-ID: <96076333621311.tru64-unix-managers.marc@archive.invalid>
 From: Lukas Rosenthaler <rosenth () foto ! chemie ! unibas ! ch>
 Date: Wed, 12 Jun 1996 12:08:45 +0000
 To: tru64-unix-managers
@@ -15964,6 +16309,7 @@ The machine has a new PowerStom 3d30 graphics card, and in order to use X, You
  +----------------------------------------------------------------------------+
 
 From tru64-unix-managers  Wed Jun 12 10:36:00 1996
+Message-ID: <96076333621342.tru64-unix-managers.marc@archive.invalid>
 From: valerie caro <VALERIE () coins ! cs ! umass ! edu>
 Date: Wed, 12 Jun 1996 10:36:00 +0000
 To: tru64-unix-managers
@@ -15997,6 +16343,7 @@ Thanks
 Valerie Caro
 
 From tru64-unix-managers  Wed Jun 12 09:25:40 1996
+Message-ID: <96076333621325.tru64-unix-managers.marc@archive.invalid>
 From: "Rasana P. Atreya" <Rasana.Atreya () library ! ucsf ! edu>
 Date: Wed, 12 Jun 1996 09:25:40 +0000
 To: tru64-unix-managers
@@ -16035,6 +16382,7 @@ Rasana
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 From tru64-unix-managers  Wed Jun 12 08:43:23 1996
+Message-ID: <96076333621306.tru64-unix-managers.marc@archive.invalid>
 From: Craig Makin <Craig_Makin.DOLA () notes ! dola ! wa ! gov ! au>
 Date: Wed, 12 Jun 1996 08:43:23 +0000
 To: tru64-unix-managers
@@ -16074,6 +16422,7 @@ directions. Once again, thanks to those who replied and commented.
       Perth, Australia
 
 From tru64-unix-managers  Wed Jun 12 08:37:26 1996
+Message-ID: <96076333621312.tru64-unix-managers.marc@archive.invalid>
 From: candalom () itsi ! disa ! mil
 Date: Wed, 12 Jun 1996 08:37:26 +0000
 To: tru64-unix-managers
@@ -16109,6 +16458,7 @@ X-MARC-Message: https://marc.info/?l=tru64-unix-managers&m=96076333621312
      
 
 From tru64-unix-managers  Wed Jun 12 08:19:59 1996
+Message-ID: <96076333621310.tru64-unix-managers.marc@archive.invalid>
 From: Dexel - Durban <dexel-db () iafrica ! com>
 Date: Wed, 12 Jun 1996 08:19:59 +0000
 To: tru64-unix-managers
@@ -16175,6 +16525,7 @@ email : carl@dexel.co.za      	| Fax : 27 31 2660340		|
 ----------------------------------------------------------------
 
 From tru64-unix-managers  Wed Jun 12 08:13:35 1996
+Message-ID: <96076333621308.tru64-unix-managers.marc@archive.invalid>
 From: Thodsaporn Phuttasupa <cctho () mahidol ! ac ! th>
 Date: Wed, 12 Jun 1996 08:13:35 +0000
 To: tru64-unix-managers
@@ -16220,6 +16571,7 @@ must be removed. See DU-3.2C release notes in section 4.2.9.
 ===============================================================================
 
 From tru64-unix-managers  Wed Jun 12 02:45:08 1996
+Message-ID: <96076333621307.tru64-unix-managers.marc@archive.invalid>
 From: System Manager <sysman () homer ! bus ! miami ! edu>
 Date: Wed, 12 Jun 1996 02:45:08 +0000
 To: tru64-unix-managers
@@ -16258,6 +16610,7 @@ University of Miami
 ____________________________________________________________________
 
 From tru64-unix-managers  Wed Jun 12 00:07:43 1996
+Message-ID: <96076333621301.tru64-unix-managers.marc@archive.invalid>
 From: "Gordon T. Sutton, Jr." <remarque () avana ! net>
 Date: Wed, 12 Jun 1996 00:07:43 +0000
 To: tru64-unix-managers
@@ -16267,6 +16620,7 @@ X-MARC-Message: https://marc.info/?l=tru64-unix-managers&m=96076333621301
 PLEASE ADVISE IF YOU CAN FURNISH THE ABOVE. IT WILL BE FOR A 286 MACHINE
 
 From tru64-unix-managers  Tue Jun 11 22:20:57 1996
+Message-ID: <96076333621305.tru64-unix-managers.marc@archive.invalid>
 From: Dave Sinnott <dave () persimmon ! com>
 Date: Tue, 11 Jun 1996 22:20:57 +0000
 To: tru64-unix-managers
@@ -16287,6 +16641,7 @@ Persimmon IT, Inc
 dave@persimmon.com
 
 From tru64-unix-managers  Tue Jun 11 21:59:30 1996
+Message-ID: <96076333621304.tru64-unix-managers.marc@archive.invalid>
 From: Jon Everett <jon () jws ! com>
 Date: Tue, 11 Jun 1996 21:59:30 +0000
 To: tru64-unix-managers
@@ -16315,6 +16670,7 @@ release of DU.
  
 
 From tru64-unix-managers  Tue Jun 11 21:22:08 1996
+Message-ID: <96076333621302.tru64-unix-managers.marc@archive.invalid>
 From: Dave Sinnott <dave () persimmon ! com>
 Date: Tue, 11 Jun 1996 21:22:08 +0000
 To: tru64-unix-managers
@@ -16335,6 +16691,7 @@ Persimmon IT, Inc
 dave@persimmon.com
 
 From tru64-unix-managers  Tue Jun 11 19:55:16 1996
+Message-ID: <96076333621300.tru64-unix-managers.marc@archive.invalid>
 From: John Banghart <john () success ! net>
 Date: Tue, 11 Jun 1996 19:55:16 +0000
 To: tru64-unix-managers
@@ -16354,6 +16711,7 @@ http://www.redrose.net/john
 john@success.net
 
 From tru64-unix-managers  Tue Jun 11 19:09:23 1996
+Message-ID: <96076333621299.tru64-unix-managers.marc@archive.invalid>
 From: Robert Honore <robert () digi-data ! com>
 Date: Tue, 11 Jun 1996 19:09:23 +0000
 To: tru64-unix-managers
@@ -16374,6 +16732,7 @@ Yours Sincerely,
 Robert Honore.
 
 From tru64-unix-managers  Tue Jun 11 18:46:26 1996
+Message-ID: <96076333621298.tru64-unix-managers.marc@archive.invalid>
 From: Tim Mooney <mooney () dogbert ! cc ! ndsu ! NoDak ! edu>
 Date: Tue, 11 Jun 1996 18:46:26 +0000
 To: tru64-unix-managers
@@ -16519,6 +16878,7 @@ Room 242-J6, IACC Bldg.                 (701) 231-8541 (FAX)
 North Dakota State University, Fargo, ND 58105
 
 From tru64-unix-managers  Tue Jun 11 18:34:49 1996
+Message-ID: <96076333621297.tru64-unix-managers.marc@archive.invalid>
 From: Phil Rand <prand () paul ! spu ! edu>
 Date: Tue, 11 Jun 1996 18:34:49 +0000
 To: tru64-unix-managers
@@ -16577,6 +16937,7 @@ configuration file, I'm willing to act as the clearinghouse.
 ---------------------------------------------------------------------------
 
 From tru64-unix-managers  Tue Jun 11 17:46:24 1996
+Message-ID: <96076333621296.tru64-unix-managers.marc@archive.invalid>
 From: "Pam Woods, Systems Manager" <axsymgr () UAA ! ALASKA ! EDU>
 Date: Tue, 11 Jun 1996 17:46:24 +0000
 To: tru64-unix-managers
@@ -16600,6 +16961,7 @@ Univ. Of Alaska Ak
 axsymgr@uaa.alaska.edu
 
 From tru64-unix-managers  Tue Jun 11 17:41:14 1996
+Message-ID: <96076333621295.tru64-unix-managers.marc@archive.invalid>
 From: "Sheryl A. Campbell" <campbell () lvc ! edu>
 Date: Tue, 11 Jun 1996 17:41:14 +0000
 To: tru64-unix-managers
@@ -16632,6 +16994,7 @@ Thanks for your expertise!
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 From tru64-unix-managers  Tue Jun 11 17:14:49 1996
+Message-ID: <96076333621303.tru64-unix-managers.marc@archive.invalid>
 From: "Kimberly G. Madison" <kmadison () logicon ! com>
 Date: Tue, 11 Jun 1996 17:14:49 +0000
 To: tru64-unix-managers
@@ -16659,6 +17022,7 @@ X-MARC-Message: https://marc.info/?l=tru64-unix-managers&m=96076333621303
      
 
 From tru64-unix-managers  Tue Jun 11 17:11:28 1996
+Message-ID: <96076333621294.tru64-unix-managers.marc@archive.invalid>
 From: rosy () LAGUNA ! EPCC ! EDU
 Date: Tue, 11 Jun 1996 17:11:28 +0000
 To: tru64-unix-managers
@@ -16674,6 +17038,7 @@ existing data to the same tape?All ideas are welcome, I'll summarize.
 Thanks in advance.
 
 From tru64-unix-managers  Tue Jun 11 16:57:05 1996
+Message-ID: <96076333621293.tru64-unix-managers.marc@archive.invalid>
 From: "Michael R. Kline" <mike () lib ! utexas ! edu>
 Date: Tue, 11 Jun 1996 16:57:05 +0000
 To: tru64-unix-managers
@@ -16840,6 +17205,7 @@ ROUTINE NAME                            sim94_intr
  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 From tru64-unix-managers  Tue Jun 11 16:35:52 1996
+Message-ID: <96076333621291.tru64-unix-managers.marc@archive.invalid>
 From: Dan Notov <danno () large ! com>
 Date: Tue, 11 Jun 1996 16:35:52 +0000
 To: tru64-unix-managers
@@ -16865,6 +17231,7 @@ Thanks for your help, all!
      +-----------------------------------------------------------+
 
 From tru64-unix-managers  Tue Jun 11 16:28:36 1996
+Message-ID: <96076333621292.tru64-unix-managers.marc@archive.invalid>
 From: "Michael R. Kline" <mike () lib ! utexas ! edu>
 Date: Tue, 11 Jun 1996 16:28:36 +0000
 To: tru64-unix-managers
@@ -16981,6 +17348,7 @@ BUS #                         x0000
  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 From tru64-unix-managers  Tue Jun 11 15:51:48 1996
+Message-ID: <96076333621290.tru64-unix-managers.marc@archive.invalid>
 From: kum () runpmx ! rutgers ! edu (Gerfried Kumbartzki)
 Date: Tue, 11 Jun 1996 15:51:48 +0000
 To: tru64-unix-managers
@@ -17005,6 +17373,7 @@ Gerfried Kumbartzki
 Rutgers, Physics Department
 
 From tru64-unix-managers  Tue Jun 11 14:38:19 1996
+Message-ID: <96076333621289.tru64-unix-managers.marc@archive.invalid>
 From: Harald Lundberg <hl () tekla ! fi>
 Date: Tue, 11 Jun 1996 14:38:19 +0000
 To: tru64-unix-managers
@@ -17030,6 +17399,7 @@ Harald Lundberg <hl@tekla.fi>;Tekla Oy,Koronakatu 1,FIN-02210,ESPOO,FINLAND
 tel +358-{0-8879449work,0-8039489fax,0-8026752,11-2418013res,50-5578303mob)
 
 From tru64-unix-managers  Tue Jun 11 14:09:09 1996
+Message-ID: <96076333621288.tru64-unix-managers.marc@archive.invalid>
 From: MARCO () astbo3 ! bo ! astro ! it
 Date: Tue, 11 Jun 1996 14:09:09 +0000
 To: tru64-unix-managers
@@ -17047,6 +17417,7 @@ X-MARC-Message: https://marc.info/?l=tru64-unix-managers&m=96076333621288
 	Bologna Astronomical Observatory
 
 From tru64-unix-managers  Tue Jun 11 12:25:17 1996
+Message-ID: <96076333621286.tru64-unix-managers.marc@archive.invalid>
 From: Ray Bellis <Ray.Bellis () psy ! ox ! ac ! uk>
 Date: Tue, 11 Jun 1996 12:25:17 +0000
 To: tru64-unix-managers
@@ -17074,6 +17445,7 @@ Ray.
 / \ / /  /  <http://www.mrc-bbc.ox.ac.uk/~rpb> <mailto:Ray.Bellis@psy.ox.ac.uk>
 
 From tru64-unix-managers  Tue Jun 11 09:49:20 1996
+Message-ID: <96076333621287.tru64-unix-managers.marc@archive.invalid>
 From: Dexel - Durban <dexel-db () iafrica ! com>
 Date: Tue, 11 Jun 1996 09:49:20 +0000
 To: tru64-unix-managers
@@ -17109,6 +17481,7 @@ email : dexel-db@iafrica.com  	| Fax : 27 31 2660340		|
 ----------------------------------------------------------------
 
 From tru64-unix-managers  Tue Jun 11 08:25:00 1996
+Message-ID: <96076333621277.tru64-unix-managers.marc@archive.invalid>
 From: Mak Andrew <Andrew.Mak () MIS ! SYDNEY ! nestleau ! nestle ! com>
 Date: Tue, 11 Jun 1996 08:25:00 +0000
 To: tru64-unix-managers
@@ -17144,6 +17517,7 @@ I will summarize. Thanks in advance.
 Andrew Mak
 
 From tru64-unix-managers  Tue Jun 11 07:14:15 1996
+Message-ID: <96076333621285.tru64-unix-managers.marc@archive.invalid>
 From: Pierre Didierjean <cisitm () albert ! cad ! cea ! fr>
 Date: Tue, 11 Jun 1996 07:14:15 +0000
 To: tru64-unix-managers
@@ -17183,6 +17557,7 @@ Thanks.
 Pierre
 
 From tru64-unix-managers  Tue Jun 11 06:46:42 1996
+Message-ID: <96076333621281.tru64-unix-managers.marc@archive.invalid>
 From: Peter Bivesand <PetBi () UNIT ! LiU ! SE>
 Date: Tue, 11 Jun 1996 06:46:42 +0000
 To: tru64-unix-managers
@@ -17224,6 +17599,7 @@ Finger bive@styra.lidac.liu.se for PGP public-key.
 ************************************************************
 
 From tru64-unix-managers  Tue Jun 11 06:04:40 1996
+Message-ID: <96076333621284.tru64-unix-managers.marc@archive.invalid>
 From: Dexel - Durban <dexel-db () iafrica ! com>
 Date: Tue, 11 Jun 1996 06:04:40 +0000
 To: tru64-unix-managers
@@ -17245,6 +17621,7 @@ email : dexel-db@iafrica.com  	| Fax : 27 31 2660340		|
 ----------------------------------------------------------------
 
 From tru64-unix-managers  Tue Jun 11 06:00:34 1996
+Message-ID: <96076333621283.tru64-unix-managers.marc@archive.invalid>
 From: Dexel - Durban <dexel-db () iafrica ! com>
 Date: Tue, 11 Jun 1996 06:00:34 +0000
 To: tru64-unix-managers
@@ -17270,6 +17647,7 @@ email : dexel-db@iafrica.com  	| Fax : 27 31 2660340		|
 ----------------------------------------------------------------
 
 From tru64-unix-managers  Tue Jun 11 05:57:01 1996
+Message-ID: <96076333621282.tru64-unix-managers.marc@archive.invalid>
 From: Dexel - Durban <dexel-db () iafrica ! com>
 Date: Tue, 11 Jun 1996 05:57:01 +0000
 To: tru64-unix-managers
@@ -17298,6 +17676,7 @@ email : dexel-db@iafrica.com  	| Fax : 27 31 2660340		|
 ----------------------------------------------------------------
 
 From tru64-unix-managers  Tue Jun 11 01:40:47 1996
+Message-ID: <96076333621280.tru64-unix-managers.marc@archive.invalid>
 From: ssides () goblin ! wr ! usgs ! gov
 Date: Tue, 11 Jun 1996 01:40:47 +0000
 To: tru64-unix-managers
@@ -17317,6 +17696,7 @@ Stuart
 ssides@goblin.wr.usgs.gov
 
 From tru64-unix-managers  Mon Jun 10 22:07:07 1996
+Message-ID: <96076333621276.tru64-unix-managers.marc@archive.invalid>
 From: Javier Aida <jaida () gmd ! com ! pe>
 Date: Mon, 10 Jun 1996 22:07:07 +0000
 To: tru64-unix-managers
@@ -17363,6 +17743,7 @@ Lima - PERU
 %%%%%%%%%%%%%%%%%%%%%%%%%
 
 From tru64-unix-managers  Mon Jun 10 20:38:20 1996
+Message-ID: <96076333621275.tru64-unix-managers.marc@archive.invalid>
 From: nagu () amteva ! com
 Date: Mon, 10 Jun 1996 20:38:20 +0000
 To: tru64-unix-managers
@@ -17405,6 +17786,7 @@ Glen Allen, VA 23060
 ------------------------------------------------------------------------------
 
 From tru64-unix-managers  Mon Jun 10 18:53:28 1996
+Message-ID: <96076333621270.tru64-unix-managers.marc@archive.invalid>
 From: "Javier M. Pereira" <javier () sobrino ! eui ! upm ! es>
 Date: Mon, 10 Jun 1996 18:53:28 +0000
 To: tru64-unix-managers
@@ -17507,6 +17889,7 @@ Hi,
   _/_/   _/_/ 		 |   		Just ones & zeros
 
 From tru64-unix-managers  Mon Jun 10 18:43:27 1996
+Message-ID: <96076333621274.tru64-unix-managers.marc@archive.invalid>
 From: Ray "The Dragon" Lauff <ray () thunder ! ocis ! temple ! edu>
 Date: Mon, 10 Jun 1996 18:43:27 +0000
 To: tru64-unix-managers
@@ -17561,6 +17944,7 @@ Ray
 Ray Lauff : ray@thunder.ocis.temple.edu : (215) 204-5678 : Temple University
 
 From tru64-unix-managers  Mon Jun 10 18:32:00 1996
+Message-ID: <96076333621278.tru64-unix-managers.marc@archive.invalid>
 From: "Mudge, Ron" <MUDGER () msmail ! odc ! edu>
 Date: Mon, 10 Jun 1996 18:32:00 +0000
 To: tru64-unix-managers
@@ -17588,6 +17972,7 @@ mudger@odc.edu
  
 
 From tru64-unix-managers  Mon Jun 10 18:30:06 1996
+Message-ID: <96076333621273.tru64-unix-managers.marc@archive.invalid>
 From: John Banghart <john () success ! net>
 Date: Mon, 10 Jun 1996 18:30:06 +0000
 To: tru64-unix-managers
@@ -17615,6 +18000,7 @@ http://www.redrose.net/john
 john@success.net
 
 From tru64-unix-managers  Mon Jun 10 17:29:45 1996
+Message-ID: <96076333621272.tru64-unix-managers.marc@archive.invalid>
 From: Erik Green <longshot () IC ! mankato ! mn ! us>
 Date: Mon, 10 Jun 1996 17:29:45 +0000
 To: tru64-unix-managers
@@ -17652,6 +18038,7 @@ Technician,
 Internet Connections
 
 From tru64-unix-managers  Mon Jun 10 16:44:17 1996
+Message-ID: <96076333621269.tru64-unix-managers.marc@archive.invalid>
 From: Javier Aida <jaida () gmd ! com ! pe>
 Date: Mon, 10 Jun 1996 16:44:17 +0000
 To: tru64-unix-managers
@@ -17684,6 +18071,7 @@ Lima - PERU
 %%%%%%%%%%%%%%%%%%%%%%%%%
 
 From tru64-unix-managers  Mon Jun 10 16:26:39 1996
+Message-ID: <96076333621268.tru64-unix-managers.marc@archive.invalid>
 From: Jeff Feld <hmoa02!jfeld () sdrnr1 ! aud ! alcatel ! com>
 Date: Mon, 10 Jun 1996 16:26:39 +0000
 To: tru64-unix-managers
@@ -17719,6 +18107,7 @@ jeff feld
 email:	jfeld@sdrnr1.aud.alcatel.com
 
 From tru64-unix-managers  Mon Jun 10 15:55:28 1996
+Message-ID: <96076333621267.tru64-unix-managers.marc@archive.invalid>
 From: Roger Apps <ax74 () dial ! pipex ! com>
 Date: Mon, 10 Jun 1996 15:55:28 +0000
 To: tru64-unix-managers
@@ -17746,6 +18135,7 @@ Roger Apps
 NWB UK.
 
 From tru64-unix-managers  Mon Jun 10 14:05:42 1996
+Message-ID: <96076333621266.tru64-unix-managers.marc@archive.invalid>
 From: ccksb () trentu ! ca (Ken Brown)
 Date: Mon, 10 Jun 1996 14:05:42 +0000
 To: tru64-unix-managers
@@ -17768,6 +18158,7 @@ Ken Brown / kbrown@trentu.ca / tel: (705)748-1540 / fax: (705)748-1635
 ----------------------------------------------------------------------
 
 From tru64-unix-managers  Mon Jun 10 13:31:29 1996
+Message-ID: <96078613510343.tru64-unix-managers.marc@archive.invalid>
 From: alpha-osf-manager email acct <osf () python ! corning ! com>
 Date: Mon, 10 Jun 1996 13:31:29 +0000
 To: tru64-unix-managers
@@ -17784,6 +18175,7 @@ if so, what's the subscription address
                                                                              
 
 From tru64-unix-managers  Mon Jun 10 13:04:58 1996
+Message-ID: <96076333621265.tru64-unix-managers.marc@archive.invalid>
 From: Justin Richardson <justin.richardson () citicorp ! com>
 Date: Mon, 10 Jun 1996 13:04:58 +0000
 To: tru64-unix-managers
@@ -17815,6 +18207,7 @@ the UNIX server?
 Regards,
 
 From tru64-unix-managers  Mon Jun 10 11:04:34 1996
+Message-ID: <96076333621264.tru64-unix-managers.marc@archive.invalid>
 From: Gerhard Nolte <gnolte () gwdg ! de>
 Date: Mon, 10 Jun 1996 11:04:34 +0000
 To: tru64-unix-managers
@@ -17920,6 +18313,7 @@ Email: gnolte@gwdg.de   Voice: +49-551-5176-716  Fax:  +49-551-709-2704
 Max-Planck-Institut fuer Stroemungsforschung, 37073 Goettingen, Germany
 
 From tru64-unix-managers  Mon Jun 10 10:39:32 1996
+Message-ID: <96076333621263.tru64-unix-managers.marc@archive.invalid>
 From: Bruce Graham <bruce () cns ! ed ! ac ! uk>
 Date: Mon, 10 Jun 1996 10:39:32 +0000
 To: tru64-unix-managers
@@ -17945,6 +18339,7 @@ Edinburgh EH8 9LW                 fax      +44 131 650 6626
 -----------------------------------------------------------------
 
 From tru64-unix-managers  Mon Jun 10 10:37:12 1996
+Message-ID: <96076333621262.tru64-unix-managers.marc@archive.invalid>
 From: Paul Key <p.g.key () bham ! ac ! uk>
 Date: Mon, 10 Jun 1996 10:37:12 +0000
 To: tru64-unix-managers
@@ -17981,6 +18376,7 @@ Thanks for any help!!!
 Paul
 
 From tru64-unix-managers  Mon Jun 10 06:25:15 1996
+Message-ID: <96076333621261.tru64-unix-managers.marc@archive.invalid>
 From: Aharon Schkolnik <aharon () healdb ! matat ! health ! gov ! il>
 Date: Mon, 10 Jun 1996 06:25:15 +0000
 To: tru64-unix-managers
@@ -18068,6 +18464,7 @@ TIA.
   impatient. - Ethics Of The Fathers Ch. 2     |
 
 From tru64-unix-managers  Sun Jun 09 23:55:03 1996
+Message-ID: <96076333621260.tru64-unix-managers.marc@archive.invalid>
 From: "Mahendra Vallabh (Mike)" <mike () phys ! waikato ! ac ! nz>
 Date: Sun, 09 Jun 1996 23:55:03 +0000
 To: tru64-unix-managers
@@ -18110,6 +18507,7 @@ Jon Buchanan, Zuerich, Switzerland
 Knut Helleboe     
 
 From tru64-unix-managers  Sun Jun 09 10:49:32 1996
+Message-ID: <96076333621259.tru64-unix-managers.marc@archive.invalid>
 From: Graham Orndorff <gorndorf () mv ! us ! adobe ! com>
 Date: Sun, 09 Jun 1996 10:49:32 +0000
 To: tru64-unix-managers
@@ -18125,6 +18523,7 @@ Thanks for any help,
 -graham
 
 From tru64-unix-managers  Sun Jun 09 10:21:22 1996
+Message-ID: <96076333621258.tru64-unix-managers.marc@archive.invalid>
 From: "Stanley R. Shaw III" <srshaw3 () alpha1 ! excell ! net>
 Date: Sun, 09 Jun 1996 10:21:22 +0000
 To: tru64-unix-managers
@@ -18167,6 +18566,7 @@ Fax:   (413) 525-8740           P.O. Box 425
 srshaw3@alpha1.excell.net       East Longmeadow, MA  01028
 
 From tru64-unix-managers  Sun Jun 09 08:04:44 1996
+Message-ID: <96076333621257.tru64-unix-managers.marc@archive.invalid>
 From: Thodsaporn Phuttasupa <cctho () mahidol ! ac ! th>
 Date: Sun, 09 Jun 1996 08:04:44 +0000
 To: tru64-unix-managers
@@ -18207,6 +18607,7 @@ I was selected when install the OS.
 ===============================================================================
 
 From tru64-unix-managers  Sun Jun 09 07:54:58 1996
+Message-ID: <96076333621256.tru64-unix-managers.marc@archive.invalid>
 From: Thodsaporn Phuttasupa <cctho () mahidol ! ac ! th>
 Date: Sun, 09 Jun 1996 07:54:58 +0000
 To: tru64-unix-managers
@@ -18654,6 +19055,7 @@ byBzdWNoIGZpbGUgb3IgZGlyZWN0b3J5DQoqKiogRXhpdCA0DQpTdG9wLg0K
 ---905010674-2078917053-834306898=:14319--
 
 From tru64-unix-managers  Sat Jun 08 20:44:17 1996
+Message-ID: <96076333621255.tru64-unix-managers.marc@archive.invalid>
 From: Cesar Arriaga Egues <cesar () arrakis ! es>
 Date: Sat, 08 Jun 1996 20:44:17 +0000
 To: tru64-unix-managers
@@ -19091,6 +19493,7 @@ VU5JWDJET1MuVEFCUEsFBgAAAAANAA0A2gIAAHZMAAAAAA==
 ------ =_NextPart_000_01BB557B.735C7C80--
 
 From tru64-unix-managers  Fri Jun 07 19:57:50 1996
+Message-ID: <96076333621254.tru64-unix-managers.marc@archive.invalid>
 From: "Sheryl A. Campbell" <campbell () lvc ! edu>
 Date: Fri, 07 Jun 1996 19:57:50 +0000
 To: tru64-unix-managers
@@ -19655,6 +20058,7 @@ North Vancouver, B.C.		| fax  : (604) 984-1795
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 From tru64-unix-managers  Fri Jun 07 19:05:05 1996
+Message-ID: <96076333621253.tru64-unix-managers.marc@archive.invalid>
 From: Gyula Szokoly <szgyula () skysrv ! Pha ! Jhu ! EDU>
 Date: Fri, 07 Jun 1996 19:05:05 +0000
 To: tru64-unix-managers
@@ -19679,6 +20083,7 @@ Thanks in advance,
   Gyula Szokoly
 
 From tru64-unix-managers  Fri Jun 07 18:52:37 1996
+Message-ID: <96076333621252.tru64-unix-managers.marc@archive.invalid>
 From: Jeff Higgins <HIGGINS () aces ! k12 ! ct ! us>
 Date: Fri, 07 Jun 1996 18:52:37 +0000
 To: tru64-unix-managers
@@ -19826,6 +20231,7 @@ second Web site on one server (one Alpha, two http packages), please enlighten
 me!
 
 From tru64-unix-managers  Fri Jun 07 16:32:44 1996
+Message-ID: <96076333621251.tru64-unix-managers.marc@archive.invalid>
 From: bull () storm ! simpson ! edu (Troy Bull)
 Date: Fri, 07 Jun 1996 16:32:44 +0000
 To: tru64-unix-managers
@@ -19850,6 +20256,7 @@ Thanks in Aadvance
  * *       http://www.simpson.edu/~bull
 
 From tru64-unix-managers  Fri Jun 07 16:15:31 1996
+Message-ID: <96076333621242.tru64-unix-managers.marc@archive.invalid>
 From: Craig Makin <Craig_Makin.DOLA () notes ! dola ! wa ! gov ! au>
 Date: Fri, 07 Jun 1996 16:15:31 +0000
 To: tru64-unix-managers
@@ -19885,6 +20292,7 @@ created by our code developers.
        Perth, Australia
 
 From tru64-unix-managers  Fri Jun 07 14:36:39 1996
+Message-ID: <96076333621250.tru64-unix-managers.marc@archive.invalid>
 From: Magali.Bernard () univ-st-etienne ! fr (Magali BERNARD)
 Date: Fri, 07 Jun 1996 14:36:39 +0000
 To: tru64-unix-managers
@@ -19911,6 +20319,7 @@ CRITeR - 23 rue du Dr Paul Michelon
 Tel: 77.48.50.62
 
 From tru64-unix-managers  Fri Jun 07 14:14:09 1996
+Message-ID: <96076333621249.tru64-unix-managers.marc@archive.invalid>
 From: behrooz () rudolf ! nscl ! msu ! edu (Kevin Behrooz)
 Date: Fri, 07 Jun 1996 14:14:09 +0000
 To: tru64-unix-managers
@@ -19988,6 +20397,7 @@ use of the 'retry' and 'retrans' options you shouldn't have to wait too
 long when a filesystem becomes unavailable.
 
 From tru64-unix-managers  Fri Jun 07 13:23:33 1996
+Message-ID: <96076333621246.tru64-unix-managers.marc@archive.invalid>
 From: Vince LaCava <vlacava () magicnet ! net>
 Date: Fri, 07 Jun 1996 13:23:33 +0000
 To: tru64-unix-managers
@@ -20004,6 +20414,7 @@ Vince LaCava
 GTI Telecom
 
 From tru64-unix-managers  Fri Jun 07 13:08:10 1996
+Message-ID: <96076333621245.tru64-unix-managers.marc@archive.invalid>
 From: felippe () tritium ! fis ! unb ! br (J !  Felippe Beaklini)
 Date: Fri, 07 Jun 1996 13:08:10 +0000
 To: tru64-unix-managers
@@ -20122,6 +20533,7 @@ Thanks again for taken care to answer this question.
 Felippe
 
 From tru64-unix-managers  Fri Jun 07 11:02:00 1996
+Message-ID: <96076333621240.tru64-unix-managers.marc@archive.invalid>
 From: Juhani.Koskela () ivo ! fi
 Date: Fri, 07 Jun 1996 11:02:00 +0000
 To: tru64-unix-managers
@@ -20143,6 +20555,7 @@ editor ?
 What are the needed setting etc. ?
 
 From tru64-unix-managers  Fri Jun 07 09:47:10 1996
+Message-ID: <96076333621243.tru64-unix-managers.marc@archive.invalid>
 From: Kalle.Flodkvist () its ! uu ! se (Kalle Flodkvist)
 Date: Fri, 07 Jun 1996 09:47:10 +0000
 To: tru64-unix-managers
@@ -20173,6 +20586,7 @@ Sweden                Telephone:      +46 18 18 78 63
 ********************************************************************
 
 From tru64-unix-managers  Fri Jun 07 08:21:03 1996
+Message-ID: <96076333621241.tru64-unix-managers.marc@archive.invalid>
 From: Magali.Bernard () univ-st-etienne ! fr (Magali BERNARD)
 Date: Fri, 07 Jun 1996 08:21:03 +0000
 To: tru64-unix-managers
@@ -20201,6 +20615,7 @@ CRITeR - 23 rue du Dr Paul Michelon
 Tel: 77.48.50.62
 
 From tru64-unix-managers  Fri Jun 07 05:00:10 1996
+Message-ID: <96076333621244.tru64-unix-managers.marc@archive.invalid>
 From: randy () computron ! com (Randy Styka)
 Date: Fri, 07 Jun 1996 05:00:10 +0000
 To: tru64-unix-managers
@@ -20230,6 +20645,7 @@ bb1@axe.humboldt.edu wrote:
 +-----------------------------------------------------------------+
 
 From tru64-unix-managers  Fri Jun 07 03:39:00 1996
+Message-ID: <96076333621239.tru64-unix-managers.marc@archive.invalid>
 From: Surash Natarajan <SURASH () omc ! otis ! utc ! com>
 Date: Fri, 07 Jun 1996 03:39:00 +0000
 To: tru64-unix-managers
@@ -20385,6 +20801,7 @@ OTIS Engineering Centre - Penang, Malaysia
 surash@omc.otis.utc.com
 
 From tru64-unix-managers  Fri Jun 07 00:43:57 1996
+Message-ID: <96076333621238.tru64-unix-managers.marc@archive.invalid>
 From: ruben () garnet ! berkeley ! edu (Ruben Zelwer)
 Date: Fri, 07 Jun 1996 00:43:57 +0000
 To: tru64-unix-managers
@@ -20422,6 +20839,7 @@ University of California at Berkeley
 Information Systems and Technology              ruben@garnet.berkeley.edu
 
 From tru64-unix-managers  Fri Jun 07 00:11:58 1996
+Message-ID: <96076333621237.tru64-unix-managers.marc@archive.invalid>
 From: Peter Beerli <beerli () genetics ! washington ! edu>
 Date: Fri, 07 Jun 1996 00:11:58 +0000
 To: tru64-unix-managers
@@ -20458,6 +20876,7 @@ Home:(206) 527-9906, Fax:(206) 543-0754; GMT+0800.
 WWW://evolution.genetics.washington.edu/PBhtmls/beerli.html
 
 From tru64-unix-managers  Thu Jun 06 23:20:56 1996
+Message-ID: <96076333621236.tru64-unix-managers.marc@archive.invalid>
 From: thlis () bpc ! co ! nz (Information Systems)
 Date: Thu, 06 Jun 1996 23:20:56 +0000
 To: tru64-unix-managers
@@ -20500,6 +20919,7 @@ New Zealand
 ----------
 
 From tru64-unix-managers  Thu Jun 06 21:42:04 1996
+Message-ID: <96076333621235.tru64-unix-managers.marc@archive.invalid>
 From: Utility Muffin Research Kitchen <ddiehl () carleton ! edu>
 Date: Thu, 06 Jun 1996 21:42:04 +0000
 To: tru64-unix-managers
@@ -20519,6 +20939,7 @@ as well as sending them to the wuftpd maintainer.
 				 Carleton College
 
 From tru64-unix-managers  Thu Jun 06 21:10:14 1996
+Message-ID: <96076333621234.tru64-unix-managers.marc@archive.invalid>
 From: Phil Rand <prand () paul ! spu ! edu>
 Date: Thu, 06 Jun 1996 21:10:14 +0000
 To: tru64-unix-managers
@@ -20549,6 +20970,7 @@ post a followup summary.
 ---------------------------------------------------------------------------
 
 From tru64-unix-managers  Thu Jun 06 20:24:52 1996
+Message-ID: <96076333621233.tru64-unix-managers.marc@archive.invalid>
 From: rem () MATH ! AMS ! ORG
 Date: Thu, 06 Jun 1996 20:24:52 +0000
 To: tru64-unix-managers
@@ -20666,6 +21088,7 @@ System Administrator
 American Mathematical Society
 
 From tru64-unix-managers  Thu Jun 06 19:27:37 1996
+Message-ID: <96076333621231.tru64-unix-managers.marc@archive.invalid>
 From: "DEBRULER, BONNIE" <DEBRULER () eglin ! af ! mil>
 Date: Thu, 06 Jun 1996 19:27:37 +0000
 To: tru64-unix-managers
@@ -20720,6 +21143,7 @@ debruler@eglin.af.mil
       Shalimar, FL  32579     Fax     (904) 729-2550
 
 From tru64-unix-managers  Thu Jun 06 19:22:15 1996
+Message-ID: <96076333621232.tru64-unix-managers.marc@archive.invalid>
 From: spicoli <bdi () thecore ! com>
 Date: Thu, 06 Jun 1996 19:22:15 +0000
 To: tru64-unix-managers
@@ -20736,6 +21160,7 @@ it.  Thanx for all your help
 Chris Rossi
 
 From tru64-unix-managers  Thu Jun 06 18:00:05 1996
+Message-ID: <96076333621229.tru64-unix-managers.marc@archive.invalid>
 From: Javier Scanlan <javier.scanlan () syc ! com ! mx>
 Date: Thu, 06 Jun 1996 18:00:05 +0000
 To: tru64-unix-managers
@@ -20757,6 +21182,7 @@ Thanx in advance
 Javier Scanlan
 
 From tru64-unix-managers  Thu Jun 06 17:45:47 1996
+Message-ID: <96076333621230.tru64-unix-managers.marc@archive.invalid>
 From: Harold Bussey <bussey () ebvx02 ! draper ! com>
 Date: Thu, 06 Jun 1996 17:45:47 +0000
 To: tru64-unix-managers
@@ -20779,6 +21205,7 @@ Cambridge, MA
 bussey@draper.com
 
 From tru64-unix-managers  Thu Jun 06 16:23:27 1996
+Message-ID: <96076333621228.tru64-unix-managers.marc@archive.invalid>
 From: Anita D Litteer <amc () inel ! gov>
 Date: Thu, 06 Jun 1996 16:23:27 +0000
 To: tru64-unix-managers
@@ -21067,6 +21494,7 @@ Idaho Falls, ID 83415-2603
 ______________________________________________________________________
 
 From tru64-unix-managers  Thu Jun 06 16:15:47 1996
+Message-ID: <96076333621227.tru64-unix-managers.marc@archive.invalid>
 From: Joel Caven <cavenj () odo ! msoe ! edu>
 Date: Thu, 06 Jun 1996 16:15:47 +0000
 To: tru64-unix-managers
@@ -21112,6 +21540,7 @@ P.O. Box 93506
 Milwaukee, WI 53203
 
 From tru64-unix-managers  Thu Jun 06 15:36:07 1996
+Message-ID: <96076333621225.tru64-unix-managers.marc@archive.invalid>
 From: crittend () storm ! simpson ! edu (Paul Crittenden)
 Date: Thu, 06 Jun 1996 15:36:07 +0000
 To: tru64-unix-managers
@@ -21130,6 +21559,7 @@ Simpson College
 e-mail: crittend@storm.simpson.edu
 
 From tru64-unix-managers  Thu Jun 06 14:45:17 1996
+Message-ID: <96076333621224.tru64-unix-managers.marc@archive.invalid>
 From: Eduard Formanek <eda () krv ! pvt ! cz>
 Date: Thu, 06 Jun 1996 14:45:17 +0000
 To: tru64-unix-managers
@@ -21156,6 +21586,7 @@ I will sumarize it later. Thank you very much !!!
  *********************************************************************
 
 From tru64-unix-managers  Thu Jun 06 14:41:50 1996
+Message-ID: <96076333621221.tru64-unix-managers.marc@archive.invalid>
 From: Jeff Higgins <HIGGINS () aces ! k12 ! ct ! us>
 Date: Thu, 06 Jun 1996 14:41:50 +0000
 To: tru64-unix-managers
@@ -21181,6 +21612,7 @@ Area Cooperative Educational Services
 Hamden CT
 
 From tru64-unix-managers  Thu Jun 06 14:09:35 1996
+Message-ID: <96076333621222.tru64-unix-managers.marc@archive.invalid>
 From: dtpdgkd () chpd26 ! dot ! state ! ga ! us
 Date: Thu, 06 Jun 1996 14:09:35 +0000
 To: tru64-unix-managers
@@ -21204,6 +21636,7 @@ Gary Daniels
 DOT GIS Liaison GaDOT
 
 From tru64-unix-managers  Thu Jun 06 13:30:32 1996
+Message-ID: <96076333621220.tru64-unix-managers.marc@archive.invalid>
 From: Vince LaCava <vlacava () magicnet ! net>
 Date: Thu, 06 Jun 1996 13:30:32 +0000
 To: tru64-unix-managers
@@ -21252,6 +21685,7 @@ kernal configuration file:
  device disk     rza8      at scsi1     drive     70
 
 From tru64-unix-managers  Thu Jun 06 11:31:16 1996
+Message-ID: <96076333621218.tru64-unix-managers.marc@archive.invalid>
 From: "Christopher C. Stevenson" <csteven () kelvin ! physics ! mun ! ca>
 Date: Thu, 06 Jun 1996 11:31:16 +0000
 To: tru64-unix-managers
@@ -21286,6 +21720,7 @@ URL: http://www.physics.mun.ca/~csteven
 ======================================================================
 
 From tru64-unix-managers  Thu Jun 06 11:09:42 1996
+Message-ID: <96076333621217.tru64-unix-managers.marc@archive.invalid>
 From: Antonia Gomez <antonia () fib ! upc ! es>
 Date: Thu, 06 Jun 1996 11:09:42 +0000
 To: tru64-unix-managers
@@ -21302,6 +21737,7 @@ Thanks in advanced.
 e-mail: antonia@fib.upc.es
 
 From tru64-unix-managers  Thu Jun 06 08:52:56 1996
+Message-ID: <96076333621223.tru64-unix-managers.marc@archive.invalid>
 From: "H. Blakely Williford" <blakew () mlm ! fuller ! com>
 Date: Thu, 06 Jun 1996 08:52:56 +0000
 To: tru64-unix-managers
@@ -21373,6 +21809,7 @@ thank you all again.
 +--------------------------+------------------------------------------------+
 
 From tru64-unix-managers  Thu Jun 06 07:34:19 1996
+Message-ID: <96076333621216.tru64-unix-managers.marc@archive.invalid>
 From: Harald Baumgartner <hmb () rosat ! mpe-garching ! mpg ! de>
 Date: Thu, 06 Jun 1996 07:34:19 +0000
 To: tru64-unix-managers
@@ -21405,6 +21842,7 @@ There is another theory which states that this has already happened.
 				Douglas Adams
 
 From tru64-unix-managers  Thu Jun 06 06:38:51 1996
+Message-ID: <96076333621215.tru64-unix-managers.marc@archive.invalid>
 From: "Mahendra Vallabh (Mike)" <mike () phys ! waikato ! ac ! nz>
 Date: Thu, 06 Jun 1996 06:38:51 +0000
 To: tru64-unix-managers
@@ -21450,6 +21888,7 @@ A psychiatrist is a fellow who asks you a lot of expensive questions your
 wife asks for nothing
 
 From tru64-unix-managers  Thu Jun 06 06:09:45 1996
+Message-ID: <96076333621214.tru64-unix-managers.marc@archive.invalid>
 From: Mark Davies <mark () Comp ! VUW ! AC ! NZ>
 Date: Thu, 06 Jun 1996 06:09:45 +0000
 To: tru64-unix-managers
@@ -21473,6 +21912,7 @@ cheers
 mark
 
 From tru64-unix-managers  Thu Jun 06 03:37:00 1996
+Message-ID: <96076333621213.tru64-unix-managers.marc@archive.invalid>
 From: Surash Natarajan <SURASH () omc ! otis ! utc ! com>
 Date: Thu, 06 Jun 1996 03:37:00 +0000
 To: tru64-unix-managers
@@ -21583,6 +22023,7 @@ much appreciated.
 *surash@omc.otis.utc.com
 
 From tru64-unix-managers  Wed Jun 05 22:58:51 1996
+Message-ID: <96076333621211.tru64-unix-managers.marc@archive.invalid>
 From: Jon Everett <jon () jws ! com>
 Date: Wed, 05 Jun 1996 22:58:51 +0000
 To: tru64-unix-managers
@@ -21606,6 +22047,7 @@ or ejected from their drives ) ?
  
 
 From tru64-unix-managers  Wed Jun 05 22:51:53 1996
+Message-ID: <96076333621212.tru64-unix-managers.marc@archive.invalid>
 From: nick () alldata ! com (Frank "Nick" Riley)
 Date: Wed, 05 Jun 1996 22:51:53 +0000
 To: tru64-unix-managers
@@ -21731,6 +22173,7 @@ later
     
 
 From tru64-unix-managers  Wed Jun 05 21:23:28 1996
+Message-ID: <96076333621209.tru64-unix-managers.marc@archive.invalid>
 From: rem () MATH ! AMS ! ORG
 Date: Wed, 05 Jun 1996 21:23:28 +0000
 To: tru64-unix-managers
@@ -21762,6 +22205,7 @@ System Administrator
 American Mathematical Society
 
 From tru64-unix-managers  Wed Jun 05 21:10:14 1996
+Message-ID: <96076333621208.tru64-unix-managers.marc@archive.invalid>
 From: "Bruce B. Platt, Ph.D." <bbp () comport ! com>
 Date: Wed, 05 Jun 1996 21:10:14 +0000
 To: tru64-unix-managers
@@ -21956,6 +22400,7 @@ host.domain# /usr/lib/sendmail -bd -q30m
 --------------37122F563605--
 
 From tru64-unix-managers  Wed Jun 05 20:15:24 1996
+Message-ID: <96076333621207.tru64-unix-managers.marc@archive.invalid>
 From: Anita D Litteer <amc () inel ! gov>
 Date: Wed, 05 Jun 1996 20:15:24 +0000
 To: tru64-unix-managers
@@ -21993,6 +22438,7 @@ Idaho Falls, ID 83415-2603
 ______________________________________________________________________
 
 From tru64-unix-managers  Wed Jun 05 19:35:44 1996
+Message-ID: <96076333621206.tru64-unix-managers.marc@archive.invalid>
 From: Erik Green <longshot () IC ! mankato ! mn ! us>
 Date: Wed, 05 Jun 1996 19:35:44 +0000
 To: tru64-unix-managers
@@ -22027,6 +22473,7 @@ Internet Connections
 erik@ic.mankato.mn.us
 
 From tru64-unix-managers  Wed Jun 05 18:27:39 1996
+Message-ID: <96076333621205.tru64-unix-managers.marc@archive.invalid>
 From: Joel Caven <cavenj () odo ! msoe ! edu>
 Date: Wed, 05 Jun 1996 18:27:39 +0000
 To: tru64-unix-managers
@@ -22059,6 +22506,7 @@ P.O. Box 93506
 Milwaukee, WI 53203
 
 From tru64-unix-managers  Wed Jun 05 18:15:42 1996
+Message-ID: <96076333621204.tru64-unix-managers.marc@archive.invalid>
 From: Erik Green <longshot () IC ! mankato ! mn ! us>
 Date: Wed, 05 Jun 1996 18:15:42 +0000
 To: tru64-unix-managers
@@ -22216,6 +22664,7 @@ erik@ic.mankato.mn.us
 ----- End Included Message -----
 
 From tru64-unix-managers  Wed Jun 05 18:03:34 1996
+Message-ID: <96076333621202.tru64-unix-managers.marc@archive.invalid>
 From: Paul Key <p.g.key () bham ! ac ! uk>
 Date: Wed, 05 Jun 1996 18:03:34 +0000
 To: tru64-unix-managers
@@ -22235,6 +22684,7 @@ Any help much appreciated
 Paul
 
 From tru64-unix-managers  Wed Jun 05 17:25:19 1996
+Message-ID: <96076333621203.tru64-unix-managers.marc@archive.invalid>
 From: "Christopher C. Stevenson" <csteven () kelvin ! physics ! mun ! ca>
 Date: Wed, 05 Jun 1996 17:25:19 +0000
 To: tru64-unix-managers
@@ -22271,6 +22721,7 @@ St. John's, Newfoundland, CANADA  A1B 3X7
 URL: http://www.physics.mun.ca/~csteven
 
 From tru64-unix-managers  Wed Jun 05 16:46:24 1996
+Message-ID: <96076333621200.tru64-unix-managers.marc@archive.invalid>
 From: Javier Scanlan <javier.scanlan () syc ! com ! mx>
 Date: Wed, 05 Jun 1996 16:46:24 +0000
 To: tru64-unix-managers
@@ -22290,6 +22741,7 @@ Thanx in advance
 Javier Scanlan
 
 From tru64-unix-managers  Wed Jun 05 16:46:22 1996
+Message-ID: <96076333621210.tru64-unix-managers.marc@archive.invalid>
 From: Barb Baker <baker.barb () tchden ! org>
 Date: Wed, 05 Jun 1996 16:46:22 +0000
 To: tru64-unix-managers
@@ -22424,6 +22876,7 @@ Denver, Colorado		Email: baker.barb@tchden.org
 ---------------------------------------------------------------------------
 
 From tru64-unix-managers  Wed Jun 05 16:30:09 1996
+Message-ID: <96076333621201.tru64-unix-managers.marc@archive.invalid>
 From: Erik Green <longshot () IC ! mankato ! mn ! us>
 Date: Wed, 05 Jun 1996 16:30:09 +0000
 To: tru64-unix-managers
@@ -22482,6 +22935,7 @@ Internet Connections
 erik@ic.mankato.mn.us
 
 From tru64-unix-managers  Wed Jun 05 16:17:44 1996
+Message-ID: <96076333621226.tru64-unix-managers.marc@archive.invalid>
 From: Jean-Loup.Risler () genetique ! uvsq ! fr (Jean-Loup Risler)
 Date: Wed, 05 Jun 1996 16:17:44 +0000
 To: tru64-unix-managers
@@ -22677,6 +23131,7 @@ Andrzej Stochniol
 as@advasoft.com
 
 From tru64-unix-managers  Wed Jun 05 16:07:13 1996
+Message-ID: <96076333621186.tru64-unix-managers.marc@archive.invalid>
 From: Craig Makin <Craig_Makin.DOLA () notes ! dola ! wa ! gov ! au>
 Date: Wed, 05 Jun 1996 16:07:13 +0000
 To: tru64-unix-managers
@@ -23102,6 +23557,7 @@ Unix Support Specialist
 Sydney TSC.
 
 From tru64-unix-managers  Wed Jun 05 15:22:24 1996
+Message-ID: <96078613510281.tru64-unix-managers.marc@archive.invalid>
 From: alpha-osf-manager email acct <osf () python ! corning ! com>
 Date: Wed, 05 Jun 1996 15:22:24 +0000
 To: tru64-unix-managers
@@ -23125,6 +23581,7 @@ the MAKEDEV man page does not mention this
                                                                              
 
 From tru64-unix-managers  Wed Jun 05 15:05:00 1996
+Message-ID: <96076333621195.tru64-unix-managers.marc@archive.invalid>
 From: Andre Paige <apaige () idulab ! gov>
 Date: Wed, 05 Jun 1996 15:05:00 +0000
 To: tru64-unix-managers
@@ -23148,6 +23605,7 @@ Thanks
 Andre'
 
 From tru64-unix-managers  Wed Jun 05 14:52:11 1996
+Message-ID: <96076333621198.tru64-unix-managers.marc@archive.invalid>
 From: behrooz () rudolf ! nscl ! msu ! edu (Kevin Behrooz)
 Date: Wed, 05 Jun 1996 14:52:11 +0000
 To: tru64-unix-managers
@@ -23197,6 +23655,7 @@ provide.
 Kevin Behrooz
 
 From tru64-unix-managers  Wed Jun 05 13:49:31 1996
+Message-ID: <96076333621190.tru64-unix-managers.marc@archive.invalid>
 From: Stephane.Branchoux () univ-perp ! fr (stephane BRANCHOUX)
 Date: Wed, 05 Jun 1996 13:49:31 +0000
 To: tru64-unix-managers
@@ -23215,6 +23674,7 @@ Any help would be appreciated.
 Thanks                 stephane BRANCHOUX
 
 From tru64-unix-managers  Wed Jun 05 13:45:13 1996
+Message-ID: <96078613510277.tru64-unix-managers.marc@archive.invalid>
 From: alpha-osf-manager email acct <osf () python ! corning ! com>
 Date: Wed, 05 Jun 1996 13:45:13 +0000
 To: tru64-unix-managers
@@ -23230,6 +23690,7 @@ subject says it all
                                                                              
 
 From tru64-unix-managers  Wed Jun 05 13:37:16 1996
+Message-ID: <96076333621193.tru64-unix-managers.marc@archive.invalid>
 From: Chris Stoddart <C.P.Stoddart () open ! ac ! uk>
 Date: Wed, 05 Jun 1996 13:37:16 +0000
 To: tru64-unix-managers
@@ -23261,6 +23722,7 @@ Systems Manager, Dept. of Physics, * I didn't even know they were Catholic
 The Open University, U.K.          *  http://physics.open.ac.uk/~cstoddar/
 
 From tru64-unix-managers  Wed Jun 05 13:04:47 1996
+Message-ID: <96076333621192.tru64-unix-managers.marc@archive.invalid>
 From: Mark Zander <zander () sheridanc ! on ! ca>
 Date: Wed, 05 Jun 1996 13:04:47 +0000
 To: tru64-unix-managers
@@ -23284,6 +23746,7 @@ Oakville, Ont.	    "..i'm a little source code, stderr and stdout.
 L6H 2L1             here is my input and here is my out... (enzo01)"
 
 From tru64-unix-managers  Wed Jun 05 12:52:13 1996
+Message-ID: <96076333621191.tru64-unix-managers.marc@archive.invalid>
 From: Barry Raveendran Greene <barry () singnet ! com ! sg>
 Date: Wed, 05 Jun 1996 12:52:13 +0000
 To: tru64-unix-managers
@@ -23359,6 +23822,7 @@ tChDaHVhIEtvb24gVGVjayA8a29vbnRlY2tAc2luZ25ldC5jb20uc2c+
 -----END PGP PUBLIC KEY BLOCK-----
 
 From tru64-unix-managers  Wed Jun 05 11:44:45 1996
+Message-ID: <96076333621189.tru64-unix-managers.marc@archive.invalid>
 From: Magali.Bernard () univ-st-etienne ! fr (Magali BERNARD)
 Date: Wed, 05 Jun 1996 11:44:45 +0000
 To: tru64-unix-managers
@@ -23396,6 +23860,7 @@ CRITeR - 23 rue du Dr Paul Michelon
 Tel: 77.48.50.62
 
 From tru64-unix-managers  Wed Jun 05 11:31:23 1996
+Message-ID: <96076333621188.tru64-unix-managers.marc@archive.invalid>
 From: Harald Lundberg <hl () tekla ! fi>
 Date: Wed, 05 Jun 1996 11:31:23 +0000
 To: tru64-unix-managers
@@ -23420,6 +23885,7 @@ Harald Lundberg <hl@tekla.fi>;Tekla Oy,Koronakatu 1,FIN-02210,ESPOO,FINLAND
 tel +358-{0-8879449work,0-8039489fax,0-8026752,11-2418013res,50-5578303mob)
 
 From tru64-unix-managers  Wed Jun 05 10:22:25 1996
+Message-ID: <96076333621196.tru64-unix-managers.marc@archive.invalid>
 From: jackb () pgw ! picker ! com (Jack Burton)
 Date: Wed, 05 Jun 1996 10:22:25 +0000
 To: tru64-unix-managers
@@ -23440,6 +23906,7 @@ Thanks,
 Jack
 
 From tru64-unix-managers  Wed Jun 05 10:07:00 1996
+Message-ID: <96076333621185.tru64-unix-managers.marc@archive.invalid>
 From: Juhani.Koskela () ivo ! fi
 Date: Wed, 05 Jun 1996 10:07:00 +0000
 To: tru64-unix-managers
@@ -23462,6 +23929,7 @@ There is also one hardware requirement:
      non-volatile ram option DJ-30APS-AA (What it is ?)
 
 From tru64-unix-managers  Wed Jun 05 10:01:30 1996
+Message-ID: <96076333621194.tru64-unix-managers.marc@archive.invalid>
 From: "Dan Lawless" <DAN () coastal ! edu>
 Date: Wed, 05 Jun 1996 10:01:30 +0000
 To: tru64-unix-managers
@@ -23490,6 +23958,7 @@ Systems Administration
 Coastal Carolina University
 
 From tru64-unix-managers  Wed Jun 05 09:46:46 1996
+Message-ID: <96076333621187.tru64-unix-managers.marc@archive.invalid>
 From: Isaac <I.O.Oribioye () herts ! ac ! uk>
 Date: Wed, 05 Jun 1996 09:46:46 +0000
 To: tru64-unix-managers
@@ -23527,6 +23996,7 @@ Isaac Oribioye
 manxioa@herts.ac.uk
 
 From tru64-unix-managers  Wed Jun 05 09:46:00 1996
+Message-ID: <96076333621199.tru64-unix-managers.marc@archive.invalid>
 From: "H. Blakely Williford" <blakew () mlm ! fuller ! com>
 Date: Wed, 05 Jun 1996 09:46:00 +0000
 To: tru64-unix-managers
@@ -23576,6 +24046,7 @@ echo "fbsysd38: finish time " `date +"%T"`
 +--------------------------+------------------------------------------------+
 
 From tru64-unix-managers  Wed Jun 05 05:14:51 1996
+Message-ID: <96076333621184.tru64-unix-managers.marc@archive.invalid>
 From: Murat Balci <balci () bornova ! ege ! edu ! tr>
 Date: Wed, 05 Jun 1996 05:14:51 +0000
 To: tru64-unix-managers
@@ -23785,6 +24256,7 @@ s-mail : Ege Universitesi B.A.U.M - Bornova, IZMIR, TURKIYE.
 e-mail : balci@bornova.ege.edu.tr   Phone :+(90)(232)3881080-253
 
 From tru64-unix-managers  Tue Jun 04 21:31:21 1996
+Message-ID: <96076333621182.tru64-unix-managers.marc@archive.invalid>
 From: Cesar Arriaga Egues <cesar () arrakis ! es>
 Date: Tue, 04 Jun 1996 21:31:21 +0000
 To: tru64-unix-managers
@@ -23806,6 +24278,7 @@ Pamplona
 e-mail: cesar@arrakis.es
 
 From tru64-unix-managers  Tue Jun 04 20:55:49 1996
+Message-ID: <96076333621183.tru64-unix-managers.marc@archive.invalid>
 From: Rudi Boerner <rb () mpib-tuebingen ! mpg ! de>
 Date: Tue, 04 Jun 1996 20:55:49 +0000
 To: tru64-unix-managers
@@ -23847,6 +24320,7 @@ rb
        :-) :-) :-) :-) :-) :-) :-) :-) :-) :-) :-) :-) :-) :-) :-) :-) :-)
 
 From tru64-unix-managers  Tue Jun 04 18:44:23 1996
+Message-ID: <96076333621179.tru64-unix-managers.marc@archive.invalid>
 From: "Javier M. Pereira" <javier () sobrino ! eui ! upm ! es>
 Date: Tue, 04 Jun 1996 18:44:23 +0000
 To: tru64-unix-managers
@@ -23893,6 +24367,7 @@ Hi,
   _/_/   _/_/ 		 |   		Just ones & zeros
 
 From tru64-unix-managers  Tue Jun 04 17:55:53 1996
+Message-ID: <96076333621181.tru64-unix-managers.marc@archive.invalid>
 From: rosy () LAGUNA ! EPCC ! EDU
 Date: Tue, 04 Jun 1996 17:55:53 +0000
 To: tru64-unix-managers
@@ -23931,6 +24406,7 @@ George Chaltas of DEC.
 I haven't used some, I just found them. I hope this help.
 
 From tru64-unix-managers  Tue Jun 04 16:16:07 1996
+Message-ID: <96076333621178.tru64-unix-managers.marc@archive.invalid>
 From: david.w.chapman () USSEV ! mail ! abb ! com
 Date: Tue, 04 Jun 1996 16:16:07 +0000
 To: tru64-unix-managers
@@ -24167,6 +24643,7 @@ TEMP        = 65728
                                 david.w.chapman@ussev.mail.abb.com
 
 From tru64-unix-managers  Tue Jun 04 15:55:32 1996
+Message-ID: <96076333621180.tru64-unix-managers.marc@archive.invalid>
 From: nick () alldata ! com (Frank "Nick" Riley)
 Date: Tue, 04 Jun 1996 15:55:32 +0000
 To: tru64-unix-managers
@@ -24184,6 +24661,7 @@ X-MARC-Message: https://marc.info/?l=tru64-unix-managers&m=96076333621180
     able to learn anything yet. Any suggestions??
 
 From tru64-unix-managers  Tue Jun 04 15:26:54 1996
+Message-ID: <96076333621175.tru64-unix-managers.marc@archive.invalid>
 From: Craig Morgan <C.Morgan () soc ! staffs ! ac ! uk>
 Date: Tue, 04 Jun 1996 15:26:54 +0000
 To: tru64-unix-managers
@@ -24238,6 +24716,7 @@ Craig
  ======================================================================
 
 From tru64-unix-managers  Tue Jun 04 14:35:40 1996
+Message-ID: <96076333621197.tru64-unix-managers.marc@archive.invalid>
 From: "J. Dubois (Analog S.I.)" <j_dubois () analog ! ca>
 Date: Tue, 04 Jun 1996 14:35:40 +0000
 To: tru64-unix-managers
@@ -24261,6 +24740,7 @@ Thanks,
 /jean
 
 From tru64-unix-managers  Tue Jun 04 14:32:22 1996
+Message-ID: <96076333621176.tru64-unix-managers.marc@archive.invalid>
 From: Don Weyel <weyel () bme ! unc ! edu>
 Date: Tue, 04 Jun 1996 14:32:22 +0000
 To: tru64-unix-managers
@@ -24323,6 +24803,7 @@ Chapel Hill, NC 27599
                     ---------------------------
 
 From tru64-unix-managers  Tue Jun 04 14:31:40 1996
+Message-ID: <96076333621177.tru64-unix-managers.marc@archive.invalid>
 From: "Christopher C. Stevenson" <csteven () kelvin ! physics ! mun ! ca>
 Date: Tue, 04 Jun 1996 14:31:40 +0000
 To: tru64-unix-managers
@@ -24392,6 +24873,7 @@ St. John's, Newfoundland, CANADA  A1B 3X7
 URL: http://www.physics.mun.ca/~csteven
 
 From tru64-unix-managers  Tue Jun 04 13:17:00 1996
+Message-ID: <96076333621173.tru64-unix-managers.marc@archive.invalid>
 From: "Christopher C. Stevenson" <csteven () kelvin ! physics ! mun ! ca>
 Date: Tue, 04 Jun 1996 13:17:00 +0000
 To: tru64-unix-managers
@@ -24468,6 +24950,7 @@ St. John's, Newfoundland, CANADA  A1B 3X7
 URL: http://www.physics.mun.ca/~csteven
 
 From tru64-unix-managers  Tue Jun 04 11:28:58 1996
+Message-ID: <96076333621172.tru64-unix-managers.marc@archive.invalid>
 From: Chua Koon Teck <koonteck () singnet ! com ! sg>
 Date: Tue, 04 Jun 1996 11:28:58 +0000
 To: tru64-unix-managers
@@ -24515,6 +24998,7 @@ tChDaHVhIEtvb24gVGVjayA8a29vbnRlY2tAc2luZ25ldC5jb20uc2c+
 -----END PGP PUBLIC KEY BLOCK-----
 
 From tru64-unix-managers  Tue Jun 04 10:03:00 1996
+Message-ID: <96076333621174.tru64-unix-managers.marc@archive.invalid>
 From: "Mudge, Ron" <MUDGER () msmail ! odc ! edu>
 Date: Tue, 04 Jun 1996 10:03:00 +0000
 To: tru64-unix-managers
@@ -24545,6 +25029,7 @@ Ron Mudge
 mudger@odc.edu
 
 From tru64-unix-managers  Tue Jun 04 08:34:30 1996
+Message-ID: <96076333621166.tru64-unix-managers.marc@archive.invalid>
 From: mark_eddy () internet ! bunge ! com ! au
 Date: Tue, 04 Jun 1996 08:34:30 +0000
 To: tru64-unix-managers
@@ -24572,6 +25057,7 @@ Many thanks...
 +==================================================================+
 
 From tru64-unix-managers  Tue Jun 04 00:15:58 1996
+Message-ID: <96076333621152.tru64-unix-managers.marc@archive.invalid>
 From: "Miguel Santos Mattos" <mattos () kat02 ! thomsen ! pt>
 Date: Tue, 04 Jun 1996 00:15:58 +0000
 To: tru64-unix-managers
@@ -24607,6 +25093,7 @@ Miguel Mattos
 Miguel Santos Mattos
 
 From tru64-unix-managers  Mon Jun 03 23:33:07 1996
+Message-ID: <96076333621168.tru64-unix-managers.marc@archive.invalid>
 From: Andrew Brennan <brennan () crashprone ! hahnemann ! edu>
 Date: Mon, 03 Jun 1996 23:33:07 +0000
 To: tru64-unix-managers
@@ -24631,6 +25118,7 @@ X-MARC-Message: https://marc.info/?l=tru64-unix-managers&m=96076333621168
    andrew.  (brennan@crashprone.hahnemann.edu)
 
 From tru64-unix-managers  Mon Jun 03 23:30:21 1996
+Message-ID: <96076333621167.tru64-unix-managers.marc@archive.invalid>
 From: Javier Aida <jaida () gmd ! com ! pe>
 Date: Mon, 03 Jun 1996 23:30:21 +0000
 To: tru64-unix-managers
@@ -24666,6 +25154,7 @@ Lima - PERU
 %%%%%%%%%%%%%%%%%%%%%%%%%
 
 From tru64-unix-managers  Mon Jun 03 22:23:51 1996
+Message-ID: <96076333621164.tru64-unix-managers.marc@archive.invalid>
 From: Trevor Stott <trevor.stott () sheridanc ! on ! ca>
 Date: Mon, 03 Jun 1996 22:23:51 +0000
 To: tru64-unix-managers
@@ -24696,6 +25185,7 @@ Oakville, Ontario                              Fax:   (905) 815-4011
 ------------------------------------------------------------------------------
 
 From tru64-unix-managers  Mon Jun 03 21:24:37 1996
+Message-ID: <96076333621163.tru64-unix-managers.marc@archive.invalid>
 From: "Andrew C. Saylor" <asaylor () alpha ! comsource ! net>
 Date: Mon, 03 Jun 1996 21:24:37 +0000
 To: tru64-unix-managers
@@ -24739,6 +25229,7 @@ I will summarize.
 |0|-------------------------------------------------------------------|0|
 
 From tru64-unix-managers  Mon Jun 03 20:40:05 1996
+Message-ID: <96076333621162.tru64-unix-managers.marc@archive.invalid>
 From: "Sheryl A. Campbell" <campbell () lvc ! edu>
 Date: Mon, 03 Jun 1996 20:40:05 +0000
 To: tru64-unix-managers
@@ -24776,6 +25267,7 @@ Thanks for your expertise!
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 From tru64-unix-managers  Mon Jun 03 19:30:41 1996
+Message-ID: <96076333621160.tru64-unix-managers.marc@archive.invalid>
 From: rosy () LAGUNA ! EPCC ! EDU
 Date: Mon, 03 Jun 1996 19:30:41 +0000
 To: tru64-unix-managers
@@ -25001,6 +25493,7 @@ Office of Information Technology
                       
 
 From tru64-unix-managers  Mon Jun 03 19:27:30 1996
+Message-ID: <96076333621157.tru64-unix-managers.marc@archive.invalid>
 From: dtpdtdl () chpd17 ! dot ! state ! ga ! us
 Date: Mon, 03 Jun 1996 19:27:30 +0000
 To: tru64-unix-managers
@@ -25044,6 +25537,7 @@ leet_t@dot.state.ga.us
 *******************************************************************************
 
 From tru64-unix-managers  Mon Jun 03 19:23:50 1996
+Message-ID: <96076333621158.tru64-unix-managers.marc@archive.invalid>
 From: nicci () ny ! ox ! com
 Date: Mon, 03 Jun 1996 19:23:50 +0000
 To: tru64-unix-managers
@@ -25080,6 +25574,7 @@ Thanks in advance.
 |________________________________________________________________________|
 
 From tru64-unix-managers  Mon Jun 03 19:09:58 1996
+Message-ID: <96076333621156.tru64-unix-managers.marc@archive.invalid>
 From: Tim Mooney <mooney () dogbert ! cc ! ndsu ! NoDak ! edu>
 Date: Mon, 03 Jun 1996 19:09:58 +0000
 To: tru64-unix-managers
@@ -25127,6 +25622,7 @@ Room 242-J6, IACC Bldg.                 (701) 231-8541 (FAX)
 North Dakota State University, Fargo, ND 58105
 
 From tru64-unix-managers  Mon Jun 03 18:33:52 1996
+Message-ID: <96076333621155.tru64-unix-managers.marc@archive.invalid>
 From: Michel Cyr <cyrmiche () sidoci ! qc ! ca>
 Date: Mon, 03 Jun 1996 18:33:52 +0000
 To: tru64-unix-managers
@@ -25188,6 +25684,7 @@ Fax (514)252-7806
 Michel_Cyr@SIDOCI.qc.ca
 
 From tru64-unix-managers  Mon Jun 03 17:54:00 1996
+Message-ID: <96076333621144.tru64-unix-managers.marc@archive.invalid>
 From: "Bob Reinhardt" <bob.reinhardt () bdk ! com>
 Date: Mon, 03 Jun 1996 17:54:00 +0000
 To: tru64-unix-managers
@@ -25343,6 +25840,7 @@ Subject: SUMMARY: How to use additional LSM Volume space
 ----------
 
 From tru64-unix-managers  Mon Jun 03 17:22:18 1996
+Message-ID: <96076333621153.tru64-unix-managers.marc@archive.invalid>
 From: Lubos Kejzlar <kejzlar () zcu ! cz>
 Date: Mon, 03 Jun 1996 17:22:18 +0000
 To: tru64-unix-managers
@@ -25373,6 +25871,7 @@ Czech Republic                                      E-mail: kejzlar@zcu.cz
 --------------------------------------------------------------------------
 
 From tru64-unix-managers  Mon Jun 03 17:09:20 1996
+Message-ID: <96076333621151.tru64-unix-managers.marc@archive.invalid>
 From: SaundeJo () rf ! suny ! edu (Saunders, Joel)
 Date: Mon, 03 Jun 1996 17:09:20 +0000
 To: tru64-unix-managers
@@ -25435,6 +25934,7 @@ work today to do some shopping!!!
 .. Joel
 
 From tru64-unix-managers  Mon Jun 03 16:28:53 1996
+Message-ID: <96076333621165.tru64-unix-managers.marc@archive.invalid>
 From: Barb Baker <baker.barb () tchden ! org>
 Date: Mon, 03 Jun 1996 16:28:53 +0000
 To: tru64-unix-managers
@@ -25460,6 +25960,7 @@ Denver, Colorado		Email: baker.barb@tchden.org
 ---------------------------------------------------------------------------
 
 From tru64-unix-managers  Mon Jun 03 16:18:18 1996
+Message-ID: <96076333621154.tru64-unix-managers.marc@archive.invalid>
 From: ctn_reggie () mv3900 ! dexel ! co ! za
 Date: Mon, 03 Jun 1996 16:18:18 +0000
 To: tru64-unix-managers
@@ -25485,6 +25986,7 @@ X-MARC-Message: https://marc.info/?l=tru64-unix-managers&m=96076333621154
    --------------------------------------------------------------------------
 
 From tru64-unix-managers  Mon Jun 03 16:14:35 1996
+Message-ID: <96076333621147.tru64-unix-managers.marc@archive.invalid>
 From: Richard  Bornais <bornais () cae ! ca>
 Date: Mon, 03 Jun 1996 16:14:35 +0000
 To: tru64-unix-managers
@@ -25557,6 +26059,7 @@ error-file = /var/adm/font_server.log
 use-syslog = true
 
 From tru64-unix-managers  Mon Jun 03 16:03:03 1996
+Message-ID: <96076333621161.tru64-unix-managers.marc@archive.invalid>
 From: "Dan Lawless" <DAN () coastal ! edu>
 Date: Mon, 03 Jun 1996 16:03:03 +0000
 To: tru64-unix-managers
@@ -25592,6 +26095,7 @@ Dan Lawless
 Coastal Carolina University
 
 From tru64-unix-managers  Mon Jun 03 15:37:13 1996
+Message-ID: <96076333621145.tru64-unix-managers.marc@archive.invalid>
 From: Magali.Bernard () univ-st-etienne ! fr (Magali BERNARD)
 Date: Mon, 03 Jun 1996 15:37:13 +0000
 To: tru64-unix-managers
@@ -25614,6 +26118,7 @@ CRITeR - 23 rue du Dr Paul Michelon
 Tel: 77.48.50.62
 
 From tru64-unix-managers  Mon Jun 03 15:35:46 1996
+Message-ID: <96076333621146.tru64-unix-managers.marc@archive.invalid>
 From: ctn_reggie () mv3900 ! dexel ! co ! za
 Date: Mon, 03 Jun 1996 15:35:46 +0000
 To: tru64-unix-managers
@@ -25639,6 +26144,7 @@ X-MARC-Message: https://marc.info/?l=tru64-unix-managers&m=96076333621146
    --------------------------------------------------------------------------
 
 From tru64-unix-managers  Mon Jun 03 14:30:17 1996
+Message-ID: <96076333621159.tru64-unix-managers.marc@archive.invalid>
 From: grscott () grscott ! is ! ge ! com
 Date: Mon, 03 Jun 1996 14:30:17 +0000
 To: tru64-unix-managers
@@ -25683,6 +26189,7 @@ My original whimper was:
 >    ... do_dah, do_dah...
 
 From tru64-unix-managers  Mon Jun 03 11:42:18 1996
+Message-ID: <96076333621149.tru64-unix-managers.marc@archive.invalid>
 From: grscott () grscott ! is ! ge ! com
 Date: Mon, 03 Jun 1996 11:42:18 +0000
 To: tru64-unix-managers
@@ -25725,6 +26232,7 @@ Richard (grscott@is.ge.com)
     ... do_dah, do_dah... 
 
 From tru64-unix-managers  Mon Jun 03 11:35:46 1996
+Message-ID: <96076333621143.tru64-unix-managers.marc@archive.invalid>
 From: Gerhard Nolte <gnolte () gwdg ! de>
 Date: Mon, 03 Jun 1996 11:35:46 +0000
 To: tru64-unix-managers
@@ -25752,6 +26260,7 @@ Voice:  +49-551-5176-716
 Fax:	+49-551-5176-704
 
 From tru64-unix-managers  Mon Jun 03 08:18:22 1996
+Message-ID: <96076333621170.tru64-unix-managers.marc@archive.invalid>
 From: Jean-Loup.Risler () genetique ! uvsq ! fr (Jean-Loup Risler)
 Date: Mon, 03 Jun 1996 08:18:22 +0000
 To: tru64-unix-managers
@@ -25783,6 +26292,7 @@ Jean-Loup
 ---------------------------------------------------------------------
 
 From tru64-unix-managers  Mon Jun 03 07:47:29 1996
+Message-ID: <96076333621142.tru64-unix-managers.marc@archive.invalid>
 From: Murat Balci <balci () bornova ! ege ! edu ! tr>
 Date: Mon, 03 Jun 1996 07:47:29 +0000
 To: tru64-unix-managers
@@ -25805,6 +26315,7 @@ s-mail : Ege Universitesi B.A.U.M - Bornova, IZMIR, TURKIYE.
 e-mail : balci@bornova.ege.edu.tr   Phone :+(90)(232)3881080-253
 
 From tru64-unix-managers  Sun Jun 02 16:38:04 1996
+Message-ID: <96076333621148.tru64-unix-managers.marc@archive.invalid>
 From: "J. Dubois (Analog S.I.)" <j_dubois () analog ! ca>
 Date: Sun, 02 Jun 1996 16:38:04 +0000
 To: tru64-unix-managers
@@ -25862,6 +26373,7 @@ major reasons why we are not using it:
    just purchased ISDN routers instead.
 
 From tru64-unix-managers  Sun Jun 02 07:07:27 1996
+Message-ID: <96076333621141.tru64-unix-managers.marc@archive.invalid>
 From: "Mohan Mahajan" <MMAHAJAN () anand ! nddb ! ernet ! in>
 Date: Sun, 02 Jun 1996 07:07:27 +0000
 To: tru64-unix-managers
@@ -25890,6 +26402,7 @@ NDDB, Executive (Systems)
 Email : mmahajan@anand.nddb.ernet.in
 
 From tru64-unix-managers  Sat Jun 01 13:35:03 1996
+Message-ID: <96076333621139.tru64-unix-managers.marc@archive.invalid>
 From: "Eric Wyn Jones (01248-382407)" <e.w.jones () bangor ! ac ! uk>
 Date: Sat, 01 Jun 1996 13:35:03 +0000
 To: tru64-unix-managers
@@ -25907,6 +26420,7 @@ dev_t into a character string device name ?
  -----------------------------------------------------------------------
 
 From tru64-unix-managers  Sat Jun 01 05:46:23 1996
+Message-ID: <96076333621138.tru64-unix-managers.marc@archive.invalid>
 From: Chua Koon Teck <koonteck () singnet ! com ! sg>
 Date: Sat, 01 Jun 1996 05:46:23 +0000
 To: tru64-unix-managers
@@ -25954,6 +26468,7 @@ tChDaHVhIEtvb24gVGVjayA8a29vbnRlY2tAc2luZ25ldC5jb20uc2c+
 -----END PGP PUBLIC KEY BLOCK-----
 
 From tru64-unix-managers  Fri Jun 28 10:04:00 1996
+Message-ID: <96076333621657.tru64-unix-managers.marc@archive.invalid>
 From: Ry Jones <RJONES () hbsi ! com>
 Date: Fri, 28 Jun 1996 10:04:00 +0000
 To: tru64-unix-managers
@@ -25995,6 +26510,7 @@ rjones@hbsi.com, rjones@wicker.com (http://www.wicker.com)
 HBSI, 411-108th Avenue NE, Suite 800, Bellevue, WA 98004
 
 From tru64-unix-managers  Thu Jun 27 00:49:32 1996
+Message-ID: <96076333621601.tru64-unix-managers.marc@archive.invalid>
 From: Jay Shen <jshen () kidsat ! ucsd ! edu>
 Date: Thu, 27 Jun 1996 00:49:32 +0000
 To: tru64-unix-managers
@@ -26012,6 +26528,7 @@ TIA,
 Jay
 
 From tru64-unix-managers  Wed Jun 26 10:38:37 1996
+Message-ID: <96076333621566.tru64-unix-managers.marc@archive.invalid>
 From: "Loyd D. Patigayon" <loyd () nangka ! usc ! edu ! ph>
 Date: Wed, 26 Jun 1996 10:38:37 +0000
 To: tru64-unix-managers
@@ -26037,6 +26554,7 @@ Any ideas would be very much appreciated!
 Loyd
 
 From tru64-unix-managers  Thu Jun 20 21:00:06 1996
+Message-ID: <96076333621492.tru64-unix-managers.marc@archive.invalid>
 From: "Thomas L. Barbagallo" <TLBarbagallo () smtpgate ! read ! tasc ! com>
 Date: Thu, 20 Jun 1996 21:00:06 +0000
 To: tru64-unix-managers
@@ -26055,6 +26573,7 @@ Reston, VA
 tlbarbagallo@tasc.com
 
 From tru64-unix-managers  Fri Jun 14 12:49:18 1996
+Message-ID: <96076333621381.tru64-unix-managers.marc@archive.invalid>
 From: UFPEL - CPMET <ufpelrm () eu ! ansp ! br>
 Date: Fri, 14 Jun 1996 12:49:18 +0000
 To: tru64-unix-managers
@@ -26201,6 +26720,7 @@ Universidade Federal de Pelotas - Centro de Pesquisas Meteorologicas
 Pelotas, RS, Brasil - e-mail: ufpelrm@eu.ansp.br
 
 From tru64-unix-managers  Tue Mar 24 23:46:46 1998
+Message-ID: <96078701111657.tru64-unix-managers.marc@archive.invalid>
 From: Hoai Tran <hoait () your ! abc ! net ! au>
 Date: Tue, 24 Mar 1998 23:46:46 +0000
 To: tru64-unix-managers
@@ -26215,6 +26735,7 @@ Thanks.
 Hoai
 
 From tru64-unix-managers  Fri Jun 14 14:46:00 1996
+Message-ID: <96076333621398.tru64-unix-managers.marc@archive.invalid>
 From: "Hornby, Russ Mr." <HORNBY () fsc ! vafb ! af ! mil>
 Date: Fri, 14 Jun 1996 14:46:00 +0000
 To: tru64-unix-managers
@@ -26233,6 +26754,7 @@ Russ Hornby
 hornby@fsc.vafb.af.mil    
 
 From tru64-unix-managers  Mon Jun 03 16:29:09 1996
+Message-ID: <96076333621150.tru64-unix-managers.marc@archive.invalid>
 From: Fred Lance <f_lance () tec ! nh ! us>
 Date: Mon, 03 Jun 1996 16:29:09 +0000
 To: tru64-unix-managers
@@ -26293,6 +26815,7 @@ NH Technical College System
 f_lance@tec.nh.us
 
 From tru64-unix-managers  Wed Jun 12 22:16:18 1996
+Message-ID: <96076333621320.tru64-unix-managers.marc@archive.invalid>
 From: "Franco Tassone" <franco () dns ! rgn ! it>
 Date: Wed, 12 Jun 1996 22:16:18 +0000
 To: tru64-unix-managers
@@ -26320,6 +26843,7 @@ Thanks.
 ------------------------------------------------------------
 
 From tru64-unix-managers  Wed Jun 12 21:25:12 1996
+Message-ID: <96076333621396.tru64-unix-managers.marc@archive.invalid>
 From: Mariano Goluboff <goluboff () cuhep ! Colorado ! EDU>
 Date: Wed, 12 Jun 1996 21:25:12 +0000
 To: tru64-unix-managers
@@ -26346,6 +26870,7 @@ PGP public key and blue ribbon link for freedom of speech on:
 http://hep-www.Colorado.EDU/~goluboff/
 
 From tru64-unix-managers  Mon Jun 10 13:21:37 1996
+Message-ID: <96076333621271.tru64-unix-managers.marc@archive.invalid>
 From: candalom () itsi ! disa ! mil
 Date: Mon, 10 Jun 1996 13:21:37 +0000
 To: tru64-unix-managers
@@ -26365,6 +26890,7 @@ X-MARC-Message: https://marc.info/?l=tru64-unix-managers&m=96076333621271
      candalom@logicon.com
 
 From tru64-unix-managers  Tue Jun 11 01:40:36 1996
+Message-ID: <96076333621279.tru64-unix-managers.marc@archive.invalid>
 From: ssides () goblin ! wr ! usgs ! gov
 Date: Tue, 11 Jun 1996 01:40:36 +0000
 To: tru64-unix-managers
@@ -26384,6 +26910,7 @@ Stuart
 ssides@goblin.wr.usgs.gov
 
 From tru64-unix-managers  Tue Jun 04 00:39:30 1996
+Message-ID: <96076333621169.tru64-unix-managers.marc@archive.invalid>
 From: ruben () garnet ! berkeley ! edu (Ruben Zelwer)
 Date: Tue, 04 Jun 1996 00:39:30 +0000
 To: tru64-unix-managers
@@ -26431,6 +26958,7 @@ University of California at Berkeley
 Information Systems and Technology              ruben@garnet.berkeley.edu
 
 From tru64-unix-managers  Thu Jun 06 12:48:50 1996
+Message-ID: <96076333621219.tru64-unix-managers.marc@archive.invalid>
 From: Vince LaCava <vlacava () magicnet ! net>
 Date: Thu, 06 Jun 1996 12:48:50 +0000
 To: tru64-unix-managers

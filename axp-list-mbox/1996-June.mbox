@@ -48,7 +48,8 @@ bits that might be set.
 	--david
 
 From zirzlaff@nienor.IN-Berlin.DE Sat Jun  1 18:24:05 1996
-Message-ID: <199606011624.SAA00312@tinuviel>
+Message-ID: <e9e0a95980a904a8eb59415a450f5252.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606011624.SAA00312@tinuviel>
 Date: Sat, 1 Jun 1996 18:24:05 +0200
 From: Torsten Zirzlaff <zirzlaff@nienor.IN-Berlin.DE>
 Subject: PGP
@@ -80,7 +81,8 @@ s-mail: Dudenstr. 24                                          Torsten Zirzlaff
 +-----------------------------------------------------------------------------+
 
 From viper@nova.campus.luth.se Sat Jun  1 21:43:13 1996
-Message-ID: <199606011624.SAA00312@tinuviel>
+Message-ID: <aae94b53b65fde1cbfb5de11163f9f80.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606011624.SAA00312@tinuviel>
 Date: Sat, 1 Jun 1996 21:43:13 +0200 (MET DST)
 From: Mikael Nykvist <viper@nova.campus.luth.se>
 Subject: Bug in 'strip' for Linux/alpha.
@@ -194,7 +196,8 @@ For more information about these great deals and other similar
 products or to order please access  http://www.eio.com.
 
 From miked@nosc.mil Sat Jun  1 23:08:33 1996
-Message-ID: <31B0CD71.6161@nosc.mil>
+Message-ID: <0dfdd912ad37cd7a92200372b7b027b9.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <31B0CD71.6161@nosc.mil>
 Date: Sat, 01 Jun 1996 23:08:33 +0000
 From: miked@nosc.mil <miked@nosc.mil>
 Subject: Need Env Variables for old Jensen booting with ARC
@@ -226,7 +229,8 @@ HELP!!
 Mike
 
 From torvalds@cs.Helsinki.FI Sun Jun  2 13:30:33 1996
-Message-ID: <31B0CD71.6161@nosc.mil>
+Message-ID: <7e5a336b1b6ca2d944e40b51ca595305.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <31B0CD71.6161@nosc.mil>
 Date: Sun, 2 Jun 1996 13:30:33 +0300 (EET DST)
 From: Linus Torvalds <torvalds@cs.Helsinki.FI>
 Subject: Re: Bug in 'strip' for Linux/alpha.
@@ -561,7 +565,8 @@ broadcast address.
 	--david
 
 From m.schwingen@stochastik.rwth-aachen.de Mon Jun  3 19:08:15 1996
-Message-ID: <199606031708.TAA03440@jupiter.stochastik.rwth-aachen.de>
+Message-ID: <4752625ad8e28c298600d1a9b0d669e2.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606031708.TAA03440@jupiter.stochastik.rwth-aachen.de>
 Date: Mon, 3 Jun 1996 19:08:15 +0200 (MET DST)
 From: Michael Schwingen <m.schwingen@stochastik.rwth-aachen.de>
 Subject: Re: Need Env Variables for old Jensen booting with ARC
@@ -584,7 +589,8 @@ Institut fuer Statistik und Wirtschaftsmathematik, | In the beginning there was
 Wuellnerstr. 3, 52056 Aachen                       | nothing, which exploded.
 
 From tim@ais.net Mon Jun  3 11:50:03 1996
-Message-ID: <199606031708.TAA03440@jupiter.stochastik.rwth-aachen.de>
+Message-ID: <d0a053388a48632477778359d559b46f.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606031708.TAA03440@jupiter.stochastik.rwth-aachen.de>
 Date: Mon, 3 Jun 1996 11:50:03 -0500 (CDT)
 From: Tim Sahouri <tim@ais.net>
 Subject: Rebooting a jensen.
@@ -664,7 +670,8 @@ Brian E.W. Wood
 beww@intac.com
 
 From davidm@AZStarNet.com Mon Jun  3 15:21:56 1996
-Message-ID: <199606032221.PAA15714@koala.azstarnet.com>
+Message-ID: <2841acc5edd8648c8778fa970515b137.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606032221.PAA15714@koala.azstarnet.com>
 Date: Mon, 3 Jun 1996 15:21:56 -0700
 From: David Mosberger-Tang <davidm@AZStarNet.com>
 Subject: Re: gcc question
@@ -895,7 +902,8 @@ diff -urN mgetty-0.98/logname.c mgetty-0.98axp/logname.c
  #include <unistd.h>
 
 From cwoolf@ici.net Tue Jun  4 18:58:04 1996
-Message-ID: <199606032221.PAA15714@koala.azstarnet.com>
+Message-ID: <41515e377e5014da4ea210a75083b5d3.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606032221.PAA15714@koala.azstarnet.com>
 Date: Tue, 04 Jun 1996 18:58:04 -0400
 From: Chad Woolf <cwoolf@ici.net>
 Subject: Postgres95
@@ -904,7 +912,8 @@ Does anyone know if POSTGRES95 will compile under Red Hat Linux for the
 Alpha?
 
 From borris@ant.co.uk Tue Jun  4 00:12:33 1996
-Message-ID: <199606032221.PAA15714@koala.azstarnet.com>
+Message-ID: <57fceb1ac1377e203415aeacc1c408f8.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606032221.PAA15714@koala.azstarnet.com>
 Date: Tue, 4 Jun 1996 00:12:33 +0100 (BST)
 From: David <borris@ant.co.uk>
 Subject: Re: Postgres95
@@ -1039,7 +1048,8 @@ E-Mail	: wulf@hotdog.apana.org.au
 Sysinfo	: DEC AXPpci33+, NetBSD-1.1B
 
 From miked@nosc.mil Mon Jun  3 21:06:56 1996
-Message-ID: <v02140b00000007f6e41e@[198.253.31.1]>
+Message-ID: <91d3786cda00abbaf619c678bca05d74.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <v02140b00000007f6e41e@[198.253.31.1]>
 Date: Mon, 3 Jun 96 21:06:56 EDT
 From: Mike Domanski <miked@nosc.mil>
 Subject: Old Jensen with new firmware Won't initialize Video BIOS
@@ -1076,7 +1086,8 @@ Q: When driving through fog, what should you use?
 A: Your car.
 
 From beww@intac.com Mon Jun  3 21:24:42 1996
-Message-ID: <v02140b00000007f6e41e@[198.253.31.1]>
+Message-ID: <bcc4d742608426b100c77493da1aa4a6.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <v02140b00000007f6e41e@[198.253.31.1]>
 Date: Mon, 3 Jun 1996 21:24:42 -0400 (EDT)
 From: Brian E.W. Wood <beww@intac.com>
 Subject: Re: First Alpha machine
@@ -1130,7 +1141,8 @@ Brian E.W. Wood
 beww@intac.com
 
 From djb@redhat.com Mon Jun  3 22:56:13 1996
-Message-ID: <199606040256.WAA09373@redhat.com>
+Message-ID: <bc5055442061c33b687dcbf23f282b80.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606040256.WAA09373@redhat.com>
 Date: Mon, 03 Jun 1996 22:56:13 -0400
 From: Donnie Barnes <djb@redhat.com>
 Subject: Re: First Alpha machine
@@ -1181,7 +1193,8 @@ Red Hat Software, Inc.
 djb@redhat.com
 
 From bostrov@teleport.com Mon Jun  3 20:12:14 1996
-Message-ID: <199606040256.WAA09373@redhat.com>
+Message-ID: <531ffa4c90e8d37391c92ae775ab8f1f.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606040256.WAA09373@redhat.com>
 Date: Mon, 03 Jun 1996 20:12:14 -0700
 From: Vareck Bostrom <bostrov@teleport.com>
 Subject: Re: First Alpha machine
@@ -1220,7 +1233,8 @@ somewhat slow, I think.
 I thought both could go to 1 MB cache?
 
 From djb@redhat.com Mon Jun  3 23:16:41 1996
-Message-ID: <199606040316.XAA10058@redhat.com>
+Message-ID: <d079369472f68a906cdc1dc25341cc6c.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606040316.XAA10058@redhat.com>
 Date: Mon, 03 Jun 1996 23:16:41 -0400
 From: Donnie Barnes <djb@redhat.com>
 Subject: Re: First Alpha machine
@@ -1278,7 +1292,8 @@ Red Hat Software, Inc.
 djb@redhat.com
 
 From gregm@earthlink.net Mon Jun  3 21:30:52 1996
-Message-ID: <199606040316.XAA10058@redhat.com>
+Message-ID: <3283505ccccbb570fc48fb1d84a9fff8.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606040316.XAA10058@redhat.com>
 Date: Mon, 03 Jun 1996 21:30:52 -0700
 From: Greg Morrison <gregm@earthlink.net>
 Subject: Re: First Alpha machine
@@ -1309,7 +1324,8 @@ Greg Morrison
 gregm@earthlink.net
 
 From eric@goonsquad.spies.com Tue Jun  4 00:30:00 1996
-Message-ID: <m0uQqZn-001UuRC@goonsquad.spies.com>
+Message-ID: <69cfce1d78b60fa52f3763bbfdcd1c92.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uQqZn-001UuRC@goonsquad.spies.com>
 Date: Tue, 4 Jun 96 00:30 PDT
 From: Eric Smith <eric@goonsquad.spies.com>
 Subject: Re: First Alpha machine
@@ -1346,7 +1362,8 @@ Cheers,
 Eric
 
 From torvalds@cs.Helsinki.FI Tue Jun  4 10:46:23 1996
-Message-ID: <m0uQqZn-001UuRC@goonsquad.spies.com>
+Message-ID: <1119e18f49257ed2c95b4499278e0b94.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uQqZn-001UuRC@goonsquad.spies.com>
 Date: Tue, 4 Jun 1996 10:46:23 +0300 (EET DST)
 From: Linus Torvalds <torvalds@cs.Helsinki.FI>
 Subject: Re: gcc question
@@ -1387,7 +1404,8 @@ I'd just suggest using the "long" approach.
 		Linus
 
 From bostrov@teleport.com Tue Jun  4 02:41:06 1996
-Message-ID: <m0uQqZn-001UuRC@goonsquad.spies.com>
+Message-ID: <4d15eeacff8b1000ae54778c5abb20fc.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uQqZn-001UuRC@goonsquad.spies.com>
 Date: Tue, 04 Jun 1996 02:41:06 -0700
 From: Vareck Bostrom <bostrov@teleport.com>
 Subject: Re: First Alpha machine
@@ -2070,7 +2088,8 @@ quite a few redundant cases in those machine descriptions.
 r~
 
 From eric@goonsquad.spies.com Tue Jun  4 12:39:00 1996
-Message-ID: <m0uR1wb-001UxlC@goonsquad.spies.com>
+Message-ID: <4ba8a742d14b4a3c2a9dec6273cecf0a.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uR1wb-001UxlC@goonsquad.spies.com>
 Date: Tue, 4 Jun 96 12:39 PDT
 From: Eric Smith <eric@goonsquad.spies.com>
 Subject: Re: First Alpha machine
@@ -2104,7 +2123,8 @@ Cheers,
 Eric
 
 From ville@finland.hb.north.de Tue Jun  4 23:29:07 1996
-Message-ID: <m0uR1wb-001UxlC@goonsquad.spies.com>
+Message-ID: <f1d8ed88744ca4fed582968c7717af58.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uR1wb-001UxlC@goonsquad.spies.com>
 Date: Tue, 4 Jun 1996 23:29:07 +0200 (MET DST)
 From: Ville Steudle <ville@finland.hb.north.de>
 Subject: INN
@@ -2119,7 +2139,8 @@ Regards,
 Ville
 
 From ewt@redhat.com Wed Jun  5 14:54:14 1996
-Message-ID: <m0uR1wb-001UxlC@goonsquad.spies.com>
+Message-ID: <0dcea4a83d895b5280827dbe0217df22.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uR1wb-001UxlC@goonsquad.spies.com>
 Date: Wed, 5 Jun 1996 14:54:14 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: INIT errors on UDB at shutdown
@@ -2145,7 +2166,8 @@ Erik
 |   Erik Troan   =   http://sunsite.unc.edu/ewt/   =   ewt@sunsite.unc.edu    |
 
 From ewt@redhat.com Wed Jun  5 14:56:14 1996
-Message-ID: <m0uR1wb-001UxlC@goonsquad.spies.com>
+Message-ID: <774c11c5797a5f6feb22a6ddc84ecb29.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uR1wb-001UxlC@goonsquad.spies.com>
 Date: Wed, 5 Jun 1996 14:56:14 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: Plip
@@ -2194,7 +2216,8 @@ Custom Logic Systems ** Michiana Internet Svc ** http://www.cl-sys.com
 DSC/MC/Visa, FAX/VM 219-255-5848, BBS/PPP 219-257-0114, V 219-255-5201
 
 From conquest@hlc.com Wed Jun  5 16:51:00 1996
-Message-ID: <m0uRQUD-000TmWC@hlc>
+Message-ID: <8d924d92f13a3f6a338d22fc414cf270.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uRQUD-000TmWC@hlc>
 Date: Wed, 5 Jun 96 16:51 PDT
 From: Conquistador <conquest@hlc.com>
 Subject: Dual Boot NT LINUX
@@ -2209,7 +2232,8 @@ Thanks,
 CONQUEST COMPUTERS -YOUR NT, LINUX and UNIX Solution provider. 1 800 539 5412
 
 From ewt@redhat.com Wed Jun  5 20:15:14 1996
-Message-ID: <m0uRQUD-000TmWC@hlc>
+Message-ID: <87c6fdced6d12011ab4d137ebe1a74c4.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uRQUD-000TmWC@hlc>
 Date: Wed, 5 Jun 1996 20:15:14 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: where is popd?
@@ -2254,7 +2278,8 @@ Erik
 |   Erik Troan   =   http://sunsite.unc.edu/ewt/   =   ewt@sunsite.unc.edu    |
 
 From ewt@redhat.com Wed Jun  5 20:16:50 1996
-Message-ID: <m0uRQUD-000TmWC@hlc>
+Message-ID: <a209d8881a00cd3b599b4e36b3360698.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uRQUD-000TmWC@hlc>
 Date: Wed, 5 Jun 1996 20:16:50 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: RE: where is popd?
@@ -2275,7 +2300,8 @@ Erik
 |   Erik Troan   =   http://sunsite.unc.edu/ewt/   =   ewt@sunsite.unc.edu    |
 
 From bostrov@teleport.com Wed Jun  5 17:21:42 1996
-Message-ID: <m0uRQUD-000TmWC@hlc>
+Message-ID: <31a3a1d0fe2d64491da8eef3d8fc446b.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uRQUD-000TmWC@hlc>
 Date: Wed, 05 Jun 1996 17:21:42 -0700
 From: Vareck Bostrom <bostrov@teleport.com>
 Subject: libg++ anyone?
@@ -2327,7 +2353,8 @@ old libc, but that's about as specific as I can be... :-)
 	--david
 
 From davidm@AZStarNet.com Wed Jun  5 17:33:17 1996
-Message-ID: <199606060033.RAA04175@koala.azstarnet.com>
+Message-ID: <ded90dcd92c13911ad79a0125ffb58aa.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606060033.RAA04175@koala.azstarnet.com>
 Date: Wed, 5 Jun 1996 17:33:17 -0700
 From: David Mosberger-Tang <davidm@AZStarNet.com>
 Subject: Re: libg++ anyone?
@@ -2341,7 +2368,8 @@ tests again.  Hope you'll like your new UDB!
 	--david
 
 From ewt@redhat.com Wed Jun  5 20:44:45 1996
-Message-ID: <199606060033.RAA04175@koala.azstarnet.com>
+Message-ID: <788fdae8e665bbdada5936bdad5e5d28.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606060033.RAA04175@koala.azstarnet.com>
 Date: Wed, 5 Jun 1996 20:44:45 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: 1.3.100 AXP can't recognize 3c509.
@@ -2367,7 +2395,8 @@ Erik
 |   Erik Troan   =   http://sunsite.unc.edu/ewt/   =   ewt@sunsite.unc.edu    |
 
 From ewt@redhat.com Wed Jun  5 20:49:54 1996
-Message-ID: <199606060033.RAA04175@koala.azstarnet.com>
+Message-ID: <5716962bc05deb2790e5a7f02eda86af.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606060033.RAA04175@koala.azstarnet.com>
 Date: Wed, 5 Jun 1996 20:49:54 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: Beta Xservers based on 3.1.2E for the Alpha
@@ -2393,7 +2422,8 @@ Erik
 |   Erik Troan   =   http://sunsite.unc.edu/ewt/   =   ewt@sunsite.unc.edu    |
 
 From ewt@redhat.com Wed Jun  5 20:51:51 1996
-Message-ID: <199606060033.RAA04175@koala.azstarnet.com>
+Message-ID: <1a81f453f9c305ec66a066a07c14e9f8.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606060033.RAA04175@koala.azstarnet.com>
 Date: Wed, 5 Jun 1996 20:51:51 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: strip and that kernel patch nonsense
@@ -2419,7 +2449,8 @@ Erik
 |   Erik Troan   =   http://sunsite.unc.edu/ewt/   =   ewt@sunsite.unc.edu    |
 
 From ewt@redhat.com Wed Jun  5 20:54:26 1996
-Message-ID: <199606060033.RAA04175@koala.azstarnet.com>
+Message-ID: <481dfc7e6c2dbbe479e357aa45e2abc2.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606060033.RAA04175@koala.azstarnet.com>
 Date: Wed, 5 Jun 1996 20:54:26 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: GNU
@@ -2553,7 +2584,8 @@ On Wed, 5 Jun 1996, Conquistador wrote:
 >
 
 From burley@gnu.ai.mit.edu Thu Jun  6 03:02:59 1996
-Message-ID: <199606060702.DAA28796@apple-gunkies.gnu.ai.mit.edu>
+Message-ID: <026c2e3404b6aec3478b0564f6e11a81.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606060702.DAA28796@apple-gunkies.gnu.ai.mit.edu>
 Date: Thu, 6 Jun 1996 03:02:59 -0400
 From: Craig Burley <burley@gnu.ai.mit.edu>
 Subject: Re: GNU
@@ -2587,7 +2619,8 @@ you'd at least see the hex value before gdb gave up!
         tq vm, (burley)
 
 From bernardp@televar.com Thu Jun  6 00:15:40 1996
-Message-ID: <199606060702.DAA28796@apple-gunkies.gnu.ai.mit.edu>
+Message-ID: <df250a13dc8079fc1b0ef061e310f464.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606060702.DAA28796@apple-gunkies.gnu.ai.mit.edu>
 Date: Thu, 6 Jun 1996 00:15:40 -0700 (PDT)
 From: Bernard Pollman <bernardp@televar.com>
 Subject: X-server's
@@ -2605,7 +2638,8 @@ any help would be greatly appreciated
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
 From andrew@db.erau.edu Thu Jun  6 03:51:20 1996
-Message-ID: <199606060702.DAA28796@apple-gunkies.gnu.ai.mit.edu>
+Message-ID: <23623ba513a5af4e05e64ca99ac9b48e.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606060702.DAA28796@apple-gunkies.gnu.ai.mit.edu>
 Date: Thu, 6 Jun 1996 03:51:20 -0400 (EDT)
 From: Andrew J. Anderson <andrew@db.erau.edu>
 Subject: axp versions of /pub/contrib/RPMS
@@ -2631,7 +2665,8 @@ was hoping to see some axp rpm's! :)
                 Don't ask me, I'm just a burning duck.
 
 From wulf@hotdog.ping.apana.org.au Thu Jun  6 19:54:32 1996
-Message-ID: <199606061024.TAA04613@hotdog.ping.apana.org.au>
+Message-ID: <8cc6841d7358003ae6ee431d48785e25.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606061024.TAA04613@hotdog.ping.apana.org.au>
 Date: Thu, 6 Jun 1996 19:54:32 +0930 (CST)
 From: Berndt Josef Wulf <wulf@hotdog.ping.apana.org.au>
 Subject: Re: where is popd?
@@ -2664,7 +2699,8 @@ E-Mail	: wulf@hotdog.apana.org.au
 Sysinfo	: DEC AXPpci33+, NetBSD-1.2A
 
 From linux@demo.ksc.co.th Thu Jun  6 18:34:44 1996
-Message-ID: <199606061024.TAA04613@hotdog.ping.apana.org.au>
+Message-ID: <85312e8eb4758ac8e4801a1fb53a3ca8.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606061024.TAA04613@hotdog.ping.apana.org.au>
 Date: Thu, 6 Jun 1996 18:34:44 +0700 (ICT)
 From: All Linux Mailing List <linux@demo.ksc.co.th>
 Subject: Problem booting Linux
@@ -2722,7 +2758,8 @@ Littleton, MA 01460-1407                decnet: tallis::jestabro
 -------------------------------------------------------------------------------
 
 From bjames@galileo.mis.net Thu Jun  6 09:47:44 1996
-Message-ID: <Pine.SOL.3.91.960606094116.4820B-100000@galileo>
+Message-ID: <2d0ab8007e608cf5f0350a143c1a5524.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <Pine.SOL.3.91.960606094116.4820B-100000@galileo>
 Date: Thu, 6 Jun 1996 09:47:44 -0400 (EDT)
 From: Barry James <bjames@galileo.mis.net>
 Subject: Re: INIT errors on UDB at shutdown
@@ -2760,7 +2797,8 @@ http://www.mis.net/		|  606/225.1488 (noc) x219 (corp HQ)
 Qui desiderat pacem, praeparet bellum   -- Vegetius
 
 From bernardp@televar.com Thu Jun  6 06:47:50 1996
-Message-ID: <Pine.SOL.3.91.960606094116.4820B-100000@galileo>
+Message-ID: <38dac4a764866ac7b5acd1262231677a.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <Pine.SOL.3.91.960606094116.4820B-100000@galileo>
 Date: Thu, 6 Jun 1996 06:47:50 -0700 (PDT)
 From: Bernard Pollman <bernardp@televar.com>
 Subject: Re: X-server's ! problem solved!
@@ -2797,7 +2835,8 @@ On Thu, 6 Jun 1996, Bernard Pollman wrote:
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
 From davidm@AZStarNet.com Thu Jun  6 08:12:07 1996
-Message-ID: <199606061512.IAA07359@koala.azstarnet.com>
+Message-ID: <52af2981a2207527eee38c9d25302af0.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606061512.IAA07359@koala.azstarnet.com>
 Date: Thu, 6 Jun 1996 08:12:07 -0700
 From: David Mosberger-Tang <davidm@AZStarNet.com>
 Subject: Re: GNU
@@ -2826,7 +2865,8 @@ against -lc instead of -lg.  Could this explain what you're seeing?
 	--david
 
 From cramer@freestone.ch Thu Jun  6 18:15:44 1996
-Message-ID: <199606061512.IAA07359@koala.azstarnet.com>
+Message-ID: <93cd1926f7abb6f434f0163530bf6eed.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606061512.IAA07359@koala.azstarnet.com>
 Date: Thu, 6 Jun 1996 18:15:44 +0200 (MET DST)
 From: Matthias Cramer <cramer@freestone.ch>
 Subject: Re: axp versions of /pub/contrib/RPMS
@@ -2851,7 +2891,8 @@ Switzerland           e-mail cramer@freestone.ch| my system is air-conditioned
 ------------------------------------------------------------------------------
 
 From ewt@redhat.com Thu Jun  6 12:48:19 1996
-Message-ID: <199606061512.IAA07359@koala.azstarnet.com>
+Message-ID: <5b95f877882cd372d51dd369a050da1a.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606061512.IAA07359@koala.azstarnet.com>
 Date: Thu, 6 Jun 1996 12:48:19 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: Jensen/X11: stty settings wrong?
@@ -2875,7 +2916,8 @@ PS: Red Hat is two words, not one
 |   Erik Troan   =   http://sunsite.unc.edu/ewt/   =   ewt@sunsite.unc.edu    |
 
 From ewt@redhat.com Thu Jun  6 13:37:10 1996
-Message-ID: <199606061512.IAA07359@koala.azstarnet.com>
+Message-ID: <4482e12a3a54916a68ebe8137c6a1098.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606061512.IAA07359@koala.azstarnet.com>
 Date: Thu, 6 Jun 1996 13:37:10 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: INIT errors on UDB at shutdown
@@ -2899,7 +2941,8 @@ Erik
 |   Erik Troan   =   http://sunsite.unc.edu/ewt/   =   ewt@sunsite.unc.edu    |
 
 From louis@bartol.udel.edu Thu Jun  6 14:14:19 1996
-Message-ID: <199606061512.IAA07359@koala.azstarnet.com>
+Message-ID: <7fe4c04a8412548edaa8ca6e9d09557d.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606061512.IAA07359@koala.azstarnet.com>
 Date: Thu, 06 Jun 1996 14:14:19 -0400
 From: Louis Pauls <louis@bartol.udel.edu>
 Subject: (no subject)
@@ -3087,7 +3130,8 @@ Eduardo Kaftanski
 ekaftan@webhost.cl
 
 From eric@aib.com Thu Jun  6 15:58:14 1996
-Message-ID: <9606061558.ZM14707@aib.com>
+Message-ID: <b7119680a30c2dc59c32c49b6ec0cdec.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <9606061558.ZM14707@aib.com>
 Date: Thu, 6 Jun 1996 15:58:14 -0400
 From: Eric Youngdale <eric@aib.com>
 Subject: Re: errors
@@ -3128,7 +3172,8 @@ debug a linker by testing kernels.
 And lines to code before I sleep, And lines to code before I sleep."
 
 From ewt@redhat.com Thu Jun  6 16:43:37 1996
-Message-ID: <9606061558.ZM14707@aib.com>
+Message-ID: <2657781c1c00732d2e716459668060d5.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <9606061558.ZM14707@aib.com>
 Date: Thu, 6 Jun 1996 16:43:37 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: errors
@@ -3359,7 +3404,8 @@ on it?  (or beat it? :-)
 --Donnie
 
 From djb@redhat.com Thu Jun  6 23:16:15 1996
-Message-ID: <199606070316.XAA06342@redhat.com>
+Message-ID: <662c42079db25419596da04d8232fdb0.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606070316.XAA06342@redhat.com>
 Date: Thu, 06 Jun 1996 23:16:15 -0400
 From: Donnie Barnes <djb@redhat.com>
 Subject: Re: Good deal on NoName?
@@ -3388,7 +3434,8 @@ Red Hat Software, Inc.
 djb@redhat.com
 
 From gregm@earthlink.net Thu Jun  6 22:24:32 1996
-Message-ID: <199606070316.XAA06342@redhat.com>
+Message-ID: <e61bd792c0680768d1658bbffd116585.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606070316.XAA06342@redhat.com>
 Date: Thu, 06 Jun 1996 22:24:32 -0700
 From: Greg Morrison <gregm@earthlink.net>
 Subject: Re: Good deal on NoName?
@@ -3412,7 +3459,8 @@ shop around.
 gregm@earthlink.net
 
 From ekaftan@atila.rdc.cl Fri Jun  7 01:18:35 1996
-Message-ID: <199606070518.BAA04285@atila.rdc.cl>
+Message-ID: <101aa04cf30fa3ab388054edf0676654.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606070518.BAA04285@atila.rdc.cl>
 Date: Fri, 7 Jun 1996 01:18:35 -0400 (CST)
 From: Eduardo Kaftanski <ekaftan@atila.rdc.cl>
 Subject: Re: Good deal on NoName?
@@ -3435,7 +3483,8 @@ Eduardo Kaftanski
 ekaftan@webhost.cl
 
 From torvalds@cs.Helsinki.FI Fri Jun  7 09:35:30 1996
-Message-ID: <199606070518.BAA04285@atila.rdc.cl>
+Message-ID: <9dc1e9127cbc8d41d00ba92584273f26.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606070518.BAA04285@atila.rdc.cl>
 Date: Fri, 7 Jun 1996 09:35:30 +0300 (EET DST)
 From: Linus Torvalds <torvalds@cs.Helsinki.FI>
 Subject: Re: INIT errors on UDB at shutdown
@@ -3773,7 +3822,8 @@ appreciated.
 	--david
 
 From ewt@redhat.com Fri Jun  7 14:42:49 1996
-Message-ID: <199606071838.LAA06442@koala.azstarnet.com>
+Message-ID: <a063f51c9f221938b71c14c49f20e041.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606071838.LAA06442@koala.azstarnet.com>
 Date: Fri, 7 Jun 1996 14:42:49 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: disk sponsor?
@@ -3869,7 +3919,8 @@ MGR currently requires a VGA compatible video card.
 	--david
 
 From rab@np.ac.sg Sat Jun  8 07:59:39 1996
-Message-ID: <199606080755.HAA03768@moondance.np.ac.sg>
+Message-ID: <9b0dd4382b253a144d9913a5d34bb9bb.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606080755.HAA03768@moondance.np.ac.sg>
 Date: Sat, 8 Jun 1996 07:59:39 +0800 (SST)
 From: Robert Allen Barker <rab@np.ac.sg>
 Subject: from ECOFF to ELF
@@ -3911,7 +3962,8 @@ rab@np.ac.sg
 ----------------------------------------------------------------------------
 
 From gregm@earthlink.net Fri Jun  7 19:54:31 1996
-Message-ID: <199606080755.HAA03768@moondance.np.ac.sg>
+Message-ID: <5f2e66abfb3fd6b794428af4e2ee29e0.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606080755.HAA03768@moondance.np.ac.sg>
 Date: Fri, 07 Jun 1996 19:54:31 -0700
 From: Greg Morrison <gregm@earthlink.net>
 Subject: Re: Good deal on NoName?
@@ -3996,7 +4048,8 @@ Jim Paradis   jrp@jrp.tiac.net   http://www.tiac.net/users/jrp/index.html
 "It's not procrastination, it's my new Just-In-Time Workload Management System!"
 
 From jrp@jrp.tiac.net Sat Jun  8 01:22:10 1996
-Message-ID: <199606080522.BAA00354@jrp.tiac.net>
+Message-ID: <59ff471d13637121540ad85c23367252.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606080522.BAA00354@jrp.tiac.net>
 Date: Sat, 8 Jun 1996 01:22:10 -0400 (EDT)
 From: Jim Paradis <jrp@jrp.tiac.net>
 Subject: Re: from ECOFF to ELF
@@ -4024,7 +4077,8 @@ Jim Paradis   jrp@jrp.tiac.net   http://www.tiac.net/users/jrp/index.html
 "It's not procrastination, it's my new Just-In-Time Workload Management System!"
 
 From gregm@earthlink.net Fri Jun  7 22:26:42 1996
-Message-ID: <199606080522.BAA00354@jrp.tiac.net>
+Message-ID: <3dc07583470b5ff8e67c86512d523d1a.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606080522.BAA00354@jrp.tiac.net>
 Date: Fri, 07 Jun 1996 22:26:42 -0700
 From: Greg Morrison <gregm@earthlink.net>
 Subject: Re: Good deal on NoName?
@@ -4488,7 +4542,8 @@ regards,
 -Scott Locklin
 
 From jkatz@in.net Mon Jun 10 11:29:56 1996
-Message-ID: <Pine.3.87.9606101156.B5294-0100000@su1.in.net>
+Message-ID: <7c11b005926c219ee49095e873810f26.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <Pine.3.87.9606101156.B5294-0100000@su1.in.net>
 Date: Mon, 10 Jun 1996 11:29:56 -400 (EDT)
 From: Jon Katz <jkatz@in.net>
 Subject: Re: netbsd-1.2A (fwd)
@@ -4532,7 +4587,8 @@ HOW-TO:   http://www.in.net/~jkatz/win95/Linux-HOWTO.html
 
 
 From Jaccard@Dial.Eunet.Ch Mon Jun 10 21:20:31 1996
-Message-ID: <Pine.3.87.9606101156.B5294-0100000@su1.in.net>
+Message-ID: <d6a2ea06f3069670919e06d53f4be56d.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <Pine.3.87.9606101156.B5294-0100000@su1.in.net>
 Date: Mon, 10 Jun 1996 21:20:31 GMT
 From: Francois Jaccard <Jaccard@Dial.Eunet.Ch>
 Subject: AlphaPC64/275: Which Firmware?
@@ -4670,7 +4726,8 @@ single precision since, you'd call sinf() instead of sin().
 	--david
 
 From richard@atheist.tamu.edu Tue Jun 11 16:26:30 1996
-Message-ID: <m0uTaxK-0001pVC@atheist.tamu.edu>
+Message-ID: <68f9c74d065b71e9ede45776a7dd4038.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uTaxK-0001pVC@atheist.tamu.edu>
 Date: Tue, 11 Jun 1996 16:26:30 -0500 (CDT)
 From: Richard Henderson <richard@atheist.tamu.edu>
 Subject: Re: compile bug in gcc ? - was performance ...
@@ -4752,7 +4809,8 @@ test3:
 r~
 
 From gregm@earthlink.net Tue Jun 11 18:47:46 1996
-Message-ID: <m0uTaxK-0001pVC@atheist.tamu.edu>
+Message-ID: <a594d139224bc28fce5f34e331cdeaa6.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uTaxK-0001pVC@atheist.tamu.edu>
 Date: Tue, 11 Jun 1996 18:47:46 -0700
 From: Greg Morrison <gregm@earthlink.net>
 Subject: Re: Good deal on NoName?
@@ -5575,7 +5633,8 @@ second ()
 }
 
 From toon@moene.indiv.nluug.nl Fri Jun 14 00:50:55 1996
-Message-ID: <9606132250.AA09435@moene.indiv.nluug.nl>
+Message-ID: <f7701423781e55c537e9d93deb32214b.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <9606132250.AA09435@moene.indiv.nluug.nl>
 Date: Fri, 14 Jun 96 00:50:55 +0200
 From: Toon Moene <toon@moene.indiv.nluug.nl>
 Subject: Re: performance
@@ -5596,7 +5655,8 @@ Cheers,
 Toon.
 
 From bostrov@teleport.com Fri Jun 14 01:44:54 1996
-Message-ID: <9606132250.AA09435@moene.indiv.nluug.nl>
+Message-ID: <6ec50d7c71d8062af8b65f2a554b9a30.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <9606132250.AA09435@moene.indiv.nluug.nl>
 Date: Fri, 14 Jun 1996 01:44:54 -0700
 From: Vareck Bostrom <bostrov@teleport.com>
 Subject: Re: performance
@@ -5661,7 +5721,8 @@ I am an intel employee but am not speaking for intel in any way - personal test
 here guys (there, lawyer repellent applied).
 
 From bostrov@teleport.com Fri Jun 14 02:45:27 1996
-Message-ID: <9606132250.AA09435@moene.indiv.nluug.nl>
+Message-ID: <e6c629f478255a37b13b889b4b59256e.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <9606132250.AA09435@moene.indiv.nluug.nl>
 Date: Fri, 14 Jun 1996 02:45:27 -0700
 From: Vareck Bostrom <bostrov@teleport.com>
 Subject: Re: performance
@@ -5708,7 +5769,8 @@ WARNING: this modified by Vareck Bostrom to build under MSVC2.0 under NT
 C:\users\bostrov\perf\WinRel>
 
 From franco@dns.rgn.it Fri Jun 14 13:40:10 1996
-Message-ID: <9606141340.ZM22796@dns.rgn.it>
+Message-ID: <8ebdf90ad7f91de86cea9c095b77f628.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <9606141340.ZM22796@dns.rgn.it>
 Date: Fri, 14 Jun 1996 13:40:10 -0600
 From: Franco Tassone <franco@dns.rgn.it>
 Subject: Gated Setup.
@@ -5735,7 +5797,8 @@ Thanks for the help.
 ------------------------------------------------------------
 
 From netman@szem.szeg.matav.hu Fri Jun 14 13:26:19 1996
-Message-ID: <9606141340.ZM22796@dns.rgn.it>
+Message-ID: <24f5324a4c5705bc33c80fa3d32c2112.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <9606141340.ZM22796@dns.rgn.it>
 Date: Fri, 14 Jun 1996 13:26:19 +0200
 From: Mihaly HOMONNAI <netman@szem.szeg.matav.hu>
 Subject: ncftp 2.1.0?
@@ -5760,7 +5823,8 @@ In-Reply-To: <96061413261916@szem.szeg.matav.hu>
 r~
 
 From m.schwingen@stochastik.rwth-aachen.de Fri Jun 14 16:15:27 1996
-Message-ID: <199606141415.QAA07691@jupiter.stochastik.rwth-aachen.de>
+Message-ID: <2d93c638bd7de4dbc8445eae4432dd8c.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606141415.QAA07691@jupiter.stochastik.rwth-aachen.de>
 Date: Fri, 14 Jun 1996 16:15:27 +0200 (MET DST)
 From: Michael Schwingen <m.schwingen@stochastik.rwth-aachen.de>
 Subject: shutdown to SRM on Jensen, was: INIT errors on UDB at shutdown
@@ -5789,7 +5853,8 @@ Institut fuer Statistik und Wirtschaftsmathematik, | In the beginning there was
 Wuellnerstr. 3, 52056 Aachen                       | nothing, which exploded.
 
 From tim@ais.net Fri Jun 14 09:40:56 1996
-Message-ID: <199606141415.QAA07691@jupiter.stochastik.rwth-aachen.de>
+Message-ID: <b0eeb70cdc87be549cdd6379621ecff6.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606141415.QAA07691@jupiter.stochastik.rwth-aachen.de>
 Date: Fri, 14 Jun 1996 09:40:56 -0500 (CDT)
 From: Tim Sahouri <tim@ais.net>
 Subject: New kernel on Jensen
@@ -5806,7 +5871,8 @@ MEDCOR, INC.                   tim@ais.net          American Information Systems
 Computer Guy                                        Co-Admin. irc.ais.net
 
 From roman@portal.stwing.upenn.edu Fri Jun 14 11:09:37 1996
-Message-ID: <199606141509.LAA01178@portal.stwing.upenn.edu>
+Message-ID: <edfb13052c593d5a7368d1c96ab87fe9.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606141509.LAA01178@portal.stwing.upenn.edu>
 Date: Fri, 14 Jun 1996 11:09:37 -0400 (EDT)
 From: Roman Gollent <roman@portal.stwing.upenn.edu>
 Subject: Re: ncftp 2.1.0?
@@ -5824,7 +5890,8 @@ directory on ftp.redhat.com.
 Roman
 
 From bobahut@wichita.fn.net Fri Jun 14 10:42:07 1996
-Message-ID: <199606141509.LAA01178@portal.stwing.upenn.edu>
+Message-ID: <d3a5acf82a6b975d7d86c8d7334885dc.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606141509.LAA01178@portal.stwing.upenn.edu>
 Date: Fri, 14 Jun 1996 10:42:07 -0500 (CDT)
 From: bobahut@wichita.fn.net <bobahut@wichita.fn.net>
 Subject: NE2000 recognition
@@ -5841,7 +5908,8 @@ Bobba Da Hut
 bobahut@feist.com
 
 From ewt@redhat.com Fri Jun 14 11:42:34 1996
-Message-ID: <199606141509.LAA01178@portal.stwing.upenn.edu>
+Message-ID: <cc6c7282a8ed4f6088b33378b9935e48.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606141509.LAA01178@portal.stwing.upenn.edu>
 Date: Fri, 14 Jun 1996 11:42:34 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: NE2000 recognition
@@ -5896,7 +5964,8 @@ Alpha.
 	--david
 
 From bjames@galileo.mis.net Fri Jun 14 12:55:08 1996
-Message-ID: <Pine.SOL.3.91.960614125141.8427B-100000@galileo>
+Message-ID: <41e3e8b60c73feda721687dce970011a.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <Pine.SOL.3.91.960614125141.8427B-100000@galileo>
 Date: Fri, 14 Jun 1996 12:55:08 -0400 (EDT)
 From: Barry James <bjames@galileo.mis.net>
 Subject: EB64+ kernel paging
@@ -5924,7 +5993,8 @@ http://www.mis.net/		|  606/225.1488 (noc) x219 (corp HQ)
 Qui desiderat pacem, praeparet bellum   -- Vegetius
 
 From tim@ais.net Fri Jun 14 11:51:36 1996
-Message-ID: <Pine.SOL.3.91.960614125141.8427B-100000@galileo>
+Message-ID: <68837ed2564831e2c77438ce372f9503.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <Pine.SOL.3.91.960614125141.8427B-100000@galileo>
 Date: Fri, 14 Jun 1996 11:51:36 -0500 (CDT)
 From: Tim Sahouri <tim@ais.net>
 Subject: help with jensen
@@ -6076,7 +6146,8 @@ Inst.f.Theoret.Astrophysik                              //  /     \\  \
 koenig@tat.physik.uni-tuebingen.de                     ^^^^^       ^^^^^
 
 From koenig@tat.physik.uni-tuebingen.de Sat Jun 15 18:11:42 1996
-Message-ID: <199606151616.SAA19955@ceres.tat.physik.uni-tuebingen.de>
+Message-ID: <1286ee016032620bd201d367b6a90ae6.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606151616.SAA19955@ceres.tat.physik.uni-tuebingen.de>
 Date: Sat, 15 Jun 1996 18:11:42 +0200 (MET DST)
 From: Harald Koenig <koenig@tat.physik.uni-tuebingen.de>
 Subject: swap problem: not freeing pages ?!
@@ -6256,7 +6327,8 @@ Inst.f.Theoret.Astrophysik                              //  /     \\  \
 koenig@tat.physik.uni-tuebingen.de                     ^^^^^       ^^^^^
 
 From ewt@redhat.com Sat Jun 15 12:17:41 1996
-Message-ID: <199606151616.SAA19955@ceres.tat.physik.uni-tuebingen.de>
+Message-ID: <67edb6c7bf8f5bee765860a6a4b92641.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606151616.SAA19955@ceres.tat.physik.uni-tuebingen.de>
 Date: Sat, 15 Jun 1996 12:17:41 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: Craftwork Linux AXP
@@ -6469,7 +6541,8 @@ else the tea is getting cold.  Come on Ace, we've got work to do!'
                 (Last words of the last Dr Who)
 
 From ost@comnets.rwth-aachen.de Sun Jun 16 13:09:58 1996
-Message-ID: <199606161109.NAA19685@smeagol.comnets.rwth-aachen.de>
+Message-ID: <948815ad3140d74db07b56233354ca30.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606161109.NAA19685@smeagol.comnets.rwth-aachen.de>
 Date: Sun, 16 Jun 1996 13:09:58 +0200
 From: Martin Ostermann <ost@comnets.rwth-aachen.de>
 Subject: Jensen autodedect for /sbin/clock
@@ -6505,7 +6578,8 @@ Aachen University of Technology | phoneto:++49/241/807917
 Germany                         | faxto:++49/241/8890378
 
 From viper@nova.campus.luth.se Sun Jun 16 11:20:07 1996
-Message-ID: <199606161109.NAA19685@smeagol.comnets.rwth-aachen.de>
+Message-ID: <ac8fb0337aa80518bd12ec50080ea2ec.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606161109.NAA19685@smeagol.comnets.rwth-aachen.de>
 Date: Sun, 16 Jun 1996 11:20:07 +0000 (Local time zone must be set--see zic manual page)
 From: Mikael Nykvist <viper@nova.campus.luth.se>
 Subject: ANNOUCE: GNU libc rpm's availble.
@@ -6781,7 +6855,8 @@ And, thanks, Mikael---excellent work!
 	--david
 
 From roman@portal.stwing.upenn.edu Sun Jun 16 18:54:06 1996
-Message-ID: <199606162254.SAA20987@portal.stwing.upenn.edu>
+Message-ID: <728b256df74cdb13258a6ca313b73aed.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606162254.SAA20987@portal.stwing.upenn.edu>
 Date: Sun, 16 Jun 1996 18:54:06 -0400 (EDT)
 From: Roman Gollent <roman@portal.stwing.upenn.edu>
 Subject: ISP 1020
@@ -6800,7 +6875,8 @@ better or for worse, a reproducible problem.
 Roman
 
 From borris@ant.co.uk Mon Jun 17 02:04:26 1996
-Message-ID: <199606162254.SAA20987@portal.stwing.upenn.edu>
+Message-ID: <36bc482bf872c29879e83d366b4411d8.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606162254.SAA20987@portal.stwing.upenn.edu>
 Date: Mon, 17 Jun 1996 02:04:26 +0100 (BST)
 From: David <borris@ant.co.uk>
 Subject: string.h, strlen(), warnings from gcc
@@ -6884,7 +6960,8 @@ cheers,
 	--david
 
 From davidm@AZStarNet.com Sun Jun 16 22:40:10 1996
-Message-ID: <199606170540.WAA03261@koala.azstarnet.com>
+Message-ID: <c3b409af7862a563e003c2e078bd4298.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606170540.WAA03261@koala.azstarnet.com>
 Date: Sun, 16 Jun 1996 22:40:10 -0700
 From: David Mosberger-Tang <davidm@AZStarNet.com>
 Subject: kernel getpriority BUGFIX
@@ -6931,7 +7008,8 @@ have a better solution in mind?
  }
 
 From netman@szem.szeg.matav.hu Mon Jun 17 07:15:34 1996
-Message-ID: <199606170540.WAA03261@koala.azstarnet.com>
+Message-ID: <b2cb72a021e5c360819df85a11a1b52f.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606170540.WAA03261@koala.azstarnet.com>
 Date: Mon, 17 Jun 1996 07:15:34 +0200
 From: Mihaly HOMONNAI <netman@szem.szeg.matav.hu>
 Subject: RH 2.1 on UDB console messages
@@ -7202,7 +7280,8 @@ Aachen University of Technology | phoneto:++49/241/807917
 Germany                         | faxto:++49/241/8890378
 
 From sct@dcs.ed.ac.uk Sun Jun 16 15:28:26 1996
-Message-ID: <199606161428.PAA00621@dax.dcs.ed.ac.uk>
+Message-ID: <8039e0597d8d3b67f5910dda80b4f9d7.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606161428.PAA00621@dax.dcs.ed.ac.uk>
 Date: Sun, 16 Jun 1996 15:28:26 +0100
 From: Stephen C. Tweedie <sct@dcs.ed.ac.uk>
 Subject: Re: swap problem: not freeing pages ?!
@@ -7261,7 +7340,8 @@ Stephen Tweedie <sct@dcs.ed.ac.uk>
 Department of Computer Science, Edinburgh University, Scotland.
 
 From ewt@redhat.com Mon Jun 17 09:44:53 1996
-Message-ID: <199606161428.PAA00621@dax.dcs.ed.ac.uk>
+Message-ID: <6958b6c26d424686c6b5096eeee68693.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606161428.PAA00621@dax.dcs.ed.ac.uk>
 Date: Mon, 17 Jun 1996 09:44:53 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: RH 2.1 on UDB console messages
@@ -7291,7 +7371,8 @@ Erik
 |   Erik Troan   =   http://sunsite.unc.edu/ewt/   =   ewt@sunsite.unc.edu    |
 
 From ewt@redhat.com Mon Jun 17 09:55:31 1996
-Message-ID: <199606161428.PAA00621@dax.dcs.ed.ac.uk>
+Message-ID: <dee88acbc79e912fda2c47b21ff58703.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606161428.PAA00621@dax.dcs.ed.ac.uk>
 Date: Mon, 17 Jun 1996 09:55:31 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: ioperm() and iopl()
@@ -7322,7 +7403,8 @@ Erik
 |   Erik Troan   =   http://sunsite.unc.edu/ewt/   =   ewt@sunsite.unc.edu    |
 
 From ewt@redhat.com Mon Jun 17 10:37:35 1996
-Message-ID: <199606161428.PAA00621@dax.dcs.ed.ac.uk>
+Message-ID: <755bc12480833af3df5704dc12a31c32.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606161428.PAA00621@dax.dcs.ed.ac.uk>
 Date: Mon, 17 Jun 1996 10:37:35 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: procps-1.01-3
@@ -7346,7 +7428,8 @@ Erik
 |   Erik Troan   =   http://sunsite.unc.edu/ewt/   =   ewt@sunsite.unc.edu    |
 
 From koenig@tat.physik.uni-tuebingen.de Mon Jun 17 17:00:14 1996
-Message-ID: <199606171501.RAA24436@ceres.tat.physik.uni-tuebingen.de>
+Message-ID: <b592fd664dd4564d9f818d166aced161.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606171501.RAA24436@ceres.tat.physik.uni-tuebingen.de>
 Date: Mon, 17 Jun 1996 17:00:14 +0200 (MET DST)
 From: Harald Koenig <koenig@tat.physik.uni-tuebingen.de>
 Subject: how to build g77-0.5.18 for alpha?
@@ -7433,7 +7516,8 @@ Inst.f.Theoret.Astrophysik                              //  /     \\  \
 koenig@tat.physik.uni-tuebingen.de                     ^^^^^       ^^^^^
 
 From borris@chaos.org.uk Mon Jun 17 18:22:26 1996
-Message-ID: <199606171501.RAA24436@ceres.tat.physik.uni-tuebingen.de>
+Message-ID: <9be3c5a7404ec11a75f4ccd4211fbcf9.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606171501.RAA24436@ceres.tat.physik.uni-tuebingen.de>
 Date: Mon, 17 Jun 1996 18:22:26 +0100 (BST)
 From: David Fell <borris@chaos.org.uk>
 Subject: Re: string.h, strlen(), warnings from gcc
@@ -7812,7 +7896,8 @@ You can do one of two things:
 r~
 
 From koenig@tat.physik.uni-tuebingen.de Mon Jun 17 21:57:40 1996
-Message-ID: <199606172252.AAA26363@ceres.tat.physik.uni-tuebingen.de>
+Message-ID: <7051f89b752b465ced47443b4e224f30.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606172252.AAA26363@ceres.tat.physik.uni-tuebingen.de>
 Date: Mon, 17 Jun 1996 21:57:40 +0200 (MET DST)
 From: Harald Koenig <koenig@tat.physik.uni-tuebingen.de>
 Subject: Re: swap problem: not freeing pages ?!
@@ -8068,7 +8153,8 @@ Inst.f.Theoret.Astrophysik                              //  /     \\  \
 koenig@tat.physik.uni-tuebingen.de                     ^^^^^       ^^^^^
 
 From rling@pathcom.com Mon Jun 17 21:50:06 1996
-Message-ID: <199606172252.AAA26363@ceres.tat.physik.uni-tuebingen.de>
+Message-ID: <33af29b787507df2392a39fca7e1698e.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606172252.AAA26363@ceres.tat.physik.uni-tuebingen.de>
 Date: Mon, 17 Jun 1996 21:50:06 +0000
 From: Rik Ling <rling@pathcom.com>
 Subject: Re: Gated Setup.
@@ -8974,7 +9060,8 @@ ____________________________________________________________________________
 __
 
 From ewt@redhat.com Tue Jun 18 14:40:42 1996
-Message-ID: <v02140b15adeca6f3721b@[198.136.186.10]>
+Message-ID: <78554eb671916d65e7b3f9054658d3cf.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <v02140b15adeca6f3721b@[198.136.186.10]>
 Date: Tue, 18 Jun 1996 14:40:42 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: Installing via NFS
@@ -9048,7 +9135,8 @@ ____________________________________________________________________________
 __
 
 From ewt@redhat.com Tue Jun 18 15:10:14 1996
-Message-ID: <v02140b16adecafa07b92@[198.136.186.10]>
+Message-ID: <5f82f6c378851d7d898b1ec811a0e844.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <v02140b16adecafa07b92@[198.136.186.10]>
 Date: Tue, 18 Jun 1996 15:10:14 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: Installing via NFS
@@ -9121,7 +9209,8 @@ Thanks,
 Tom
 
 From ewt@redhat.com Tue Jun 18 16:46:22 1996
-Message-ID: <199606182032.NAA11096@pathogen.ecst.csuchico.edu>
+Message-ID: <2f660c9c74eea83d13a499a04f1f4f55.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606182032.NAA11096@pathogen.ecst.csuchico.edu>
 Date: Tue, 18 Jun 1996 16:46:22 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: ftp'ing RH 3.0.3
@@ -9147,7 +9236,8 @@ Erik
 |   Erik Troan   =   http://sunsite.unc.edu/ewt/   =   ewt@sunsite.unc.edu    |
 
 From matthew@sleeper.apana.org.au Wed Jun 19 21:07:30 1996
-Message-ID: <199606191107.VAA02999@bajor.apana.org.au>
+Message-ID: <4fd9e79ccc2db66d1520722c95aad6e2.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606191107.VAA02999@bajor.apana.org.au>
 Date: Wed, 19 Jun 1996 21:07:30 +1000 (AES)
 From: Matthew Geier <matthew@sleeper.apana.org.au>
 Subject: Formatting hard disks
@@ -9174,7 +9264,8 @@ else the tea is getting cold.  Come on Ace, we've got work to do!'
                 (Last words of the last Dr Who)
 
 From pgrimm@btslinux.nsw.redcross.org.au Wed Jun 19 09:12:21 1996
-Message-ID: <199606191107.VAA02999@bajor.apana.org.au>
+Message-ID: <3378d259a96478461a5356a324dff9e4.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606191107.VAA02999@bajor.apana.org.au>
 Date: Wed, 19 Jun 1996 09:12:21 +1000
 From: Phillip Grimm <pgrimm@btslinux.nsw.redcross.org.au>
 Subject: Installing Linux 2.1 AXP from Redhat
@@ -9220,7 +9311,8 @@ Phone: 61-2-229-4368
 Fax:   61-2-229-4474
 
 From netman@szem.szeg.matav.hu Wed Jun 19 13:45:07 1996
-Message-ID: <199606191107.VAA02999@bajor.apana.org.au>
+Message-ID: <441d42acea8ca2458599932c66d4dfb6.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606191107.VAA02999@bajor.apana.org.au>
 Date: Wed, 19 Jun 1996 13:45:07 +0200
 From: Mihaly HOMONNAI <netman@szem.szeg.matav.hu>
 Subject: compiling 2.0 on UDB
@@ -9242,7 +9334,8 @@ Thanx,
 Mihaly
 
 From ewt@redhat.com Wed Jun 19 10:31:43 1996
-Message-ID: <199606191107.VAA02999@bajor.apana.org.au>
+Message-ID: <f2c0f25e16a9b779cbf5884edb207992.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606191107.VAA02999@bajor.apana.org.au>
 Date: Wed, 19 Jun 1996 10:31:43 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: Installing Linux 2.1 AXP from Redhat
@@ -9269,7 +9362,8 @@ Erik
 |   Erik Troan   =   http://sunsite.unc.edu/ewt/   =   ewt@sunsite.unc.edu    |
 
 From ost@comnets.rwth-aachen.de Wed Jun 19 17:23:52 1996
-Message-ID: <199606191523.RAA27238@fozzy.comnets.rwth-aachen.de>
+Message-ID: <5a2333693f99857d59138b6f5f8c47d9.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606191523.RAA27238@fozzy.comnets.rwth-aachen.de>
 Date: Wed, 19 Jun 1996 17:23:52 +0200
 From: Martin Ostermann <ost@comnets.rwth-aachen.de>
 Subject: Re: Installing Linux 2.1 AXP from Redhat
@@ -9307,7 +9401,8 @@ Aachen University of Technology | phoneto:++49/241/807917
 Germany                         | faxto:++49/241/8890378
 
 From ewt@redhat.com Wed Jun 19 11:33:44 1996
-Message-ID: <199606191523.RAA27238@fozzy.comnets.rwth-aachen.de>
+Message-ID: <5cc2564345705e791f76a23c7d5c705a.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606191523.RAA27238@fozzy.comnets.rwth-aachen.de>
 Date: Wed, 19 Jun 1996 11:33:44 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: Installing Linux 2.1 AXP from Redhat
@@ -9338,7 +9433,8 @@ Erik
 |   Erik Troan   =   http://sunsite.unc.edu/ewt/   =   ewt@sunsite.unc.edu    |
 
 From alleng@central.corp.ge.com Wed Jun 19 14:00:00 1996
-Message-ID: <199606191523.RAA27238@fozzy.comnets.rwth-aachen.de>
+Message-ID: <4c2b4cff7d9c0dab3f5879ffb5217a9e.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606191523.RAA27238@fozzy.comnets.rwth-aachen.de>
 Date: Wed, 19 Jun 96 14:00:00 PDT
 From: AllenGrant <alleng@central.corp.ge.com>
 Subject: Multia/UDB Comments
@@ -9419,7 +9515,8 @@ Institut fuer Statistik und Wirtschaftsmathematik, | In the beginning there was
 Wuellnerstr. 3, 52056 Aachen                       | nothing, which exploded.
 
 From m.schwingen@stochastik.rwth-aachen.de Wed Jun 19 18:30:04 1996
-Message-ID: <199606191630.SAA00546@neptune.stochastik.rwth-aachen.de>
+Message-ID: <f9ef7cbd537c09e2118314e55f839d39.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606191630.SAA00546@neptune.stochastik.rwth-aachen.de>
 Date: Wed, 19 Jun 1996 18:30:04 +0200 (MET DST)
 From: Michael Schwingen <m.schwingen@stochastik.rwth-aachen.de>
 Subject: Re: New kernel on Jensen
@@ -9446,7 +9543,8 @@ Institut fuer Statistik und Wirtschaftsmathematik, | In the beginning there was
 Wuellnerstr. 3, 52056 Aachen                       | nothing, which exploded.
 
 From ewt@redhat.com Wed Jun 19 14:58:47 1996
-Message-ID: <199606191630.SAA00546@neptune.stochastik.rwth-aachen.de>
+Message-ID: <ae17f1de537baee3dc3e1cf675854389.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606191630.SAA00546@neptune.stochastik.rwth-aachen.de>
 Date: Wed, 19 Jun 1996 14:58:47 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: help with jensen
@@ -9553,7 +9651,8 @@ ____________________________________________________________________________
 __
 
 From lware@voxel.com Wed Jun 19 09:15:34 1996
-Message-ID: <v02140b1aadedd40b28f6@[198.136.186.10]>
+Message-ID: <199b346bf1c930ea6425b3f9039cd80f.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <v02140b1aadedd40b28f6@[198.136.186.10]>
 Date: Wed, 19 Jun 1996 09:15:34 -0700
 From: Lance Ware <lware@voxel.com>
 Subject: Installed RedHat 3.03, can't make it boot!
@@ -9598,7 +9697,8 @@ ____________________________________________________________________________
 __
 
 From ewt@redhat.com Wed Jun 19 16:45:34 1996
-Message-ID: <v02140b1aadedd40b28f6@[198.136.186.10]>
+Message-ID: <8695bc6402e6e138995b1d177153e3e7.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <v02140b1aadedd40b28f6@[198.136.186.10]>
 Date: Wed, 19 Jun 1996 16:45:34 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: Installed RedHat 3.03, can't make it boot!
@@ -9621,7 +9721,8 @@ Erik
 |   Erik Troan   =   http://sunsite.unc.edu/ewt/   =   ewt@sunsite.unc.edu    |
 
 From bostrov@teleport.com Wed Jun 19 18:07:10 1996
-Message-ID: <v02140b1aadedd40b28f6@[198.136.186.10]>
+Message-ID: <b2b945496bd551626ddb68a3e88efaeb.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <v02140b1aadedd40b28f6@[198.136.186.10]>
 Date: Wed, 19 Jun 1996 18:07:10 -0700
 From: Vareck Bostrom <bostrov@teleport.com>
 Subject: Re: Multia/UDB Comments
@@ -9684,7 +9785,8 @@ know Linux runs on it. What about OpenVMS and OSF/1?
 Sorry for the battery of questions, just curious..
 
 From bostrov@teleport.com Wed Jun 19 14:41:14 1996
-Message-ID: <v02140b1aadedd40b28f6@[198.136.186.10]>
+Message-ID: <26781f6f371e9fb5094e35cbed7852c0.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <v02140b1aadedd40b28f6@[198.136.186.10]>
 Date: Wed, 19 Jun 1996 14:41:14 -0700
 From: Vareck Bostrom <bostrov@teleport.com>
 Subject: Re: Multia/UDB Comments
@@ -9749,7 +9851,8 @@ Anyway, my advice is: Grab a multia. The 166's are quite a bit faster than a 486
 the 233 ought to be into high pentium (if not quite pentium pro) territory.
 
 From Ldkdpf@aol.com Wed Jun 19 23:40:18 1996
-Message-ID: <v02140b1aadedd40b28f6@[198.136.186.10]>
+Message-ID: <8930cbfaac310609d67b2ae223c31379.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <v02140b1aadedd40b28f6@[198.136.186.10]>
 Date: Wed, 19 Jun 1996 23:40:18 -0400
 From: Ldkdpf@aol.com <Ldkdpf@aol.com>
 Subject: Re: Multia/UDB Comments
@@ -9771,7 +9874,8 @@ DataByte Systems
 1-798-6377 Fax machine
 
 From velcro@pobox.com Thu Jun 20 02:14:47 1996
-Message-ID: <9606200614.AA14987@olie.wvitcoe.wvnet.edu>
+Message-ID: <7fa9b6dc3d9069587837a03075160098.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <9606200614.AA14987@olie.wvitcoe.wvnet.edu>
 Date: Thu, 20 Jun 1996 02:14:47 -0400 (EDT)
 From: velcro@pobox.com <velcro@pobox.com>
 Subject: Re: Multia/UDB Comments
@@ -9798,7 +9902,8 @@ Dan D'Ambrosio
 velcro@pobox.com
 
 From netman@szem.szeg.matav.hu Thu Jun 20 08:05:32 1996
-Message-ID: <9606200614.AA14987@olie.wvitcoe.wvnet.edu>
+Message-ID: <dd9b2f6f9197549b66f1c13d5554b7d7.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <9606200614.AA14987@olie.wvitcoe.wvnet.edu>
 Date: Thu, 20 Jun 1996 08:05:32 +0200
 From: Mihaly HOMONNAI <netman@szem.szeg.matav.hu>
 Subject: Re: Installing via NFS
@@ -9902,7 +10007,8 @@ suggest the EB164 and in the future the PC164.
 Dave
 
 From eric@goonsquad.spies.com Thu Jun 20 02:13:00 1996
-Message-ID: <m0uWfoK-001UuDC@goonsquad.spies.com>
+Message-ID: <67f9e379b9cbd4719abbacfd6f55e13d.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uWfoK-001UuDC@goonsquad.spies.com>
 Date: Thu, 20 Jun 96 02:13 PDT
 From: Eric Smith <eric@goonsquad.spies.com>
 Subject: Re: Multia/UDB Comments
@@ -10063,7 +10169,8 @@ Cheers,
 Eric
 
 From netman@szem.szeg.matav.hu Thu Jun 20 11:43:33 1996
-Message-ID: <m0uWfoK-001UuDC@goonsquad.spies.com>
+Message-ID: <bf00d1c5d042ad788d655a1680947924.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uWfoK-001UuDC@goonsquad.spies.com>
 Date: Thu, 20 Jun 1996 11:43:33 +0200
 From: Mihaly HOMONNAI <netman@szem.szeg.matav.hu>
 Subject: Re: Multia/UDB Comments
@@ -10085,7 +10192,8 @@ it is possible to run OVMS on Multias.
 Mihaly
 
 From nils@vespa.unix-ag.uni-siegen.de Thu Jun 20 15:13:54 1996
-Message-ID: <199606201313.PAA02045@vespa.unix-ag.uni-siegen.de>
+Message-ID: <9830ec03efe58a0101fd3b95d4ecd830.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606201313.PAA02045@vespa.unix-ag.uni-siegen.de>
 Date: Thu, 20 Jun 1996 15:13:54 +0200 (MET DST)
 From: Nils Faerber <nils@vespa.unix-ag.uni-siegen.de>
 Subject: Re: New kernel on Jensen
@@ -10117,7 +10225,8 @@ Siegen ... the arctic rain forest!
 --
 
 From netman@szem.szeg.matav.hu Thu Jun 20 14:50:53 1996
-Message-ID: <199606201313.PAA02045@vespa.unix-ag.uni-siegen.de>
+Message-ID: <d5b570643b0bcda6667842ef7be58852.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606201313.PAA02045@vespa.unix-ag.uni-siegen.de>
 Date: Thu, 20 Jun 1996 14:50:53 +0200
 From: Mihaly HOMONNAI <netman@szem.szeg.matav.hu>
 Subject: copyboot.exe
@@ -11156,7 +11265,8 @@ alias gcc='gcc -ansi'
 						Dominique.Quatravaux@ens.fr
 
 From richard@atheist.tamu.edu Sun Jun 23 15:01:14 1996
-Message-ID: <m0uXvLQ-0001uaC@atheist.tamu.edu>
+Message-ID: <7dcb6e9a82189e180a6959142f0ad9e2.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uXvLQ-0001uaC@atheist.tamu.edu>
 Date: Sun, 23 Jun 1996 15:01:14 -0500 (CDT)
 From: Richard Henderson <richard@atheist.tamu.edu>
 Subject: Re: gcc/as problem
@@ -11188,7 +11298,8 @@ restrictions on relocations there.
 r~
 
 From ewt@redhat.com Sun Jun 23 19:14:17 1996
-Message-ID: <m0uXvLQ-0001uaC@atheist.tamu.edu>
+Message-ID: <c002667fb421783c0c5fa0fed921ab4b.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uXvLQ-0001uaC@atheist.tamu.edu>
 Date: Sun, 23 Jun 1996 19:14:17 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: new _experimental_ kernel patch
@@ -11424,7 +11535,8 @@ Aachen University of Technology | phoneto:++49/241/807917
 Germany                         | faxto:++49/241/8890378
 
 From nils@vespa.unix-ag.uni-siegen.de Mon Jun 24 12:33:33 1996
-Message-ID: <199606241033.MAA07951@vespa.unix-ag.uni-siegen.de>
+Message-ID: <f3d8bdc6b53dae94d42e9954f171a55f.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606241033.MAA07951@vespa.unix-ag.uni-siegen.de>
 Date: Mon, 24 Jun 1996 12:33:33 +0200 (MET DST)
 From: Nils Faerber <nils@vespa.unix-ag.uni-siegen.de>
 Subject: AlphaStation 255?
@@ -11447,7 +11559,8 @@ Siegen ... the arctic rain forest!
 --
 
 From 104047.700@CompuServe.COM Mon Jun 24 07:18:12 1996
-Message-ID: <199606241033.MAA07951@vespa.unix-ag.uni-siegen.de>
+Message-ID: <06af2c94759b51c0dc1340fdf5b60971.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606241033.MAA07951@vespa.unix-ag.uni-siegen.de>
 Date: 24 Jun 96 07:18:12 EDT
 From: Eamon <104047.700@CompuServe.COM>
 Subject: Re: unsubscribe
@@ -11537,7 +11650,8 @@ Inst.f.Theoret.Astrophysik                              //  /     \\  \
 koenig@tat.physik.uni-tuebingen.de                     ^^^^^       ^^^^^
 
 From ost@comnets.rwth-aachen.de Mon Jun 24 14:55:45 1996
-Message-ID: <199606241255.OAA12962@fozzy.comnets.rwth-aachen.de>
+Message-ID: <8ddef974d690532247bb29d9670ad478.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606241255.OAA12962@fozzy.comnets.rwth-aachen.de>
 Date: Mon, 24 Jun 1996 14:55:45 +0200
 From: Martin Ostermann <ost@comnets.rwth-aachen.de>
 Subject: Re: Eliminating Reply-to: header -- was: Re: UDB &amp; Multia
@@ -11586,7 +11700,8 @@ Aachen University of Technology | phoneto:++49/241/807917
 Germany                         | faxto:++49/241/8890378
 
 From ewt@redhat.com Mon Jun 24 09:04:15 1996
-Message-ID: <199606241255.OAA12962@fozzy.comnets.rwth-aachen.de>
+Message-ID: <c39b269bca9fbdda87332eb24ae971a6.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606241255.OAA12962@fozzy.comnets.rwth-aachen.de>
 Date: Mon, 24 Jun 1996 09:04:15 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: Eliminating Reply-to: header -- was: Re: UDB &amp; Multia
@@ -11664,7 +11779,8 @@ ____________________________________________________________________________
 __
 
 From ewt@redhat.com Mon Jun 24 11:01:34 1996
-Message-ID: <v02140b02adf45c8aa8f0@[198.136.186.10]>
+Message-ID: <b3b9d68f6bc92d51afcb6f4e1a253ba0.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <v02140b02adf45c8aa8f0@[198.136.186.10]>
 Date: Mon, 24 Jun 1996 11:01:34 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: Problems building and Installing RedHat Kernels
@@ -11920,7 +12036,8 @@ On Mon, 24 Jun 1996, Scott Johnson wrote:
 > 
 
 From richard@atheist.tamu.edu Mon Jun 24 23:31:10 1996
-Message-ID: <m0uYPmR-0001qsC@atheist.tamu.edu>
+Message-ID: <398af8a71f30eceb040566901f08b95a.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uYPmR-0001qsC@atheist.tamu.edu>
 Date: Mon, 24 Jun 1996 23:31:10 -0500 (CDT)
 From: Richard Henderson <richard@atheist.tamu.edu>
 Subject: Re: Gcc giving poor performance!!
@@ -11937,7 +12054,8 @@ to push and pull from there.
 r~
 
 From bobahut@wichita.fn.net Tue Jun 25 07:28:02 1996
-Message-ID: <m0uYPmR-0001qsC@atheist.tamu.edu>
+Message-ID: <b10b7b826e050a8c3d22ef57f451622e.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uYPmR-0001qsC@atheist.tamu.edu>
 Date: Tue, 25 Jun 1996 07:28:02 -0500 (CDT)
 From: bobahut@wichita.fn.net <bobahut@wichita.fn.net>
 Subject: Re: alpha memory
@@ -12237,7 +12355,8 @@ Inst.f.Theoret.Astrophysik                              //  /     \\  \
 koenig@tat.physik.uni-tuebingen.de                     ^^^^^       ^^^^^
 
 From m.schwingen@stochastik.rwth-aachen.de Tue Jun 25 15:25:08 1996
-Message-ID: <199606251325.PAA02876@jupiter.stochastik.rwth-aachen.de>
+Message-ID: <8ae9172a1f738392ff4d20b423cabcbf.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606251325.PAA02876@jupiter.stochastik.rwth-aachen.de>
 Date: Tue, 25 Jun 1996 15:25:08 +0200 (MET DST)
 From: Michael Schwingen <m.schwingen@stochastik.rwth-aachen.de>
 Subject: Re: Eliminating Reply-to: header -- was: Re: UDB &amp; Multia
@@ -12271,7 +12390,8 @@ Institut fuer Statistik und Wirtschaftsmathematik, | In the beginning there was
 Wuellnerstr. 3, 52056 Aachen                       | nothing, which exploded.
 
 From frampton@mail.flarc.edu.on.ca Tue Jun 25 09:31:32 1996
-Message-ID: <199606251325.PAA02876@jupiter.stochastik.rwth-aachen.de>
+Message-ID: <1c4be0291936b9d3b854a65460e1f66c.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606251325.PAA02876@jupiter.stochastik.rwth-aachen.de>
 Date: Tue, 25 Jun 1996 09:31:32 -0400 (EDT)
 From: Steve Frampton <frampton@mail.flarc.edu.on.ca>
 Subject: Installation help &amp; info needed
@@ -12330,7 +12450,8 @@ Steve Frampton, Computer Services Operator  <frampton@mail.flarc.edu.on.ca>
 Frontenac-Lennox & Addington County RCSSB   Kingston, Ontario  CANADA
 
 From netman@szem.szeg.matav.hu Tue Jun 25 15:00:57 1996
-Message-ID: <199606251325.PAA02876@jupiter.stochastik.rwth-aachen.de>
+Message-ID: <22694dfdf9c40f021d643703e5bb09b9.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606251325.PAA02876@jupiter.stochastik.rwth-aachen.de>
 Date: Tue, 25 Jun 1996 15:00:57 +0200
 From: Mihaly HOMONNAI <netman@szem.szeg.matav.hu>
 Subject: installing RH3.0.3 on an UDB fails
@@ -12386,7 +12507,8 @@ come no fmu.gz for UDB?
 -Bennett
 
 From m.schwingen@stochastik.rwth-aachen.de Tue Jun 25 15:59:03 1996
-Message-ID: <199606251359.PAA03531@jupiter.stochastik.rwth-aachen.de>
+Message-ID: <d5c07e7649bc6eb34708396a78664321.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606251359.PAA03531@jupiter.stochastik.rwth-aachen.de>
 Date: Tue, 25 Jun 1996 15:59:03 +0200 (MET DST)
 From: Michael Schwingen <m.schwingen@stochastik.rwth-aachen.de>
 Subject: fdisk disblabel problems?
@@ -12422,7 +12544,8 @@ Institut fuer Statistik und Wirtschaftsmathematik, | In the beginning there was
 Wuellnerstr. 3, 52056 Aachen                       | nothing, which exploded.
 
 From ewt@redhat.com Tue Jun 25 10:20:19 1996
-Message-ID: <199606251359.PAA03531@jupiter.stochastik.rwth-aachen.de>
+Message-ID: <0a8e75acb8b45b7ac9885f464eae6b2c.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606251359.PAA03531@jupiter.stochastik.rwth-aachen.de>
 Date: Tue, 25 Jun 1996 10:20:19 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: Install Question
@@ -12448,7 +12571,8 @@ Erik
 |   Erik Troan   =   http://sunsite.unc.edu/ewt/   =   ewt@sunsite.unc.edu    |
 
 From ewt@redhat.com Tue Jun 25 10:31:49 1996
-Message-ID: <199606251359.PAA03531@jupiter.stochastik.rwth-aachen.de>
+Message-ID: <acb2ecd76ad329eae0eec6260d5e2511.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606251359.PAA03531@jupiter.stochastik.rwth-aachen.de>
 Date: Tue, 25 Jun 1996 10:31:49 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: Installation help &amp; info needed
@@ -12483,7 +12607,8 @@ Erik
 |   Erik Troan   =   http://sunsite.unc.edu/ewt/   =   ewt@sunsite.unc.edu    |
 
 From rusling@linux.reo.dec.com Tue Jun 25 16:09:25 1996
-Message-ID: <199606251609.QAA00831@linux.reo.dec.com>
+Message-ID: <a76f70cb965d06e67c1e6634a305358f.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606251609.QAA00831@linux.reo.dec.com>
 Date: Tue, 25 Jun 1996 16:09:25 GMT
 From: RHS Linux User <rusling@linux.reo.dec.com>
 Subject: Re: installing RH3.0.3 on an UDB fails
@@ -12496,7 +12621,8 @@ without a backup plan.
 Dave
 
 From aragon@access.digex.net Tue Jun 25 11:12:31 1996
-Message-ID: <199606251609.QAA00831@linux.reo.dec.com>
+Message-ID: <0c0784e4ff7d228ded6ef2495d2d05c3.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606251609.QAA00831@linux.reo.dec.com>
 Date: Tue, 25 Jun 1996 11:12:31 -0400 (EDT)
 From: Aragon Arcanas <aragon@access.digex.net>
 Subject: NFS Install for Redhat 2.1
@@ -12522,7 +12648,8 @@ Thanks in advance:
 Kyle Messineo
 
 From frampton@mail.flarc.edu.on.ca Tue Jun 25 11:14:26 1996
-Message-ID: <199606251609.QAA00831@linux.reo.dec.com>
+Message-ID: <d57463af6b9249552c1afd349c5c74a4.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606251609.QAA00831@linux.reo.dec.com>
 Date: Tue, 25 Jun 1996 11:14:26 -0400 (EDT)
 From: Steve Frampton <frampton@mail.flarc.edu.on.ca>
 Subject: Re: Installation help &amp; info needed
@@ -12546,7 +12673,8 @@ Steve Frampton, Computer Services Operator  <frampton@mail.flarc.edu.on.ca>
 Frontenac-Lennox & Addington County RCSSB   Kingston, Ontario  CANADA
 
 From ewt@redhat.com Tue Jun 25 11:13:02 1996
-Message-ID: <199606251609.QAA00831@linux.reo.dec.com>
+Message-ID: <8105867264f929b31772a54d44d82861.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606251609.QAA00831@linux.reo.dec.com>
 Date: Tue, 25 Jun 1996 11:13:02 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: Installation help &amp; info needed
@@ -12600,7 +12728,8 @@ adorable little UDB to catch a case of confusion from me:-).
 -Bennett
 
 From ewt@redhat.com Tue Jun 25 11:19:07 1996
-Message-ID: <199606251519.LAA08757@ritz.mordor.com>
+Message-ID: <f29e2760300c7dc8e0dd1deadc2bdca5.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606251519.LAA08757@ritz.mordor.com>
 Date: Tue, 25 Jun 1996 11:19:07 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: installing RH3.0.3 on an UDB fails
@@ -12665,7 +12794,8 @@ partition. Probably less painful than carving 'em off the other partition:-).
 -Bennett
 
 From sjg@dcginc.com Tue Jun 25 11:32:38 1996
-Message-ID: <199606251532.LAA23165@mailserver2.tiac.net>
+Message-ID: <bdd549c9db1ff958b0b8327160c15d48.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606251532.LAA23165@mailserver2.tiac.net>
 Date: Tue, 25 Jun 1996 11:32:38 -0400
 From: Stephen J. Gaudet <sjg@dcginc.com>
 Subject: Loading a UDB with Red HAT 3.0.3
@@ -13225,7 +13355,8 @@ Steve
  --------------------------------------------------------------
 
 From jamartin@dali.ualm.es Tue Jun 25 19:56:45 1996
-Message-ID: <199606251532.LAA23165@mailserver2.tiac.net>
+Message-ID: <16b4e3685c4cb162c0499c48986c6eb8.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606251532.LAA23165@mailserver2.tiac.net>
 Date: Tue, 25 Jun 1996 19:56:45 +0200 (MET DST)
 From: Jose A. Martinez <jamartin@dali.ualm.es>
 Subject: Problem.
@@ -13279,7 +13410,8 @@ What do I need to build the new kernel - I need the patch for partitions
 Bye, Olaf
 
 From craig@metrolink.com Tue Jun 25 14:12:29 1996
-Message-ID: <m0uYcbF-000BnlC@tartan>
+Message-ID: <81c887d07c6ca0e645d6aaa1ad9d3f30.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uYcbF-000BnlC@tartan>
 Date: Tue, 25 Jun 1996 14:12:29 -0500 (EDT)
 From: Craig Groeschel <craig@metrolink.com>
 Subject: COMMERCIAL: Metro Link Motif 2.0 for Linux/AXP
@@ -13293,7 +13425,8 @@ Craig E. Groeschel  <craig@metrolink.com>  Metro Link Incorporated
 "Do not play this piece fast.  It is never right to play Ragtime fast." Joplin
 
 From torvalds@cs.Helsinki.FI Tue Jun 25 21:14:12 1996
-Message-ID: <m0uYcbF-000BnlC@tartan>
+Message-ID: <44772969a44f05e2e4859c5c400c4119.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uYcbF-000BnlC@tartan>
 Date: Tue, 25 Jun 1996 21:14:12 +0300 (EET DST)
 From: Linus Torvalds <torvalds@cs.Helsinki.FI>
 Subject: Re: installing RH3.0.3 on an UDB fails
@@ -13478,7 +13611,8 @@ for sure if that's true?
 -Bennett
 
 From beww@intac.com Tue Jun 25 17:31:11 1996
-Message-ID: <199606252118.RAA08576@ritz.mordor.com>
+Message-ID: <62f9a8ad0269d158e0f7822ba3ec0fc7.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606252118.RAA08576@ritz.mordor.com>
 Date: Tue, 25 Jun 1996 17:31:11 -0400 (EDT)
 From: Brian E.W. Wood <beww@intac.com>
 Subject: Re: UDB Hardware Q: serial port pinouts?
@@ -13546,7 +13680,8 @@ else the tea is getting cold.  Come on Ace, we've got work to do!'
                 (Last words of the last Dr Who)
 
 From jduersto@kendall.mdcc.edu Tue Jun 25 17:59:50 1996
-Message-ID: <199606252155.HAA01258@bajor.apana.org.au>
+Message-ID: <4be8c0918ca44c36f78452b4dc3ceb73.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606252155.HAA01258@bajor.apana.org.au>
 Date: Tue, 25 Jun 1996 17:59:50 -0400 (EDT)
 From: Jason Duerstock <jduersto@kendall.mdcc.edu>
 Subject: Re: SAMBA on Linux-Alpha
@@ -13689,7 +13824,8 @@ At 07:37 AM 6/26/96 +0930, you wrote:
 >
 
 From ewright@multipro.com Tue Jun 25 17:48:56 1996
-Message-ID: <1.5.4.32.19960625224856.0067c1d0@mail.multipro.com>
+Message-ID: <9575e819d66bba1d3dbcf3ea916041ed.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <1.5.4.32.19960625224856.0067c1d0@mail.multipro.com>
 Date: Tue, 25 Jun 1996 17:48:56 -0500
 From: Elijah Wright <ewright@multipro.com>
 Subject: Answer RE: UDB Hardware;serial port pinouts
@@ -13741,7 +13877,8 @@ Elijah Wright
 ewright@multipro.com
 
 From pgrimm@btslinux.nsw.redcross.org.au Wed Jun 26 09:00:45 1996
-Message-ID: <1.5.4.32.19960625224856.0067c1d0@mail.multipro.com>
+Message-ID: <362ebc7e49f9a2fbbdfb73450272d861.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <1.5.4.32.19960625224856.0067c1d0@mail.multipro.com>
 Date: Wed, 26 Jun 1996 09:00:45 +1000
 From: Phillip Grimm <pgrimm@btslinux.nsw.redcross.org.au>
 Subject: Re: NFS Install for Redhat 2.1
@@ -13794,7 +13931,8 @@ Phone: 61-2-229-4368
 Fax:   61-2-229-4474
 
 From pgrimm@btslinux.nsw.redcross.org.au Wed Jun 26 09:52:49 1996
-Message-ID: <1.5.4.32.19960625224856.0067c1d0@mail.multipro.com>
+Message-ID: <dffd78ffa9b350d9c3122672a16fa48f.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <1.5.4.32.19960625224856.0067c1d0@mail.multipro.com>
 Date: Wed, 26 Jun 1996 09:52:49 +1000
 From: Phillip Grimm <pgrimm@btslinux.nsw.redcross.org.au>
 Subject: Machine Checks using Linux/AXP
@@ -14042,7 +14180,8 @@ exmh cannot see it.
 Dave
 
 From koenig@tat.physik.uni-tuebingen.de Wed Jun 26 00:38:05 1996
-Message-ID: <199606260545.HAA15804@ceres.tat.physik.uni-tuebingen.de>
+Message-ID: <ffba25cbff12d63137147def0a6b936a.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606260545.HAA15804@ceres.tat.physik.uni-tuebingen.de>
 Date: Wed, 26 Jun 1996 00:38:05 +0200 (MET DST)
 From: Harald Koenig <koenig@tat.physik.uni-tuebingen.de>
 Subject: Re: #9 9FX Motion 771 problems?
@@ -14074,7 +14213,8 @@ Inst.f.Theoret.Astrophysik                              //  /     \\  \
 koenig@tat.physik.uni-tuebingen.de                     ^^^^^       ^^^^^
 
 From netman@szem.szeg.matav.hu Wed Jun 26 07:57:40 1996
-Message-ID: <199606260545.HAA15804@ceres.tat.physik.uni-tuebingen.de>
+Message-ID: <bd2d682f08c68990f55080631690d551.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606260545.HAA15804@ceres.tat.physik.uni-tuebingen.de>
 Date: Wed, 26 Jun 1996 07:57:40 +0200
 From: Mihaly HOMONNAI <netman@szem.szeg.matav.hu>
 Subject: Re: installing RH3.0.3 on an UDB fails
@@ -14093,7 +14233,8 @@ the ARC console, and destroy the whole data on the HDD. :-((
 Mihaly
 
 From jmic@tezcat.com Wed Jun 26 01:33:24 1996
-Message-ID: <199606260545.HAA15804@ceres.tat.physik.uni-tuebingen.de>
+Message-ID: <c97ebce19a57d9ae523e22a5e201f5c6.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606260545.HAA15804@ceres.tat.physik.uni-tuebingen.de>
 Date: Wed, 26 Jun 1996 01:33:24 -0500 (CDT)
 From: Jeff Mickey <jmic@tezcat.com>
 Subject: Re: #9 9FX Motion 771 problems?
@@ -14120,7 +14261,8 @@ VLB and PCI without troubles.....
 jeff
 
 From netman@szem.szeg.matav.hu Wed Jun 26 08:06:29 1996
-Message-ID: <199606260545.HAA15804@ceres.tat.physik.uni-tuebingen.de>
+Message-ID: <9e8726af01c8ad5ad12aae8fc1202f01.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606260545.HAA15804@ceres.tat.physik.uni-tuebingen.de>
 Date: Wed, 26 Jun 1996 08:06:29 +0200
 From: Mihaly HOMONNAI <netman@szem.szeg.matav.hu>
 Subject: UDB serial port pinout here
@@ -14157,7 +14299,8 @@ COM2
 Mihaly
 
 From rkb@psyberlink.net Wed Jun 26 01:46:41 1996
-Message-ID: <199606260545.HAA15804@ceres.tat.physik.uni-tuebingen.de>
+Message-ID: <cc888ef42989ef711839a4541831cd64.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606260545.HAA15804@ceres.tat.physik.uni-tuebingen.de>
 Date: Wed, 26 Jun 1996 01:46:41 -0500 (CDT)
 From: Robert Baird <rkb@psyberlink.net>
 Subject: Re: DEC UNIX and Redhat on one machine
@@ -14208,7 +14351,8 @@ On Mon, 24 Jun 1996, Robert Allen Barker wrote:
 >
 
 From netman@szem.szeg.matav.hu Wed Jun 26 08:23:09 1996
-Message-ID: <199606260545.HAA15804@ceres.tat.physik.uni-tuebingen.de>
+Message-ID: <40527c435e5c3462e0b87ee09e735641.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606260545.HAA15804@ceres.tat.physik.uni-tuebingen.de>
 Date: Wed, 26 Jun 1996 08:23:09 +0200
 From: Mihaly HOMONNAI <netman@szem.szeg.matav.hu>
 Subject: UDB HW DOC (was Re: installing RH3.0.3 on an UDB fails)
@@ -14225,7 +14369,8 @@ Could he write the jumpers' meaning?
 Mihaly
 
 From b.grundmeier@phnxsoft.com Wed Jun 26 10:30:25 1996
-Message-ID: <199606260827.EAA32536@redhat.com>
+Message-ID: <095ae22a3749e883392613609bbb63ca.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606260827.EAA32536@redhat.com>
 Date: Wed, 26 Jun 1996 10:30:25 +0200
 From: Bernd Grundmeier <b.grundmeier@phnxsoft.com>
 Subject: Re: Linux/AXP performance compared to Linux/i386
@@ -14256,7 +14401,8 @@ apart from helping me decide what kind of machine to get, this may be of
 general interest, too.
 
 From ewt@redhat.com Wed Jun 26 08:59:37 1996
-Message-ID: <199606260827.EAA32536@redhat.com>
+Message-ID: <b7819e33a8a5dbad35eeae22b29a877a.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606260827.EAA32536@redhat.com>
 Date: Wed, 26 Jun 1996 08:59:37 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: exmh/xmh
@@ -14396,7 +14542,8 @@ the original RedHat 3.0.3 CD because it is not cheap (remember who I am now ?
 						Dominique.Quatravaux@ens.fr
 
 From ewt@redhat.com Wed Jun 26 09:43:11 1996
-Message-ID: <9606261545.ZM19278@zeus-184.cwi.nl>
+Message-ID: <92a1df3f68fed4357d190109d2cfd9ab.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <9606261545.ZM19278@zeus-184.cwi.nl>
 Date: Wed, 26 Jun 1996 09:43:11 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: Looking for good CDs
@@ -14420,7 +14567,8 @@ Erik
 |   Erik Troan   =   http://sunsite.unc.edu/ewt/   =   ewt@sunsite.unc.edu    |
 
 From bet@ritz.mordor.com Wed Jun 26 09:55:13 1996
-Message-ID: <199606261355.JAA17992@ritz.mordor.com>
+Message-ID: <f216c53544a8dbdb7a95213ea5a6a21e.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606261355.JAA17992@ritz.mordor.com>
 Date: Wed, 26 Jun 1996 09:55:13 -0400 (EDT)
 From: Bennett Todd <bet@ritz.mordor.com>
 Subject: Re: UDB/Easy Web Server Question
@@ -14437,7 +14585,8 @@ don't know if they all are.
 -Bennett
 
 From seiferth@netcom.com Wed Jun 26 10:06:24 1996
-Message-ID: <199606261355.JAA17992@ritz.mordor.com>
+Message-ID: <7cdf27552b616a9ef746ae47be67f5ef.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606261355.JAA17992@ritz.mordor.com>
 Date: Wed, 26 Jun 1996 10:06:24 -0700
 From: Justin Seiferth <seiferth@netcom.com>
 Subject: Re: Looking for good CDs
@@ -14468,7 +14617,8 @@ This is all on a UDB.
 --tim o'connor
 
 From JROBINSON@pcb001.pcb.com Wed Jun 26 10:58:19 1996
-Message-ID: <11FADE93EF2@pcb001.pcb.com>
+Message-ID: <2e35237606e0317920602596876a5d33.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <11FADE93EF2@pcb001.pcb.com>
 Date: Wed, 26 Jun 1996 10:58:19 EST5EDT
 From: Jim Robinson <JROBINSON@pcb001.pcb.com>
 Subject: Re: UDB HW DOC (was Re: installing RH3.0.3 on an UDB fails)
@@ -14498,7 +14648,8 @@ PCB Piezotronics Inc.
 ================================
 
 From beww@intac.com Wed Jun 26 11:23:50 1996
-Message-ID: <11FADE93EF2@pcb001.pcb.com>
+Message-ID: <90d9cb569c09907ef9c981192a119a13.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <11FADE93EF2@pcb001.pcb.com>
 Date: Wed, 26 Jun 1996 11:23:50 -0400 (EDT)
 From: Brian E.W. Wood <beww@intac.com>
 Subject: Re: UDB HW DOC (was Re: installing RH3.0.3 on an UDB fails)
@@ -14646,7 +14797,8 @@ Email: wdr@quant-x.com
 http://www.quant-x.com
 
 From bet@ritz.mordor.com Wed Jun 26 13:33:02 1996
-Message-ID: <199606261733.NAA05488@ritz.mordor.com>
+Message-ID: <7f8532ab7f4edbdad68bc912ce1f6d18.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606261733.NAA05488@ritz.mordor.com>
 Date: Wed, 26 Jun 1996 13:33:02 -0400 (EDT)
 From: Bennett Todd <bet@ritz.mordor.com>
 Subject: UDB Serial works fine! Joy!
@@ -14668,7 +14820,8 @@ but it's basically working well enough to be a joy rather than a pain.
 -Bennett
 
 From ddj@aisb.org Wed Jun 26 15:24:21 1996
-Message-ID: <199606261733.NAA05488@ritz.mordor.com>
+Message-ID: <d6a68088739393504760bb6ebbbc1e14.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606261733.NAA05488@ritz.mordor.com>
 Date: Wed, 26 Jun 1996 15:24:21 -0400 (EDT)
 From: Doug DeJulio <ddj@aisb.org>
 Subject: Headless UDB?
@@ -14685,7 +14838,8 @@ Doug DeJulio                         | mailto:ddj@aisb.org
 Ancient Illuminated Seers of Bavaria | http://www.aisb.org/~ddj/
 
 From eric@goonsquad.spies.com Wed Jun 26 12:38:00 1996
-Message-ID: <m0uZ0QA-001UuOC@goonsquad.spies.com>
+Message-ID: <9c0b1d7824f6d4821c9f8798600d0c62.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uZ0QA-001UuOC@goonsquad.spies.com>
 Date: Wed, 26 Jun 96 12:38 PDT
 From: Eric Smith <eric@goonsquad.spies.com>
 Subject: Re: UDB HW DOC (was Re: installing RH3.0.3 on an UDB fails)
@@ -14705,7 +14859,8 @@ Cheers,
 Eric
 
 From dawild@symix.com Wed Jun 26 15:45:00 1996
-Message-ID: <m0uZ0QA-001UuOC@goonsquad.spies.com>
+Message-ID: <6a035f699a6220a24ec6892af34319eb.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uZ0QA-001UuOC@goonsquad.spies.com>
 Date: Wed, 26 Jun 96 15:45:00 EDT
 From: David Wild <dawild@symix.com>
 Subject: Re: Looking for good CDs
@@ -14893,7 +15048,8 @@ Institut fuer Statistik und Wirtschaftsmathematik, | In the beginning there was
 Wuellnerstr. 3, 52056 Aachen                       | nothing, which exploded.
 
 From csd@microplex.com Wed Jun 26 14:08:56 1996
-Message-ID: <9606262108.AA07407@ra.microplex.com>
+Message-ID: <5649f1b872b06ddb82c2c89f3d1b269c.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <9606262108.AA07407@ra.microplex.com>
 Date: Wed, 26 Jun 1996 14:08:56 -0700 (PDT)
 From: Christian Daudt <csd@microplex.com>
 Subject: Re: More problems with asm
@@ -14944,7 +15100,8 @@ Microplex Systems Ltd.            URL: http://www.microplex.com/
 that it has never tried to contact us." Calvin and Hobbes (Bill Watterson)
 
 From ewt@redhat.com Wed Jun 26 17:04:49 1996
-Message-ID: <9606262108.AA07407@ra.microplex.com>
+Message-ID: <a6b0ea2d73ea747f1b21498639d214b4.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <9606262108.AA07407@ra.microplex.com>
 Date: Wed, 26 Jun 1996 17:04:49 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: NFS installation
@@ -14969,7 +15126,8 @@ Erik
 |   Erik Troan   =   http://sunsite.unc.edu/ewt/   =   ewt@sunsite.unc.edu    |
 
 From jb@galileo.apo.nmsu.edu Wed Jun 26 15:22:41 1996
-Message-ID: <9606262122.AA26459@galileo.apo.nmsu.edu>
+Message-ID: <7a060b2dc0e7dc90c54eefed479caeb6.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <9606262122.AA26459@galileo.apo.nmsu.edu>
 Date: Wed, 26 Jun 1996 15:22:41 -0600
 From: Jon Brinkmann <jb@galileo.apo.nmsu.edu>
 Subject: Re: #9 9FX Motion 771 problems?
@@ -15002,7 +15160,8 @@ Internet:	brinkmann@nmsu.edu		P.O. Box 59
 URL:	http://www.apo.nmsu.edu/brinkmann/	Sunspot, NM 88349-0059
 
 From ville@finland.hb.north.de Wed Jun 26 22:02:11 1996
-Message-ID: <9606262122.AA26459@galileo.apo.nmsu.edu>
+Message-ID: <f9b0b8a576df50064e4a25d9efe3b4dc.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <9606262122.AA26459@galileo.apo.nmsu.edu>
 Date: Wed, 26 Jun 1996 22:02:11 +0200 (MET DST)
 From: Ville Steudle <ville@finland.hb.north.de>
 Subject: Re: Looking for good CDs
@@ -15052,7 +15211,8 @@ Ultimate God of Twilight
 _______________________________________________________
 
 From cruff@niwot.scd.ucar.EDU Wed Jun 26 22:05:51 1996
-Message-ID: <199606270405.WAA02401@maroon.scd.ucar.edu>
+Message-ID: <d4adcebc605db5e8a449ffc91933e48e.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606270405.WAA02401@maroon.scd.ucar.edu>
 Date: Wed, 26 Jun 1996 22:05:51 -0600
 From: Craig Ruff <cruff@niwot.scd.ucar.EDU>
 Subject: Re: new NCR scsi driver!
@@ -15076,7 +15236,8 @@ Craig Ruff      	NCAR			cruff@ncar.ucar.edu
 			Boulder, CO  80307	Amateur Call KB0UNK
 
 From andrew@db.erau.edu Thu Jun 27 01:44:45 1996
-Message-ID: <199606270405.WAA02401@maroon.scd.ucar.edu>
+Message-ID: <4ea8fa266d3b1f2643df31a7fa12c046.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606270405.WAA02401@maroon.scd.ucar.edu>
 Date: Thu, 27 Jun 1996 01:44:45 -0400 (EDT)
 From: Andrew J. Anderson <andrew@db.erau.edu>
 Subject: Re: Red Hat AXP Mailing List: PGP under RH 3.0.3
@@ -15122,7 +15283,8 @@ I don't speak for ERAU, and God knows I don't want them to speak for me!
                  if(!(family_tree=fork()){redneck = TRUE;}
 
 From netman@szem.szeg.matav.hu Thu Jun 27 07:58:02 1996
-Message-ID: <199606270405.WAA02401@maroon.scd.ucar.edu>
+Message-ID: <d4d6e600fdf1a364b43b6bacf68729d9.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606270405.WAA02401@maroon.scd.ucar.edu>
 Date: Thu, 27 Jun 1996 07:58:02 +0200
 From: Mihaly HOMONNAI <netman@szem.szeg.matav.hu>
 Subject: Re: UDB HW DOC (was Re: installing RH3.0.3 on an UDB fails)
@@ -15149,7 +15311,8 @@ a REBOOT(or return to ARC) command in MILO.
 Mihaly
 
 From rusling@linux.reo.dec.com Thu Jun 27 09:54:37 1996
-Message-ID: <199606270954.JAA08748@linux.reo.dec.com>
+Message-ID: <235e322ae1bb503fab679842fe5c6ce1.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606270954.JAA08748@linux.reo.dec.com>
 Date: Thu, 27 Jun 1996 09:54:37 GMT
 From: David A Rusling <rusling@linux.reo.dec.com>
 Subject: Re: UDB HW DOC (was Re: installing RH3.0.3 on an UDB fails)
@@ -15161,7 +15324,8 @@ kernel is linked to in KSEG space.
 Dave
 
 From netman@szem.szeg.matav.hu Thu Jun 27 10:53:54 1996
-Message-ID: <199606270954.JAA08748@linux.reo.dec.com>
+Message-ID: <c92d1957432e01c3dcadaa849d2caf97.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606270954.JAA08748@linux.reo.dec.com>
 Date: Thu, 27 Jun 1996 10:53:54 +0200
 From: Mihaly HOMONNAI <netman@szem.szeg.matav.hu>
 Subject: Return to ARC from MILO (was: Re: UDB HW DOC)
@@ -15180,7 +15344,8 @@ Or is it better to install a switch to the reset jumper...?
 Mihaly
 
 From gat@superlink.net Thu Jun 27 05:25:11 1996
-Message-ID: <199606270954.JAA08748@linux.reo.dec.com>
+Message-ID: <c57e9e67c80d82f92358ed17b8ece833.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606270954.JAA08748@linux.reo.dec.com>
 Date: Thu, 27 Jun 1996 05:25:11 -0400
 From: Uncle George <gat@superlink.net>
 Subject: linux Diffs 1.3.57 -&gt; 1.3.90
@@ -15275,7 +15440,8 @@ Danke,
    The Premier Network Service Provider in New England   mailto:info@ultra.net
 
 From u-jon@ultranet.com Thu Jun 27 09:42:31 1996
-Message-ID: <199606271342.JAA07130@cleopatra.ultra.net>
+Message-ID: <e98c31be9f86d005d1d46e9cd32a85b6.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606271342.JAA07130@cleopatra.ultra.net>
 Date: Thu, 27 Jun 1996 09:42:31 -0400 (EDT)
 From: Jon Hartford <u-jon@ultranet.com>
 Subject: Re: uudecode?
@@ -15286,7 +15452,8 @@ the Dunix 3.2C box that I'm working from... :)
 -Jon
 
 From ewt@redhat.com Thu Jun 27 09:57:19 1996
-Message-ID: <199606271342.JAA07130@cleopatra.ultra.net>
+Message-ID: <de8c9703b8002249e649cdc721be857b.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606271342.JAA07130@cleopatra.ultra.net>
 Date: Thu, 27 Jun 1996 09:57:19 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: uudecode?
@@ -15310,7 +15477,8 @@ Erik
 |   Erik Troan   =   http://sunsite.unc.edu/ewt/   =   ewt@sunsite.unc.edu    |
 
 From davidm@AZStarNet.com Thu Jun 27 08:18:13 1996
-Message-ID: <199606271518.IAA01466@panda.azstarnet.com>
+Message-ID: <9530bed5d1b739f63f0c2af2ca8008ef.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606271518.IAA01466@panda.azstarnet.com>
 Date: Thu, 27 Jun 1996 08:18:13 -0700
 From: David Mosberger-Tang <davidm@AZStarNet.com>
 Subject: Re: linux Diffs 1.3.57 -&gt; 1.3.90
@@ -15326,7 +15494,8 @@ find them easily.
 	--david
 
 From 104047.700@CompuServe.COM Thu Jun 27 12:03:17 1996
-Message-ID: <199606271518.IAA01466@panda.azstarnet.com>
+Message-ID: <aca63e0760df4161411e5e81e4fe1640.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606271518.IAA01466@panda.azstarnet.com>
 Date: 27 Jun 96 12:03:17 EDT
 From: Eamon <104047.700@CompuServe.COM>
 Subject: Re: mail -s unsubscribe axp-list-request@redhat.com &lt; /dev/null
@@ -15480,7 +15649,8 @@ Inst.f.Theoret.Astrophysik                              //  /     \\  \
 koenig@tat.physik.uni-tuebingen.de                     ^^^^^       ^^^^^
 
 From cramer@freestone.ch Thu Jun 27 23:14:15 1996
-Message-ID: <199606272004.WAA07154@ceres.tat.physik.uni-tuebingen.de>
+Message-ID: <aa1e234ce572368dbaa456cda3815bfe.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606272004.WAA07154@ceres.tat.physik.uni-tuebingen.de>
 Date: Thu, 27 Jun 1996 23:14:15 +0200 (MET DST)
 From: Matthias Cramer <cramer@freestone.ch>
 Subject: Re: multiple mail copies from axl-list@redhat.com
@@ -15665,7 +15835,8 @@ whats the difference between the UDB and the Multia??
 [ Melbourne Street, Leeds LS2 7PS UK.      Fax : +44 113 2345656  ]
 
 From ewt@redhat.com Fri Jun 28 11:20:53 1996
-Message-ID: <m0uZfQL-0009hOC@dingo.theplanet.co.uk>
+Message-ID: <7ed9e61603f0bdca52d803e1dcda5fc5.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uZfQL-0009hOC@dingo.theplanet.co.uk>
 Date: Fri, 28 Jun 1996 11:20:53 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: uh-oh
@@ -15754,7 +15925,8 @@ Enjoy,
 	--david
 
 From koenig@ceres.tat.physik.uni-tuebingen.de Fri Jun 28 19:09:40 1996
-Message-ID: <199606281709.TAA13342@ceres.tat.physik.uni-tuebingen.de>
+Message-ID: <353519ebfc9b8069ee4bfe3caaa5a1cd.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606281709.TAA13342@ceres.tat.physik.uni-tuebingen.de>
 Date: Fri, 28 Jun 1996 19:09:40 +0200 (MES)
 From: Harald Koenig <koenig@ceres.tat.physik.uni-tuebingen.de>
 Subject: Re: multiple mail  copies from axl-list@redhat.com
@@ -15782,7 +15954,8 @@ Inst.f.Theoret.Astrophysik                              //  /     \\  \
 koenig@tat.physik.uni-tuebingen.de                     ^^^^^       ^^^^^
 
 From ddj@aisb.org Fri Jun 28 13:10:28 1996
-Message-ID: <199606281709.TAA13342@ceres.tat.physik.uni-tuebingen.de>
+Message-ID: <0e66fe88b4957ce3d7db3574480063f2.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606281709.TAA13342@ceres.tat.physik.uni-tuebingen.de>
 Date: Fri, 28 Jun 1996 13:10:28 -0400 (EDT)
 From: Doug DeJulio <ddj@aisb.org>
 Subject: Re: uh-oh
@@ -15805,7 +15978,8 @@ Doug DeJulio                         | mailto:ddj@aisb.org
 Ancient Illuminated Seers of Bavaria | http://www.aisb.org/~ddj/
 
 From bet@ritz.mordor.com Fri Jun 28 13:14:19 1996
-Message-ID: <199606281714.NAA28627@ritz.mordor.com>
+Message-ID: <4ee44e208785208d61d87ec13248928c.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606281714.NAA28627@ritz.mordor.com>
 Date: Fri, 28 Jun 1996 13:14:19 -0400 (EDT)
 From: Bennett Todd <bet@ritz.mordor.com>
 Subject: Re: uh-oh
@@ -15832,7 +16006,8 @@ it a chance to boot --- I know I did:-).
 -Bennett
 
 From dawild@symix.com Fri Jun 28 13:43:00 1996
-Message-ID: <199606281714.NAA28627@ritz.mordor.com>
+Message-ID: <4dcdb4a38fddb0d4b8d8f2cca2cf2045.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606281714.NAA28627@ritz.mordor.com>
 Date: Fri, 28 Jun 96 13:43:00 EDT
 From: David Wild <dawild@symix.com>
 Subject: Re: multiple mail  copies from axl-list@redhat.com
@@ -16128,7 +16303,8 @@ else the tea is getting cold.  Come on Ace, we've got work to do!'
                 (Last words of the last Dr Who)
 
 From zirzlaff@tinuviel.home.Berlin.DE Sat Jun 29 01:36:55 1996
-Message-ID: <199606282336.BAA03569@tinuviel>
+Message-ID: <b668e3fb243caaa73a183e96fac7ba4a.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606282336.BAA03569@tinuviel>
 Date: Sat, 29 Jun 1996 01:36:55 +0200
 From: Torsten Zirzlaff <zirzlaff@tinuviel.home.Berlin.DE>
 Subject: Xaw3d and the sliders of the scrollbar
@@ -16160,7 +16336,8 @@ s-mail: Dudenstr. 24                                          Torsten Zirzlaff
 +-----------------------------------------------------------------------------+
 
 From topcat@ns.net Fri Jun 28 18:31:40 1996
-Message-ID: <199606282336.BAA03569@tinuviel>
+Message-ID: <10c0d496a6805c2eef235104fedce464.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606282336.BAA03569@tinuviel>
 Date: Fri, 28 Jun 1996 18:31:40 +0000
 From: Tim Barthel <topcat@ns.net>
 Subject: RasterOps GDM1950
@@ -16177,7 +16354,8 @@ might be able to answer the software question. Thanks.
 Tim B.
 
 From ewt@redhat.com Fri Jun 28 22:39:49 1996
-Message-ID: <199606282336.BAA03569@tinuviel>
+Message-ID: <ef5274615bc85c48fae15957dd245049.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606282336.BAA03569@tinuviel>
 Date: Fri, 28 Jun 1996 22:39:49 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: Perl 5.003
@@ -16206,7 +16384,8 @@ Erik
 |   Erik Troan   =   http://sunsite.unc.edu/ewt/   =   ewt@sunsite.unc.edu    |
 
 From gregm@earthlink.net Fri Jun 28 20:15:45 1996
-Message-ID: <199606282336.BAA03569@tinuviel>
+Message-ID: <a90b7af9d0078821ce7c199540df6761.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606282336.BAA03569@tinuviel>
 Date: Fri, 28 Jun 1996 20:15:45 -0700
 From: Greg Morrison <gregm@earthlink.net>
 Subject: Re: reason UDB is discontinued
@@ -16251,7 +16430,8 @@ P.S.  please do not reply to this post with purchasing or sales
       mailing list with commercial chatter.  Thanks.
 
 From ewright@multipro.com Fri Jun 28 22:12:53 1996
-Message-ID: <1.5.4.32.19960629031253.00682090@mail.multipro.com>
+Message-ID: <e8eb5942d5eaac1793de0dca38570549.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <1.5.4.32.19960629031253.00682090@mail.multipro.com>
 Date: Fri, 28 Jun 1996 22:12:53 -0500
 From: Elijah Wright <ewright@multipro.com>
 Subject: Re: multiple mail  copies from axl-list@redhat.com
@@ -16275,7 +16455,8 @@ Elijah
 ewright@multipro.com
 
 From beww@intac.com Fri Jun 28 23:28:43 1996
-Message-ID: <1.5.4.32.19960629031253.00682090@mail.multipro.com>
+Message-ID: <55c5b09a6cb1ad1557395a4918f79405.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <1.5.4.32.19960629031253.00682090@mail.multipro.com>
 Date: Fri, 28 Jun 1996 23:28:43 -0400 (EDT)
 From: Brian E.W. Wood <beww@intac.com>
 Subject: Re: RasterOps GDM1950
@@ -16335,7 +16516,8 @@ Inst.f.Theoret.Astrophysik                              //  /     \\  \
 koenig@tat.physik.uni-tuebingen.de                     ^^^^^       ^^^^^
 
 From wulf@hotdog.ping.apana.org.au Sun Jun 30 00:14:18 1996
-Message-ID: <199606291444.AAA10918@hotdog.ping.apana.org.au>
+Message-ID: <553f08d0e28a92e4512e4190a618dfa6.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606291444.AAA10918@hotdog.ping.apana.org.au>
 Date: Sun, 30 Jun 1996 00:14:18 +0930 (CST)
 From: Berndt Josef Wulf <wulf@hotdog.ping.apana.org.au>
 Subject: which web-browser
@@ -16355,7 +16537,8 @@ E-Mail	: wulf@hotdog.apana.org.au
 Sysinfo	: DEC AXPpci33+, NetBSD-1.2Alpha
 
 From 104047.700@CompuServe.COM Sat Jun 29 10:43:38 1996
-Message-ID: <199606291444.AAA10918@hotdog.ping.apana.org.au>
+Message-ID: <9077e1fe9d2730dd93895e1412409199.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606291444.AAA10918@hotdog.ping.apana.org.au>
 Date: 29 Jun 96 10:43:38 EDT
 From: Eamon <104047.700@CompuServe.COM>
 Subject: Re: unsubscribe axp-list-request@redhat.com &lt; /dev/null
@@ -16363,7 +16546,8 @@ Subject: Re: unsubscribe axp-list-request@redhat.com &lt; /dev/null
 
 
 From ewt@redhat.com Sat Jun 29 11:39:19 1996
-Message-ID: <199606291444.AAA10918@hotdog.ping.apana.org.au>
+Message-ID: <bb9317aedd132d1e3b18b26a806f894b.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606291444.AAA10918@hotdog.ping.apana.org.au>
 Date: Sat, 29 Jun 1996 11:39:19 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: Perl 5.003
@@ -16402,7 +16586,8 @@ Erik
 |   Erik Troan   =   http://sunsite.unc.edu/ewt/   =   ewt@sunsite.unc.edu    |
 
 From ewt@redhat.com Sat Jun 29 11:39:43 1996
-Message-ID: <199606291444.AAA10918@hotdog.ping.apana.org.au>
+Message-ID: <7de25f4e5e8be5cdf32be14de28f6f95.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199606291444.AAA10918@hotdog.ping.apana.org.au>
 Date: Sat, 29 Jun 1996 11:39:43 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: which web-browser
@@ -16646,7 +16831,8 @@ Inst.f.Theoret.Astrophysik                              //  /     \\  \
 koenig@tat.physik.uni-tuebingen.de                     ^^^^^       ^^^^^
 
 From krathis@fast.net Sun Jun 30 09:50:00 1996
-Message-ID: <m0uaMtU-0002vOC@fast.net>
+Message-ID: <942838591f15ea2e4a6c3c8f36b5eb82.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uaMtU-0002vOC@fast.net>
 Date: Sun, 30 Jun 96 09:50 EDT
 From: krathis@fast.net <krathis@fast.net>
 Subject: Buying a DEC vx40b-c2 Universal Desktop Box. Need Advice
@@ -16671,7 +16857,8 @@ particular model.
 					Bob Brong
 
 From groudier@club-internet.fr Sun Jun 30 15:55:53 1996
-Message-ID: <m0uaMtU-0002vOC@fast.net>
+Message-ID: <b47fae40e7dfa84c54dfef467e063e6d.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uaMtU-0002vOC@fast.net>
 Date: Sun, 30 Jun 1996 15:55:53 +0000 (GMT)
 From: Gerard Roudier <groudier@club-internet.fr>
 Subject: Re: ncr810 disconnect fix?
@@ -16757,7 +16944,8 @@ and, at the moment, I donnot have access to Linux/Alpha boxes)
        Gerard.
 
 From beww@intac.com Sun Jun 30 11:54:11 1996
-Message-ID: <m0uaMtU-0002vOC@fast.net>
+Message-ID: <7cfb7ec8e426e9af432c88ecabb246c3.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uaMtU-0002vOC@fast.net>
 Date: Sun, 30 Jun 1996 11:54:11 -0400 (EDT)
 From: Brian E.W. Wood <beww@intac.com>
 Subject: Re: Buying a DEC vx40b-c2 Universal Desktop Box. Need Advice
@@ -16797,7 +16985,8 @@ Brian E.W. Wood
 beww@intac.com
 
 From topcat@ns.net Sun Jun 30 16:36:21 1996
-Message-ID: <m0uaMtU-0002vOC@fast.net>
+Message-ID: <fec1017b5351d8a7bd18ee97d5a2e618.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uaMtU-0002vOC@fast.net>
 Date: Sun, 30 Jun 1996 16:36:21 +0000
 From: Tim Barthel <topcat@ns.net>
 Subject: Re: Buying a DEC vx40b-c2 Universal Desktop Box. Need Advice
@@ -16824,7 +17013,8 @@ Tim B.
 topcat@ns.net
 
 From ewt@redhat.com Sun Jun 30 23:03:12 1996
-Message-ID: <m0uaMtU-0002vOC@fast.net>
+Message-ID: <102eb5aa00646d622312123eb1903fd8.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uaMtU-0002vOC@fast.net>
 Date: Sun, 30 Jun 1996 23:03:12 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: perl
@@ -16843,7 +17033,8 @@ Erik
 |   Erik Troan   =   http://sunsite.unc.edu/ewt/   =   ewt@sunsite.unc.edu    |
 
 From beww@intac.com Sun Jun 30 23:03:46 1996
-Message-ID: <m0uaMtU-0002vOC@fast.net>
+Message-ID: <f8d3aac6d914afbb67af9db4015e1b0a.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uaMtU-0002vOC@fast.net>
 Date: Sun, 30 Jun 1996 23:03:46 -0400 (EDT)
 From: Brian E.W. Wood <beww@intac.com>
 Subject: Re: Buying a DEC vx40b-c2 Universal Desktop Box. Need Advice

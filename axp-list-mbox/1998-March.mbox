@@ -15755,6 +15755,7 @@ A Division of SRS Technologies, Inc.
 
 
 From mail@mail.redhat.com with 12 SMTP; 1998 Mar
+Message-ID: <13846e99ae725cd4867c3c54a01df674.axp-list@archive.invalid>
 Received: (qmail 12000 invoked from network); 12 Mar 1998 18:16:49 -0000
 Received: from www.minotaur.com (HELO minotaur.com) (@209.70.17.2)
   by mail2.redhat.com with SMTP; 12 Mar 1998 18:16:49 -0000
@@ -15831,6 +15832,7 @@ Brian E.W. Wood  beww@intac.com
 
 
 From mail@mail.redhat.com with 12 SMTP; 1998 Mar
+Message-ID: <b510861dba15c3b53091d0b98fdfb1ef.axp-list@archive.invalid>
 Received: (qmail 21459 invoked from network); 12 Mar 1998 20:04:24 -0000
 Received: from www.minotaur.com (HELO minotaur.com) (@209.70.17.2)
   by mail2.redhat.com with SMTP; 12 Mar 1998 20:04:24 -0000
@@ -17185,6 +17187,7 @@ Content-Type: text
 Is Octave close enough for your purposes?
 
 From its docs:" Octave is also available on the Internet from
+Message-ID: <aa40f7e9ce59775d40b429c45cd3ce0d.axp-list@archive.invalid>
 `ftp://ftp.che.wisc.edu/pub/octave', and additional information is
 available from `http://www.che.wisc.edu/octave'."
 

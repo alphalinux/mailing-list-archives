@@ -19365,6 +19365,7 @@ On axp-list@redhat.com, Bryan Call[SMTP:bryan@starseed.com] wrote:
 
 
 From mail@mail.redhat.com with id SMTP  AAA178
+Message-ID: <7d778b06a9d993803393ce02ce16e0d5.axp-list@archive.invalid>
 Received: (qmail 19273 invoked from network); 9 Jul 1998 03:19:26 -0000
 Received: from mail01.citylinq.net (207.173.198.12)
   by mail2.redhat.com with SMTP; 9 Jul 1998 03:19:26 -0000
@@ -19660,6 +19661,7 @@ Joe <raven@crimson.net> writes:
 
 
 From mail@mail.redhat.com with id SMTP  AAA172
+Message-ID: <31aadf29e3d358787efaa4c09cc06c2c.axp-list@archive.invalid>
 Received: (qmail 6983 invoked from network); 9 Jul 1998 06:28:12 -0000
 Received: from mail01.citylinq.net (207.173.198.12)
   by mail2.redhat.com with SMTP; 9 Jul 1998 06:28:12 -0000
@@ -20810,6 +20812,7 @@ http://earth.terran.org/~bryan
 
 
 From mail@mail.redhat.com with id SMTP  AAA69
+Message-ID: <e088b518483f6d3aebe8cd08386f9063.axp-list@archive.invalid>
 Received: (qmail 20712 invoked from network); 9 Jul 1998 15:24:57 -0000
 Received: from mail01.citylinq.net (207.173.198.12)
   by mail2.redhat.com with SMTP; 9 Jul 1998 15:24:57 -0000
@@ -23591,6 +23594,7 @@ http://earth.terran.org/~bryan
 
 
 From mail@mail.redhat.com with id SMTP  AAA204
+Message-ID: <f6e3943aa6fad8539b0e904cac00e88a.axp-list@archive.invalid>
 Received: (qmail 11820 invoked from network); 10 Jul 1998 06:10:29 -0000
 Received: from mail01.citylinq.net (207.173.198.12)
   by mail2.redhat.com with SMTP; 10 Jul 1998 06:10:29 -0000
@@ -23624,6 +23628,7 @@ Clues? :)
 
 
 From mail@mail.redhat.com with id SMTP  AAA184
+Message-ID: <a04824ab523802f7facf8154e5426a92.axp-list@archive.invalid>
 Received: (qmail 767 invoked from network); 10 Jul 1998 06:42:58 -0000
 Received: from mail01.citylinq.net (207.173.198.12)
   by mail2.redhat.com with SMTP; 10 Jul 1998 06:42:58 -0000
@@ -26602,6 +26607,7 @@ qlogic SCSI driver -- we've seen that hang when it probes.
 
 
 From mail@mail.redhat.com with id SMTP  AAA90
+Message-ID: <39675509374720e412c8daef9ef915e5.axp-list@archive.invalid>
 Received: (qmail 3481 invoked from network); 10 Jul 1998 23:40:05 -0000
 Received: from mail01.citylinq.net (207.173.198.12)
   by mail2.redhat.com with SMTP; 10 Jul 1998 23:40:05 -0000
@@ -40420,6 +40426,7 @@ Richard Schiffelers (ricrjhl@xs4all.nl)
 
 
 From mail@mail.redhat.com Darlington  <w.darlington@am.qub.ac.uk>  
+Message-ID: <1baf3b6a61eabd7ecad7a95b1f12fcb8.axp-list@archive.invalid>
 Received: (qmail 26000 invoked from network); 16 Jul 1998 07:57:49 -0000
 Received: from harrier.am.qub.ac.uk (143.117.23.47)
   by mail2.redhat.com with SMTP; 16 Jul 1998 07:57:49 -0000
@@ -43626,6 +43633,7 @@ George Lebl <jirka@5z.com> http://www.5z.com/jirka/
 
 
 From mail@mail.redhat.com Darlington  <w.darlington@am.qub.ac.uk>  
+Message-ID: <fd02112f4a7a8dbca3eb4ba9b3bf7cdf.axp-list@archive.invalid>
 Received: (qmail 9951 invoked from network); 17 Jul 1998 10:58:11 -0000
 Received: from harrier.am.qub.ac.uk (143.117.23.47)
   by mail2.redhat.com with SMTP; 17 Jul 1998 10:58:11 -0000

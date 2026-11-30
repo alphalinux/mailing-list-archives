@@ -22,6 +22,13 @@ one-off scripts repair specific problems in the debian-alpha archive.
 `verify-mbox.py` re-downloads the axp-list files from the Wayback Machine and
 checks them against the stored copies.
 
+`assign-message-ids.py` gives every message imported into public-inbox a
+unique Message-ID, so that links to lists.alphalinux.org stay valid across
+reimports. Messages missing one, and messages sharing one with a different
+message, get a synthetic `@archive.invalid` ID, and any ID it replaces is
+kept in `X-Archive-Original-Message-ID`. Run it again after regenerating
+an mbox from its source; it changes nothing otherwise.
+
 Download caches live in dot-directories and are not tracked.
 
 ## Sources

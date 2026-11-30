@@ -5827,7 +5827,8 @@ Received: from spnode01.tcs.tulane.edu (129.81.129.1)
 Received: from [129.81.144.27] (jccmac.bmen.tulane.edu [129.81.144.27])
           by spnode01.tcs.tulane.edu (8.8.5/8.8.4) with ESMTP
 	  id OAA112270 for <axp-list@redhat.com>; Mon, 6 Apr 1998 14:38:47 -0500
-Message-Id: 38
+Message-ID: <85c1d05c605afcb911efdbf214dbaad8.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <38>
 Mime-Version: 1.0
 Content-Type: text/plain; charset="us-ascii"
 Date: Mon, 6 Apr 1998 14:38:43 -0500
@@ -6648,6 +6649,7 @@ Australia
 
 
 From mail@mail.redhat.com with 7 SMTP; 1998 Apr
+Message-ID: <b908902188ccfc00c76a089d7e0aa991.axp-list@archive.invalid>
 Received: (qmail 4170 invoked from network); 7 Apr 1998 04:12:55 -0000
 Received: from www.minotaur.com (HELO minotaur.com) (qmailr@209.70.17.2)
   by mail2.redhat.com with SMTP; 7 Apr 1998 04:12:55 -0000
@@ -6694,6 +6696,7 @@ Jon
 
 
 From mail@mail.redhat.com with 7 SMTP; 1998 Apr
+Message-ID: <5f0d085433cc02a3ca126666761e40c4.axp-list@archive.invalid>
 Received: (qmail 6509 invoked from network); 7 Apr 1998 04:14:21 -0000
 Received: from www.minotaur.com (HELO minotaur.com) (qmailr@209.70.17.2)
   by mail2.redhat.com with SMTP; 7 Apr 1998 04:14:21 -0000
@@ -15151,6 +15154,7 @@ matthew@law.usyd.edu.au        |   018 977 356
 
 
 From mail@mail.redhat.com with 10 SMTP; 1998 Apr
+Message-ID: <583da311e5f5f685b47b07102cccd9f3.axp-list@archive.invalid>
 Received: (qmail 32297 invoked from network); 10 Apr 1998 23:25:17 -0000
 Received: from www.minotaur.com (HELO minotaur.com) (qmailr@209.70.17.2)
   by mail2.redhat.com with SMTP; 10 Apr 1998 23:25:17 -0000
@@ -24507,6 +24511,7 @@ http://www.redhat.com/RedHat-FAQ /RedHat-Errata /RedHat-Tips /mailing-lists
 
 
 From kukuk@vt.uni-paderborn.de Fri Apr 17 16:50:25 1998
+Message-ID: <a16ae6a9a41b0005782d8346f6dd7b09.axp-list@archive.invalid>
 Date: Tue, 14 Apr 1998 18:57:14 +0200 (MEST)
 From: Thorsten Kukuk <kukuk@vt.uni-paderborn.de>
 Reply-To: hurricane-list@redhat.com
@@ -30792,7 +30797,8 @@ Received: from spnode01.tcs.tulane.edu (129.81.129.1)
 Received: from [129.81.144.27] (jccmac.bmen.tulane.edu [129.81.144.27])
           by spnode01.tcs.tulane.edu (8.8.5/8.8.4) with ESMTP
 	  id OAA93074 for <axp-list@redhat.com>; Mon, 20 Apr 1998 14:34:32 -0500
-Message-Id: 38
+Message-ID: <8251bea13911df98f646baebe8c73e89.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <38>
 In-Reply-To: <19980420180134.18202.qmail@genes.biotech.washington.edu>
 Mime-Version: 1.0
 Content-Type: text/plain; charset="us-ascii"
@@ -35431,7 +35437,8 @@ Received: by notesnt.towertechnology.com.au(Lotus SMTP MTA SMTP v4.6 (462.2 9-3-
 X-Lotus-FromDomain: TOWER
 From: "Richard Heycock" <richardh@towertechnology.com.au>
 To: axp-list@redhat.com
-Message-ID: <4A2565EE.00230025.00@notesnt.towertechnology.com.au>
+Message-ID: <d7142359d6ee18a4549f2f9450d81112.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <4A2565EE.00230025.00@notesnt.towertechnology.com.au>
 Date: Wed, 22 Apr 1998 16:27:16 +1000
 Subject: Re: matrox and xlt300
 Mime-Version: 1.0

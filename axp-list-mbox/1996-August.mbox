@@ -1,5 +1,6 @@
 From koenig@tat.physik.uni-tuebingen.de Thu Aug  1 02:04:22 1996
-Message-ID: <199608010603.IAA09761@ceres.tat.physik.uni-tuebingen.de>
+Message-ID: <1ec78b06bc1e54fb0b63e60c119f7557.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608010603.IAA09761@ceres.tat.physik.uni-tuebingen.de>
 Date: Wed, 31 Jul 1996 21:40:27 +0200 (MET DST)
 From: Harald Koenig <koenig@tat.physik.uni-tuebingen.de>
 Subject: Re: scheduled memcpy
@@ -31,7 +32,8 @@ koenig@tat.physik.uni-tuebingen.de                     ^^^^^       ^^^^^
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From torvalds@cs.Helsinki.FI Thu Aug  1 03:54:48 1996
-Message-ID: <199608010603.IAA09761@ceres.tat.physik.uni-tuebingen.de>
+Message-ID: <d8574f14d2d5cded460c5fb72cc1c624.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608010603.IAA09761@ceres.tat.physik.uni-tuebingen.de>
 Date: Thu, 1 Aug 1996 10:52:42 +0300 (EET DST)
 From: Linus Torvalds <torvalds@cs.Helsinki.FI>
 Subject: Re: scheduled memcpy
@@ -108,7 +110,8 @@ numbers test something else altogether ;-)
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From carlesp@cnm.es Thu Aug  1 03:56:39 1996
-Message-ID: <9608010755.AA14330@cnm.es>
+Message-ID: <35a10cf002aa09cf078af7215f63bd77.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <9608010755.AA14330@cnm.es>
 Date: Thu, 1 Aug 96 09:55:56 +0200
 From: Carles Perello <carlesp@cnm.es>
 Subject: Re: UDB Install Problems
@@ -131,7 +134,8 @@ Carles
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From torvalds@cs.Helsinki.FI Thu Aug  1 04:22:07 1996
-Message-ID: <9608010755.AA14330@cnm.es>
+Message-ID: <9f7c6208cbf2d338220a5ca767f560c7.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <9608010755.AA14330@cnm.es>
 Date: Thu, 1 Aug 1996 11:19:38 +0300 (EET DST)
 From: Linus Torvalds <torvalds@cs.Helsinki.FI>
 Subject: Re: scheduled memcpy
@@ -269,7 +273,8 @@ from Bob Williams, mailto:bob@bob.usuf2.usuhs.mil
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From torvalds@cs.Helsinki.FI Thu Aug  1 09:34:52 1996
-Message-ID: <3200B027.794B@bob.usuf2.usuhs.mil>
+Message-ID: <6a4d347f613e4eb04e891dc742d4bbdc.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <3200B027.794B@bob.usuf2.usuhs.mil>
 Date: Thu, 1 Aug 1996 16:33:04 +0300 (EET DST)
 From: Linus Torvalds <torvalds@cs.Helsinki.FI>
 Subject: Re: Linux on Alpha 21164 and Alpine Durango board
@@ -778,7 +783,8 @@ r~
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From richard@atheist.tamu.edu Thu Aug  1 11:41:12 1996
-Message-ID: <m0ulzvI-0001vjC@atheist.tamu.edu>
+Message-ID: <53d39edc3eec3f3622c4a158bc4d79f9.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0ulzvI-0001vjC@atheist.tamu.edu>
 Date: Thu, 1 Aug 1996 10:44:27 -0500 (CDT)
 From: Richard Henderson <richard@atheist.tamu.edu>
 Subject: 21164 cache tags
@@ -794,7 +800,8 @@ r~
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ddj@aisb.org Thu Aug  1 12:03:00 1996
-Message-ID: <m0ulzvI-0001vjC@atheist.tamu.edu>
+Message-ID: <128a33bca77fa87bff859f6c76c98c3a.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0ulzvI-0001vjC@atheist.tamu.edu>
 Date: Thu, 1 Aug 1996 12:02:13 -0400 (EDT)
 From: Doug DeJulio <ddj@aisb.org>
 Subject: Re: Kernel panic on fs mount
@@ -1190,7 +1197,8 @@ is straight from ftp.cs.helsinki.fi linux-2.0.10.tar.gz.... Thanks..
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From davidm@AZStarNet.com Thu Aug  1 16:36:32 1996
-Message-ID: <199608012033.NAA02561@web.azstarnet.com>
+Message-ID: <4b74967fa3c6f3c82f399a553c2856b1.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608012033.NAA02561@web.azstarnet.com>
 Date: Thu, 1 Aug 1996 13:33:45 -0700 (MST)
 From: David  Mosberger <davidm@AZStarNet.com>
 Subject: Re: 2.0.10/EB164/ELF compile problem
@@ -1211,7 +1219,8 @@ ELF support to the 2.0 kernel, so this problem will be gone soon.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From viper@nova.campus.luth.se Thu Aug  1 16:42:06 1996
-Message-ID: <199608012033.NAA02561@web.azstarnet.com>
+Message-ID: <99deeca14d308fe1bb5d88d489663218.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608012033.NAA02561@web.azstarnet.com>
 Date: Thu, 1 Aug 1996 22:36:39 +0200 (MET DST)
 From: Mikael Nykvist <viper@nova.campus.luth.se>
 Subject: Re: 2.0.10/EB164/ELF compile problem
@@ -1421,7 +1430,8 @@ thanks much!
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From richard@atheist.tamu.edu Thu Aug  1 23:00:16 1996
-Message-ID: <m0umAW7-0001x3C@atheist.tamu.edu>
+Message-ID: <5c1e9feced07d3697c58273edf819319.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0umAW7-0001x3C@atheist.tamu.edu>
 Date: Thu, 1 Aug 1996 22:03:10 -0500 (CDT)
 From: Richard Henderson <richard@atheist.tamu.edu>
 Subject: Re: compiling a kernel
@@ -1448,7 +1458,8 @@ r~
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From mcdirmid@cs.washington.edu Thu Aug  1 23:41:25 1996
-Message-ID: <m0umAW7-0001x3C@atheist.tamu.edu>
+Message-ID: <6a195b3964ae6afe0f02ff2c51900b10.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0umAW7-0001x3C@atheist.tamu.edu>
 Date: Thu, 1 Aug 1996 20:40:53 -0700 (PDT)
 From: Sean McDirmid <mcdirmid@cs.washington.edu>
 Subject: Trouble's with the TGA server
@@ -1582,7 +1593,8 @@ On Thu, 1 Aug 1996, David Wong wrote:
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From koenig@tat.physik.uni-tuebingen.de Fri Aug  2 02:23:47 1996
-Message-ID: <199608020622.IAA15093@ceres.tat.physik.uni-tuebingen.de>
+Message-ID: <3e3ead4803e7994f9cfd349999432f37.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608020622.IAA15093@ceres.tat.physik.uni-tuebingen.de>
 Date: Wed, 31 Jul 1996 21:40:27 +0200 (MET DST)
 From: Harald Koenig <koenig@tat.physik.uni-tuebingen.de>
 Subject: Re: scheduled memcpy
@@ -1614,7 +1626,8 @@ koenig@tat.physik.uni-tuebingen.de                     ^^^^^       ^^^^^
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From torvalds@cs.Helsinki.FI Fri Aug  2 03:07:18 1996
-Message-ID: <199608020622.IAA15093@ceres.tat.physik.uni-tuebingen.de>
+Message-ID: <8ca1bc788b8aff214ebd78282bbd7cdd.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608020622.IAA15093@ceres.tat.physik.uni-tuebingen.de>
 Date: Fri, 2 Aug 1996 10:05:09 +0300 (EET DST)
 From: Linus Torvalds <torvalds@cs.Helsinki.FI>
 Subject: Re: scheduled memcpy
@@ -1648,7 +1661,8 @@ the external logic ignores the fetch cycles.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From torvalds@cs.Helsinki.FI Fri Aug  2 03:18:34 1996
-Message-ID: <199608020622.IAA15093@ceres.tat.physik.uni-tuebingen.de>
+Message-ID: <a66e4d958475f95a814754db473ee691.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608020622.IAA15093@ceres.tat.physik.uni-tuebingen.de>
 Date: Fri, 2 Aug 1996 10:16:40 +0300 (EET DST)
 From: Linus Torvalds <torvalds@cs.Helsinki.FI>
 Subject: Re: scheduled memcpy
@@ -1680,7 +1694,8 @@ don't think the ev5 caches do anything like that).
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From torvalds@cs.Helsinki.FI Fri Aug  2 03:39:01 1996
-Message-ID: <199608020622.IAA15093@ceres.tat.physik.uni-tuebingen.de>
+Message-ID: <41ef5caa15b42ba91f2afc1b73c140ae.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608020622.IAA15093@ceres.tat.physik.uni-tuebingen.de>
 Date: Fri, 2 Aug 1996 10:37:08 +0300 (EET DST)
 From: Linus Torvalds <torvalds@cs.Helsinki.FI>
 Subject: Re: 21164 cache tags
@@ -1724,7 +1739,8 @@ flushed too, by the read side of the memcpy..
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From netman@szem.szeg.matav.hu Fri Aug  2 04:25:33 1996
-Message-ID: <199608020622.IAA15093@ceres.tat.physik.uni-tuebingen.de>
+Message-ID: <66369aa46ea84a8fc5c4f7d2b2aa7fa8.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608020622.IAA15093@ceres.tat.physik.uni-tuebingen.de>
 Date: Fri, 2 Aug 1996 09:47:31 +0200
 From: Mihaly HOMONNAI <netman@szem.szeg.matav.hu>
 Subject: Re: UDB/Web server/No network???
@@ -2125,7 +2141,8 @@ will happen, eventually.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From davidm@AZStarNet.com Fri Aug  2 12:28:57 1996
-Message-ID: <199608021623.JAA07513@panda.azstarnet.com>
+Message-ID: <087045b410231d5006cc593b6a945912.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608021623.JAA07513@panda.azstarnet.com>
 Date: Fri, 2 Aug 1996 09:23:12 -0700
 From: David Mosberger-Tang <davidm@AZStarNet.com>
 Subject: Re: broken flock
@@ -2148,7 +2165,8 @@ messages disappear.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From mcooke@kiva.net Fri Aug  2 12:29:25 1996
-Message-ID: <199608021623.JAA07513@panda.azstarnet.com>
+Message-ID: <ad696ca371df4752c291c5fe364dcf7a.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608021623.JAA07513@panda.azstarnet.com>
 Date: Fri, 2 Aug 1996 11:24:30 -0500 (EST)
 From: Martin Cooke <mcooke@kiva.net>
 Subject: Tape backups on multia
@@ -2174,7 +2192,8 @@ _m
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From beww@intac.com Fri Aug  2 12:46:18 1996
-Message-ID: <199608021623.JAA07513@panda.azstarnet.com>
+Message-ID: <ec02b519c05320223e6f739bd42098c7.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608021623.JAA07513@panda.azstarnet.com>
 Date: Fri, 2 Aug 1996 12:39:50 -0400 (EDT)
 From: Brian E.W. Wood <beww@intac.com>
 Subject: Re: Tape backups on multia
@@ -2339,7 +2358,8 @@ On Thu, 1 August 1996, at 22:03:10, Richard Henderson wrote:
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From davidm@AZStarNet.com Fri Aug  2 16:29:09 1996
-Message-ID: <199608022028.NAA21805@web.azstarnet.com>
+Message-ID: <f870cabdcc8549ed8f04aec85676c08b.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608022028.NAA21805@web.azstarnet.com>
 Date: Fri, 2 Aug 1996 13:28:42 -0700 (MST)
 From: David  Mosberger <davidm@AZStarNet.com>
 Subject: Mosaic 2.8 features?
@@ -2352,7 +2372,8 @@ Does anybody know whether 2.8 will support incremental image loading?
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From scall@ccnet.com Fri Aug  2 16:39:01 1996
-Message-ID: <199608022028.NAA21805@web.azstarnet.com>
+Message-ID: <7c33d49b7f2aac554477438f1f6fa29d.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608022028.NAA21805@web.azstarnet.com>
 Date: Fri, 02 Aug 1996 13:37:33 -0700
 From: Scott Call <scall@ccnet.com>
 Subject: VX40b-f2 DOA? (or am I just lame? :)
@@ -2388,7 +2409,8 @@ appreciated.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From brett@speakeasy.org Fri Aug  2 16:40:48 1996
-Message-ID: <199608022040.NAA05875@eve.speakeasy.org>
+Message-ID: <ea46a7547621eb43e78e45dea5177262.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608022040.NAA05875@eve.speakeasy.org>
 Date: Fri, 2 Aug 1996 13:40:28 -0700 (PDT)
 From: Brett McCormick <brett@speakeasy.org>
 Subject: Re: VX40b-f2 DOA? (or am I just lame? :)
@@ -2433,7 +2455,8 @@ On Fri, 2 August 1996, at 13:37:33, Scott Call wrote:
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From scall@ccnet.com Fri Aug  2 16:42:34 1996
-Message-ID: <199608022040.NAA05875@eve.speakeasy.org>
+Message-ID: <0ffa18665167644b6e378f532e144641.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608022040.NAA05875@eve.speakeasy.org>
 Date: Fri, 02 Aug 1996 13:41:14 -0700
 From: Scott Call <scall@ccnet.com>
 Subject: Re: VX40b-f2 DOA? (or am I just lame? :)
@@ -2544,7 +2567,8 @@ r~
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From sp0t@promised-land.ai.mit.edu Fri Aug  2 17:06:25 1996
-Message-ID: <Pine.SUN.3.91.960802170036.2963A-100000@promised-land>
+Message-ID: <9e627276c6f96fcd706a7105c071d129.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <Pine.SUN.3.91.960802170036.2963A-100000@promised-land>
 Date: Fri, 2 Aug 1996 17:04:51 -0400 (EDT)
 From: sp0t the w0nder slug <sp0t@promised-land.ai.mit.edu>
 Subject: MILO/Kernel Trouble
@@ -2570,7 +2594,8 @@ Thanks again...
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From viper@nova.campus.luth.se Fri Aug  2 17:07:51 1996
-Message-ID: <Pine.SUN.3.91.960802170036.2963A-100000@promised-land>
+Message-ID: <de568e56a29f0e2b97c5e400a2e2e3d0.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <Pine.SUN.3.91.960802170036.2963A-100000@promised-land>
 Date: Fri, 2 Aug 1996 23:02:43 +0200 (MET DST)
 From: Mikael Nykvist <viper@nova.campus.luth.se>
 Subject: Re: Mosaic 2.8 features?
@@ -2615,7 +2640,8 @@ and more cool stuff, stay tuned".  Not very informative.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From jestabro@amt.tay1.dec.com Fri Aug  2 17:38:22 1996
-Message-ID: <199608022125.RAA01951@linux03.amt.tay1.dec.com>
+Message-ID: <7eb22ef3f351e8ca02a7b4a1ee95b4cf.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608022125.RAA01951@linux03.amt.tay1.dec.com>
 Date: Fri, 02 Aug 1996 17:25:09 -0400
 From: jestabro@amt.tay1.dec.com <jestabro@amt.tay1.dec.com>
 Subject: Re: MILO/Kernel Trouble
@@ -2661,7 +2687,8 @@ Littleton, MA 01460-1407                decnet: tallis::jestabro
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From viper@nova.campus.luth.se Fri Aug  2 17:45:13 1996
-Message-ID: <199608022125.RAA01951@linux03.amt.tay1.dec.com>
+Message-ID: <8158d045eaf66d8b1f171ef4138c0600.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608022125.RAA01951@linux03.amt.tay1.dec.com>
 Date: Fri, 2 Aug 1996 23:36:03 +0200 (MET DST)
 From: Mikael Nykvist <viper@nova.campus.luth.se>
 Subject: Re: Mosaic 2.8 features?
@@ -2813,7 +2840,8 @@ www.compassnet.com/~macbnr/bill_in_hell.html        Joke about Bill Gates
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From maurice@ellpspace.math.ualberta.ca Sat Aug  3 00:44:04 1996
-Message-ID: <m0umYZ3-000MjeC@ellpspace.math.ualberta.ca>
+Message-ID: <1908cfdffd081ea284b817a3395651b3.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0umYZ3-000MjeC@ellpspace.math.ualberta.ca>
 Date: Fri, 2 Aug 96 22:43 MDT
 From: Maurice Hilarius <maurice@ellpspace.math.ualberta.ca>
 Subject: Re: MILO/Kernel Trouble
@@ -2858,7 +2886,8 @@ Cheers,
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From torvalds@cs.Helsinki.FI Sat Aug  3 04:20:27 1996
-Message-ID: <m0umYZ3-000MjeC@ellpspace.math.ualberta.ca>
+Message-ID: <956e63d21bfe3bbecaf46fc0a3ba0a2f.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0umYZ3-000MjeC@ellpspace.math.ualberta.ca>
 Date: Sat, 3 Aug 1996 11:18:50 +0300 (EET DST)
 From: Linus Torvalds <torvalds@cs.Helsinki.FI>
 Subject: Re: MILO/Kernel Trouble
@@ -3469,7 +3498,8 @@ Dave
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ACHIM@ninfo.htwm.de Mon Aug  5 09:17:45 1996
-Message-ID: <D6E4C75DF6@ihsm1.mpi.htwm.de>
+Message-ID: <9e4df0fb147e1e5a6ac4be380a6432fa.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <D6E4C75DF6@ihsm1.mpi.htwm.de>
 Date: Mon, 5 Aug 1996 15:02:38 GMT+100
 From: Joachim Geiler <ACHIM@ninfo.htwm.de>
 Subject: network problems with alphastation 255
@@ -3539,7 +3569,8 @@ geiler@htwm.de
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From netman@szem.szeg.matav.hu Mon Aug  5 10:01:36 1996
-Message-ID: <D6E4C75DF6@ihsm1.mpi.htwm.de>
+Message-ID: <5c1f3253b9c62a0241155477f977f96d.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <D6E4C75DF6@ihsm1.mpi.htwm.de>
 Date: Mon, 5 Aug 1996 12:24:32 +0200
 From: Mihaly HOMONNAI <netman@szem.szeg.matav.hu>
 Subject: UDB serial pinout (was:Re: Printing and Redhat)
@@ -3595,7 +3626,8 @@ Mihaly
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From mcooke@kiva.net Mon Aug  5 11:22:48 1996
-Message-ID: <D6E4C75DF6@ihsm1.mpi.htwm.de>
+Message-ID: <3962b43d8e9551ea7175df70dd835e20.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <D6E4C75DF6@ihsm1.mpi.htwm.de>
 Date: Mon, 5 Aug 1996 10:22:58 -0500 (EST)
 From: Martin Cooke <mcooke@kiva.net>
 Subject: telnet and rlogin problem
@@ -3619,7 +3651,8 @@ mcooke@kiva.net
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From dawild@symix.com Mon Aug  5 11:36:52 1996
-Message-ID: <D6E4C75DF6@ihsm1.mpi.htwm.de>
+Message-ID: <21ca52f914f87fa8592d282fe1481713.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <D6E4C75DF6@ihsm1.mpi.htwm.de>
 Date: Mon, 05 Aug 96 11:33:00 EDT
 From: David Wild <dawild@symix.com>
 Subject: RE: telnet and rlogin problem
@@ -3910,7 +3943,8 @@ Littleton, MA 01460-1407                decnet: tallis::jestabro
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From davidm@AZStarNet.com Mon Aug  5 13:14:15 1996
-Message-ID: <199608051415.HAA00358@panda.azstarnet.com>
+Message-ID: <5ba0f6a172c8a39affdb3dc553d9b796.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608051415.HAA00358@panda.azstarnet.com>
 Date: Mon, 5 Aug 1996 07:15:09 -0700
 From: David Mosberger-Tang <davidm@AZStarNet.com>
 Subject: Re: MILO/Kernel Trouble
@@ -3935,7 +3969,8 @@ Stripping the file will make it go down to the regular 1.5MB or so.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From viper@nova.campus.luth.se Mon Aug  5 13:57:36 1996
-Message-ID: <199608051415.HAA00358@panda.azstarnet.com>
+Message-ID: <2b44c4135a569369ff73e22e7877369c.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608051415.HAA00358@panda.azstarnet.com>
 Date: Mon, 5 Aug 1996 19:50:09 +0200 (MET DST)
 From: Mikael Nykvist <viper@nova.campus.luth.se>
 Subject: Re: solid locks
@@ -4101,7 +4136,8 @@ don't (watch for "incompatible pointer" warning messages).
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From jestabro@amt.tay1.dec.com Mon Aug  5 15:42:29 1996
-Message-ID: <199608051928.PAA31035@linux03.amt.tay1.dec.com>
+Message-ID: <e1118de17450ef04b39343eedbd9ae43.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608051928.PAA31035@linux03.amt.tay1.dec.com>
 Date: Mon, 05 Aug 1996 15:28:04 -0400
 From: jestabro@amt.tay1.dec.com <jestabro@amt.tay1.dec.com>
 Subject: Re: XL 266 Install woes
@@ -4161,7 +4197,8 @@ Littleton, MA 01460-1407                decnet: tallis::jestabro
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From arkana@rt66.com Mon Aug  5 16:24:03 1996
-Message-ID: <199608051928.PAA31035@linux03.amt.tay1.dec.com>
+Message-ID: <efe36234cf2e8a6be7f181ce72467eed.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608051928.PAA31035@linux03.amt.tay1.dec.com>
 Date: Mon, 05 Aug 1996 14:02:14 -0600
 From: Rhonda Arkana <arkana@rt66.com>
 Subject: UDB System hangs on rc.serial
@@ -4183,7 +4220,8 @@ rc.serial.  Any other suggestions are welcomed.  Thank you.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From arkana@rt66.com Mon Aug  5 16:30:10 1996
-Message-ID: <199608051928.PAA31035@linux03.amt.tay1.dec.com>
+Message-ID: <bceb7a3e024516488ce18ac38db0ff78.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608051928.PAA31035@linux03.amt.tay1.dec.com>
 Date: Mon, 05 Aug 1996 14:08:22 -0600
 From: Rhonda Arkana <arkana@rt66.com>
 Subject: UDB Installing MILO &amp; Kernel &amp; VFS error message
@@ -4207,7 +4245,8 @@ system?  Thanks for all your help.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From viper@nova.campus.luth.se Mon Aug  5 17:31:05 1996
-Message-ID: <199608051928.PAA31035@linux03.amt.tay1.dec.com>
+Message-ID: <b8f699062c65871690e795a04261b813.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608051928.PAA31035@linux03.amt.tay1.dec.com>
 Date: Mon, 5 Aug 1996 23:23:23 +0200 (MET DST)
 From: Mikael Nykvist <viper@nova.campus.luth.se>
 Subject: Small Linux/Alpha glitches..
@@ -4411,7 +4450,8 @@ Feel free to send me patches..
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From bill@MATH.Ucdavis.EDU Tue Aug  6 01:53:02 1996
-Message-ID: <199608060552.WAA21279@proto.math.ucdavis.edu>
+Message-ID: <e5ec21533ea912bab1aa6d103e5a5dfe.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608060552.WAA21279@proto.math.ucdavis.edu>
 Date: Mon, 5 Aug 1996 22:52:47 -0700 (PDT)
 From: Bill Broadley <bill@MATH.Ucdavis.EDU>
 Subject: Re: RedHat mirrors
@@ -4447,7 +4487,8 @@ Linux is great.         http://ucdmath.ucdavis.edu/~broadley            PGP-ok
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From beww@intac.com Tue Aug  6 02:18:26 1996
-Message-ID: <199608060552.WAA21279@proto.math.ucdavis.edu>
+Message-ID: <09b0a8708fee1ce0526c09d28ea55522.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608060552.WAA21279@proto.math.ucdavis.edu>
 Date: Tue, 6 Aug 1996 02:18:01 -0400 (EDT)
 From: Brian E.W. Wood <beww@intac.com>
 Subject: Re: ftp? Why so tight?
@@ -4474,7 +4515,8 @@ beww@intac.com
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From torvalds@cs.Helsinki.FI Tue Aug  6 02:47:45 1996
-Message-ID: <199608060552.WAA21279@proto.math.ucdavis.edu>
+Message-ID: <38d9277ad57a859a6d2c72a35f0951da.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608060552.WAA21279@proto.math.ucdavis.edu>
 Date: Tue, 6 Aug 1996 09:45:51 +0300 (EET DST)
 From: Linus Torvalds <torvalds@cs.Helsinki.FI>
 Subject: Re: telnet and rlogin problem
@@ -4564,7 +4606,8 @@ in ELF gdb).
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From davidm@AZStarNet.com Tue Aug  6 03:30:24 1996
-Message-ID: <199608060730.AAA03472@panda.azstarnet.com>
+Message-ID: <5fb1d0d823e3d393c7ac5ae62c0a7e39.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608060730.AAA03472@panda.azstarnet.com>
 Date: Tue, 6 Aug 1996 00:30:15 -0700
 From: David Mosberger-Tang <davidm@AZStarNet.com>
 Subject: libg++ up!
@@ -4582,7 +4625,8 @@ I need to clean up a few things and will then make a patch available.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From gat@superlink.net Tue Aug  6 04:24:37 1996
-Message-ID: <199608060730.AAA03472@panda.azstarnet.com>
+Message-ID: <8949337ce9dca0f50be958224264dc1e.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608060730.AAA03472@panda.azstarnet.com>
 Date: Tue, 06 Aug 1996 04:34:15 -0400
 From: Uncle George <gat@superlink.net>
 Subject: Re: 3com 3C509B Ethernet Controllers
@@ -4626,7 +4670,8 @@ Gat/alias Uncle George
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ACHIM@ninfo.htwm.de Tue Aug  6 04:49:22 1996
-Message-ID: <EA9EA443FF@ihsm1.mpi.htwm.de>
+Message-ID: <7eb92ebe4907ba85ddf9dc0959d7f733.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <EA9EA443FF@ihsm1.mpi.htwm.de>
 Date: Tue, 6 Aug 1996 10:46:04 GMT+100
 From: Joachim Geiler <ACHIM@ninfo.htwm.de>
 Subject: Re: network problems with alphastation 255
@@ -4709,7 +4754,8 @@ achim@htwm.de
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From torvalds@cs.Helsinki.FI Tue Aug  6 05:01:55 1996
-Message-ID: <EA9EA443FF@ihsm1.mpi.htwm.de>
+Message-ID: <b4c35aae9732ff6eebb9905343d185b8.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <EA9EA443FF@ihsm1.mpi.htwm.de>
 Date: Tue, 6 Aug 1996 12:00:12 +0300 (EET DST)
 From: Linus Torvalds <torvalds@cs.Helsinki.FI>
 Subject: Re: ftp? Why so tight?
@@ -4802,7 +4848,8 @@ strip /usr/bin/time
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From Jim_Nance@avanticorp.com Tue Aug  6 09:22:44 1996
-Message-ID: <9608061321.AA00543@scooter>
+Message-ID: <cf076be9d998a429931cea268dd0a5c3.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <9608061321.AA00543@scooter>
 Date: Tue, 6 Aug 1996 09:21:50 -0400 (EDT)
 From: Jim Nance <Jim_Nance@avanticorp.com>
 Subject: Help, spys are attacking my machine
@@ -4847,7 +4894,8 @@ PS I really do realize that the CIA in the message does not refer to the
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From dawild@symix.com Tue Aug  6 10:02:32 1996
-Message-ID: <9608061321.AA00543@scooter>
+Message-ID: <1997e0b3968cd10c53052c4d23541a62.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <9608061321.AA00543@scooter>
 Date: Tue, 06 Aug 96 10:00:00 EDT
 From: David Wild <dawild@symix.com>
 Subject: _printf_  problem
@@ -4877,7 +4925,8 @@ with..."
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ddj@aisb.org Tue Aug  6 10:04:03 1996
-Message-ID: <9608061321.AA00543@scooter>
+Message-ID: <d455c36551a5b39fe43bacd6a64c3858.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <9608061321.AA00543@scooter>
 Date: Tue, 6 Aug 1996 06:05:45 -0400 (EDT)
 From: Doug DeJulio <ddj@aisb.org>
 Subject: Re: ftp? Why so tight?
@@ -4900,7 +4949,8 @@ Ancient Illuminated Seers of Bavaria | http://www.aisb.org/~ddj/
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From jestabro@amt.tay1.dec.com Tue Aug  6 10:20:03 1996
-Message-ID: <199608061353.JAA26222@linux03.amt.tay1.dec.com>
+Message-ID: <8fa5af219f589bb64a9dad90e4254322.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608061353.JAA26222@linux03.amt.tay1.dec.com>
 Date: Tue, 06 Aug 1996 09:53:42 -0400
 From: jestabro@amt.tay1.dec.com <jestabro@amt.tay1.dec.com>
 Subject: Re: Help, spys are attacking my machine
@@ -4961,7 +5011,8 @@ Littleton, MA 01460-1407                decnet: tallis::jestabro
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ewt@redhat.com Tue Aug  6 10:21:25 1996
-Message-ID: <199608061353.JAA26222@linux03.amt.tay1.dec.com>
+Message-ID: <49c18bf36b0d2a35eccd571e4b49855f.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608061353.JAA26222@linux03.amt.tay1.dec.com>
 Date: Tue, 6 Aug 1996 10:19:16 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: ftp? Why so tight?
@@ -4990,7 +5041,8 @@ Erik
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ewt@redhat.com Tue Aug  6 10:24:09 1996
-Message-ID: <199608061353.JAA26222@linux03.amt.tay1.dec.com>
+Message-ID: <9afa54c3e8833b961d4c68f8e1ae368d.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608061353.JAA26222@linux03.amt.tay1.dec.com>
 Date: Tue, 6 Aug 1996 10:23:05 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: RedHat mirrors
@@ -5016,7 +5068,8 @@ Erik
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From arkana@rt66.com Tue Aug  6 10:26:01 1996
-Message-ID: <199608061353.JAA26222@linux03.amt.tay1.dec.com>
+Message-ID: <74a47dc7ee88a379f4322f16804c075d.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608061353.JAA26222@linux03.amt.tay1.dec.com>
 Date: Tue, 06 Aug 1996 08:01:48 -0600
 From: Rhonda Arkana <arkana@rt66.com>
 Subject: UDB Installing MILO &amp; Kernel &amp; VFS error messag
@@ -5036,7 +5089,8 @@ experience, I'm sure you'll be hearing a lot more from me.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ewt@redhat.com Tue Aug  6 10:30:35 1996
-Message-ID: <199608061353.JAA26222@linux03.amt.tay1.dec.com>
+Message-ID: <46441cc4d41437ffed248d336b1a4d69.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608061353.JAA26222@linux03.amt.tay1.dec.com>
 Date: Tue, 6 Aug 1996 10:26:34 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: ftp? Why so tight?
@@ -5304,7 +5358,8 @@ thanks!
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From davidm@AZStarNet.com Tue Aug  6 11:25:40 1996
-Message-ID: <199608061524.IAA21444@panda.azstarnet.com>
+Message-ID: <7daeaff15c043179ad7a3d82ded3bb55.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608061524.IAA21444@panda.azstarnet.com>
 Date: Tue, 6 Aug 1996 08:24:23 -0700
 From: David Mosberger-Tang <davidm@AZStarNet.com>
 Subject: Re: solid locks (ncr53c7,8xx DISCONNECT is broken)
@@ -5336,7 +5391,8 @@ ncr53c800 driver.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From dawild@symix.com Tue Aug  6 11:29:20 1996
-Message-ID: <199608061524.IAA21444@panda.azstarnet.com>
+Message-ID: <bfcc5a6ff5a78619f048af6da5ea5c9e.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608061524.IAA21444@panda.azstarnet.com>
 Date: Tue, 06 Aug 96 11:25:00 EDT
 From: David Wild <dawild@symix.com>
 Subject: Re: _printf_  problem
@@ -5605,7 +5661,8 @@ end
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From x@AEC.at Tue Aug  6 12:24:29 1996
-Message-ID: <199608061627.SAA28283@web.AEC.at>
+Message-ID: <abb242c86d2f6a86bba6aef1a004ee30.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608061627.SAA28283@web.AEC.at>
 Date: Tue, 6 Aug 1996 18:27:26 +0200 (MET DST)
 From: Thomas Weber <x@AEC.at>
 Subject: Re: solid locks (ncr53c7,8xx DISCONNECT is broken)
@@ -5627,7 +5684,8 @@ It's only cheating, if you get caught
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From scall@ccnet.com Tue Aug  6 12:30:07 1996
-Message-ID: <199608061627.SAA28283@web.AEC.at>
+Message-ID: <31f1222682a952a9ae9f65dac94dfb01.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608061627.SAA28283@web.AEC.at>
 Date: Tue, 06 Aug 1996 09:27:52 -0700
 From: Scott Call <scall@ccnet.com>
 Subject: Re: ftp? Why so tight?
@@ -5672,7 +5730,8 @@ backspaces to work.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From scall@ccnet.com Tue Aug  6 12:43:56 1996
-Message-ID: <199608061627.SAA28283@web.AEC.at>
+Message-ID: <1f4d7c9a61c0a1c41121a010f85addbc.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608061627.SAA28283@web.AEC.at>
 Date: Tue, 06 Aug 1996 09:42:00 -0700
 From: Scott Call <scall@ccnet.com>
 Subject: S3 X11 supports?
@@ -5726,7 +5785,8 @@ it..)
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From viper@nova.campus.luth.se Tue Aug  6 12:55:35 1996
-Message-ID: <199608061627.SAA28283@web.AEC.at>
+Message-ID: <407ba92c3274ddb8fb5cfb2d3985c175.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608061627.SAA28283@web.AEC.at>
 Date: Tue, 6 Aug 1996 18:54:14 +0200 (MET DST)
 From: Mikael Nykvist <viper@nova.campus.luth.se>
 Subject: Re: S3 X11 supports?
@@ -5751,7 +5811,8 @@ I have a S3 Trio64 based card. Works perfect, decent perfomance.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From viper@nova.campus.luth.se Tue Aug  6 12:59:48 1996
-Message-ID: <199608061627.SAA28283@web.AEC.at>
+Message-ID: <e9467695aef4ff5a414514fa4b766df2.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608061627.SAA28283@web.AEC.at>
 Date: Tue, 6 Aug 1996 18:58:34 +0200 (MET DST)
 From: Mikael Nykvist <viper@nova.campus.luth.se>
 Subject: Re: solid locks (ncr53c7,8xx DISCONNECT is broken)
@@ -5978,7 +6039,8 @@ koenig@tat.physik.uni-tuebingen.de                     ^^^^^       ^^^^^
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From vbajaj@sas.upenn.edu Tue Aug  6 13:33:37 1996
-Message-ID: <199608061728.NAA28446@mail1.sas.upenn.edu>
+Message-ID: <9b24c8f3927750a4c7ae69dc5185acac.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608061728.NAA28446@mail1.sas.upenn.edu>
 Date: Tue, 6 Aug 1996 13:28:16 -0400 (EDT)
 From: Vikram Bajaj <vbajaj@sas.upenn.edu>
 Subject: Alpha News servers
@@ -6000,7 +6062,8 @@ Vik Bajaj
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From spdracer@america.com Tue Aug  6 13:44:27 1996
-Message-ID: <199608061728.NAA28446@mail1.sas.upenn.edu>
+Message-ID: <3687aedafe9fae8d2e01d5f4af1146f5.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608061728.NAA28446@mail1.sas.upenn.edu>
 Date: Tue, 6 Aug 1996 13:42:29 -0400 (EDT)
 From: Aaron <spdracer@america.com>
 Subject: Re: ftp? Why so tight?
@@ -6044,7 +6107,8 @@ use of /etc/ftpusers.  I hope this helps.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From spdracer@america.com Tue Aug  6 14:22:14 1996
-Message-ID: <199608061728.NAA28446@mail1.sas.upenn.edu>
+Message-ID: <a622faeb9f3a08de8db803233f8fee80.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608061728.NAA28446@mail1.sas.upenn.edu>
 Date: Tue, 6 Aug 1996 14:22:01 -0400 (EDT)
 From: Aaron <spdracer@america.com>
 Subject: Re: ftp? Why so tight?
@@ -6151,7 +6215,8 @@ It's only cheating, if you get caught
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From x@AEC.at Tue Aug  6 16:19:35 1996
-Message-ID: <199608062024.WAA30336@web.AEC.at>
+Message-ID: <8bc68e1ea42fb426ded682c06b1a63ce.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608062024.WAA30336@web.AEC.at>
 Date: Tue, 6 Aug 1996 22:24:24 +0200 (MET DST)
 From: Thomas Weber <x@AEC.at>
 Subject: Aieeeee
@@ -6197,7 +6262,8 @@ It's only cheating, if you get caught
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From elric@dealernet.com Tue Aug  6 17:52:57 1996
-Message-ID: <199608062024.WAA30336@web.AEC.at>
+Message-ID: <adacacae2da7de30b39029e66ce1132b.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608062024.WAA30336@web.AEC.at>
 Date: Tue, 6 Aug 1996 14:51:31 -0700 (PDT)
 From: J. Elric Scott <elric@dealernet.com>
 Subject: New UDB and Multia desktop
@@ -6247,7 +6313,8 @@ Dave Bushnell
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From viper@nova.campus.luth.se Tue Aug  6 18:37:50 1996
-Message-ID: <199608062208.PAA15126@amy28.Stanford.EDU>
+Message-ID: <947ffec5f3662f1fba2352ad3a6b0439.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608062208.PAA15126@amy28.Stanford.EDU>
 Date: Wed, 7 Aug 1996 00:35:37 +0200 (MET DST)
 From: Mikael Nykvist <viper@nova.campus.luth.se>
 Subject: Re: Strace 3.1 ?
@@ -6335,7 +6402,8 @@ CONFIG_SCSI_NCR53C8XX_FORCE_SYNC_NEGO=y
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From jestabro@amt.tay1.dec.com Tue Aug  6 19:37:45 1996
-Message-ID: <199608062325.TAA00690@linux00.amt.tay1.dec.com>
+Message-ID: <8bb2af8e96fc9d0186f04e410f9e8707.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608062325.TAA00690@linux00.amt.tay1.dec.com>
 Date: Tue, 06 Aug 1996 19:25:24 -0400
 From: jestabro@amt.tay1.dec.com <jestabro@amt.tay1.dec.com>
 Subject: Re: No Mouse In UDB X TGA
@@ -6369,7 +6437,8 @@ Littleton, MA 01460-1407                decnet: tallis::jestabro
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ddj@aisb.org Tue Aug  6 19:38:35 1996
-Message-ID: <199608062325.TAA00690@linux00.amt.tay1.dec.com>
+Message-ID: <d743e0e5a40345d80c72d5d1c16ea581.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608062325.TAA00690@linux00.amt.tay1.dec.com>
 Date: Tue, 6 Aug 1996 15:33:55 -0400 (EDT)
 From: Doug DeJulio <ddj@aisb.org>
 Subject: Re: No Mouse In UDB X TGA
@@ -6544,7 +6613,8 @@ jestabro@amt.tay1.dec.com wrote:
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From macbnr@saratoga.compassnet.com Tue Aug  6 22:50:19 1996
-Message-ID: <199608070246.VAA07229@saratoga.compassnet.com>
+Message-ID: <001d0160d4d90d8e4f69e3ff5e943e1a.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608070246.VAA07229@saratoga.compassnet.com>
 Date: Tue, 6 Aug 96 21:48:57 -0500
 From: Brian Walters <macbnr@saratoga.compassnet.com>
 Subject: Re: ftp? Why so tight?
@@ -6574,7 +6644,8 @@ www.compassnet.com/~macbnr/bill_in_hell.html        Joke about Bill Gates
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From elric@dealernet.com Tue Aug  6 23:32:14 1996
-Message-ID: <199608070246.VAA07229@saratoga.compassnet.com>
+Message-ID: <732ba870526a5091bdd70c36252098fb.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608070246.VAA07229@saratoga.compassnet.com>
 Date: Tue, 6 Aug 1996 20:23:39 -0700 (PDT)
 From: J. Elric Scott <elric@dealernet.com>
 Subject: request for help
@@ -6600,7 +6671,8 @@ http://www.elric.com		(Personal Web Site)
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From netman@szem.szeg.matav.hu Wed Aug  7 01:45:26 1996
-Message-ID: <199608070246.VAA07229@saratoga.compassnet.com>
+Message-ID: <4a0f15b8538cbd7a78f27fe5a749c00c.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608070246.VAA07229@saratoga.compassnet.com>
 Date: Wed, 7 Aug 1996 07:08:00 +0200
 From: Mihaly HOMONNAI <netman@szem.szeg.matav.hu>
 Subject: Re: request for help
@@ -6619,7 +6691,8 @@ Mihaly
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From maurice@ellpspace.math.ualberta.ca Wed Aug  7 01:50:24 1996
-Message-ID: <m0uo1Ul-000MjeC@ellpspace.math.ualberta.ca>
+Message-ID: <89e48d017922965099288737c5097994.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uo1Ul-000MjeC@ellpspace.math.ualberta.ca>
 Date: Tue, 6 Aug 96 23:49 MDT
 From: Maurice Hilarius <maurice@ellpspace.math.ualberta.ca>
 Subject: Re: request for help
@@ -6659,7 +6732,8 @@ Cheers,
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From jmic@tezcat.com Wed Aug  7 02:33:51 1996
-Message-ID: <m0uo1Ul-000MjeC@ellpspace.math.ualberta.ca>
+Message-ID: <ddba6675cbdd0740e37b5c3d8f944ff3.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uo1Ul-000MjeC@ellpspace.math.ualberta.ca>
 Date: Wed, 7 Aug 1996 01:33:24 -0500 (CDT)
 From: Jeff Mickey <jmic@tezcat.com>
 Subject: Re: request for help
@@ -6683,7 +6757,8 @@ jeff
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From elric@dealernet.com Wed Aug  7 02:42:49 1996
-Message-ID: <m0uo1Ul-000MjeC@ellpspace.math.ualberta.ca>
+Message-ID: <e02cb3a4f45570275fa820f22c981127.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uo1Ul-000MjeC@ellpspace.math.ualberta.ca>
 Date: Tue, 6 Aug 1996 23:41:20 -0700 (PDT)
 From: J. Elric Scott <elric@dealernet.com>
 Subject: Re: request for help
@@ -6792,7 +6867,8 @@ Kindly Johan S=E4rkinen, johan@memtek.se
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From richard@atheist.tamu.edu Wed Aug  7 03:40:03 1996
-Message-ID: <m0uo3Gq-0001uTC@atheist.tamu.edu>
+Message-ID: <2b50e925c27183092d069bc33e85d35c.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uo3Gq-0001uTC@atheist.tamu.edu>
 Date: Wed, 7 Aug 1996 02:43:11 -0500 (CDT)
 From: Richard Henderson <richard@atheist.tamu.edu>
 Subject: Re: Routing though PPP connection
@@ -6854,7 +6930,8 @@ exit 0
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From elric@dealernet.com Wed Aug  7 03:54:17 1996
-Message-ID: <m0uo3Gq-0001uTC@atheist.tamu.edu>
+Message-ID: <622713f5a1093f2eee68c9ed9b371c82.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uo3Gq-0001uTC@atheist.tamu.edu>
 Date: Wed, 7 Aug 1996 00:53:19 -0700 (PDT)
 From: J. Elric Scott <elric@dealernet.com>
 Subject: Re: request for help
@@ -6903,7 +6980,8 @@ http://www.elric.com		(Personal Web Site)
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From os2@kpi.kharkov.ua Wed Aug  7 05:42:51 1996
-Message-ID: <m0uo3Gq-0001uTC@atheist.tamu.edu>
+Message-ID: <c6233dcc139f8905cd63cc9f7c949893.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uo3Gq-0001uTC@atheist.tamu.edu>
 Date: Wed, 7 Aug 1996 12:41:08 +0000 (EET)
 From: Oleg Shein #2 <os2@kpi.kharkov.ua>
 Subject: How to install Linux to Alpha Server 1000
@@ -6929,7 +7007,8 @@ Sincerely yours,
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From invid@optera.com Wed Aug  7 06:08:05 1996
-Message-ID: <m0uo3Gq-0001uTC@atheist.tamu.edu>
+Message-ID: <fac567bff0f5eb3e94c245996e8c8903.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uo3Gq-0001uTC@atheist.tamu.edu>
 Date: Wed, 7 Aug 1996 06:08:01 -0400 (EDT)
 From: Joshua M. Thompson <invid@optera.com>
 Subject: Settings for MSS sound card in UDB
@@ -7027,7 +7106,8 @@ It's only cheating, if you get caught
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From aabbpp@inet.uni-c.dk Wed Aug  7 08:04:23 1996
-Message-ID: <199608071203.OAA26109@inet.uni-c.dk>
+Message-ID: <029f0963b6e070a9d23ea78cd3e79e0f.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608071203.OAA26109@inet.uni-c.dk>
 Date: Wed, 7 Aug 1996 14:03:56 +0200
 From: aabbpp@inet.uni-c.dk <aabbpp@inet.uni-c.dk>
 Subject: Drivers for CD-R??
@@ -7043,7 +7123,8 @@ Thanks in advance
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From dawild@symix.com Wed Aug  7 08:28:21 1996
-Message-ID: <199608071203.OAA26109@inet.uni-c.dk>
+Message-ID: <2689ad531d8a7dbe386d3775add27c95.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608071203.OAA26109@inet.uni-c.dk>
 Date: Wed, 07 Aug 96 08:16:00 EDT
 From: David Wild <dawild@symix.com>
 Subject: Re: _printf_  problem
@@ -7170,7 +7251,8 @@ It's only cheating, if you get caught
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From x@AEC.at Wed Aug  7 10:14:24 1996
-Message-ID: <199608071420.QAA05656@web.AEC.at>
+Message-ID: <8d50c762f365453ba0f68a5db6b45cfa.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608071420.QAA05656@web.AEC.at>
 Date: Wed, 7 Aug 1996 16:20:47 +0200 (MET DST)
 From: Thomas Weber <x@AEC.at>
 Subject: Re: Aieeeee
@@ -7200,7 +7282,8 @@ It's only cheating, if you get caught
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From max@cis.uni-muenchen.de Wed Aug  7 10:24:14 1996
-Message-ID: <199608071420.QAA05656@web.AEC.at>
+Message-ID: <dccc2b0f8477a4bbc2b94432e4b310fe.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608071420.QAA05656@web.AEC.at>
 Date: Wed, 07 Aug 1996 16:21:54 +0200
 From: Max Hadersbeck <max@cis.uni-muenchen.de>
 Subject: Problem with UDB: NVRAM not writeable
@@ -7229,7 +7312,8 @@ max@cis.uni-muenchen.de
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From max@cis.uni-muenchen.de Wed Aug  7 11:02:34 1996
-Message-ID: <199608071420.QAA05656@web.AEC.at>
+Message-ID: <95b52b81034938e58ecfa441add63c8c.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608071420.QAA05656@web.AEC.at>
 Date: Wed, 07 Aug 1996 16:59:23 +0200
 From: Max Hadersbeck <max@cis.uni-muenchen.de>
 Subject: VRT19HA settings on an UDB ??
@@ -7259,7 +7343,8 @@ max@cis.uni-muenchen.de
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ewt@redhat.com Wed Aug  7 11:34:28 1996
-Message-ID: <199608071420.QAA05656@web.AEC.at>
+Message-ID: <1660c58742efa2f95350fdc189df7ca0.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608071420.QAA05656@web.AEC.at>
 Date: Wed, 7 Aug 1996 11:23:41 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: Drivers for CD-R??
@@ -7466,7 +7551,8 @@ ERIC
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From jestabro@amt.tay1.dec.com Wed Aug  7 13:52:43 1996
-Message-ID: <199608071741.NAA07573@linux03.amt.tay1.dec.com>
+Message-ID: <240165ffb121f0f9992da2e2a2f6fd34.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608071741.NAA07573@linux03.amt.tay1.dec.com>
 Date: Wed, 07 Aug 1996 13:41:36 -0400
 From: jestabro@amt.tay1.dec.com <jestabro@amt.tay1.dec.com>
 Subject: Re: How to install Linux to Alpha Server 1000
@@ -7501,7 +7587,8 @@ Littleton, MA 01460-1407                decnet: tallis::jestabro
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ddj@aisb.org Wed Aug  7 14:27:20 1996
-Message-ID: <199608071741.NAA07573@linux03.amt.tay1.dec.com>
+Message-ID: <26934b49efd7dbdad6779a0420b89f88.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608071741.NAA07573@linux03.amt.tay1.dec.com>
 Date: Wed, 7 Aug 1996 10:29:50 -0400 (EDT)
 From: Doug DeJulio <ddj@aisb.org>
 Subject: Re: Routing though PPP connection
@@ -7554,7 +7641,8 @@ Ancient Illuminated Seers of Bavaria | http://www.aisb.org/~ddj/
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ddj@aisb.org Wed Aug  7 14:31:12 1996
-Message-ID: <199608071741.NAA07573@linux03.amt.tay1.dec.com>
+Message-ID: <10c9a66ab9ccad4d7c82ba0ccb05cc90.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608071741.NAA07573@linux03.amt.tay1.dec.com>
 Date: Wed, 7 Aug 1996 10:33:37 -0400 (EDT)
 From: Doug DeJulio <ddj@aisb.org>
 Subject: PLIP
@@ -7577,7 +7665,8 @@ Ancient Illuminated Seers of Bavaria | http://www.aisb.org/~ddj/
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ewt@redhat.com Wed Aug  7 14:33:30 1996
-Message-ID: <199608071741.NAA07573@linux03.amt.tay1.dec.com>
+Message-ID: <fdad712a992e962d4dc2c484e5282964.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608071741.NAA07573@linux03.amt.tay1.dec.com>
 Date: Wed, 7 Aug 1996 14:32:54 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: PLIP
@@ -7690,7 +7779,8 @@ Littleton, MA 01460-1407                decnet: tallis::jestabro
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From sjg@dcginc.com Wed Aug  7 16:55:44 1996
-Message-ID: <199608072056.QAA05818@mailserver2.tiac.net>
+Message-ID: <63457df5662f7a4825a8cfa1f47e8225.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608072056.QAA05818@mailserver2.tiac.net>
 Date: Wed, 7 Aug 1996 16:56:31 -0400
 From: Stephen J. Gaudet <sjg@dcginc.com>
 Subject: Re: Problem with UDB: NVRAM not writeable
@@ -7729,7 +7819,8 @@ Steve
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From elric@dealernet.com Wed Aug  7 17:09:53 1996
-Message-ID: <199608072056.QAA05818@mailserver2.tiac.net>
+Message-ID: <10052f150ef5ecac85f34eacc42ef67d.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608072056.QAA05818@mailserver2.tiac.net>
 Date: Wed, 7 Aug 1996 14:08:49 -0700 (PDT)
 From: J. Elric Scott <elric@dealernet.com>
 Subject: more Questions
@@ -7768,7 +7859,8 @@ http://www.elric.com		(Personal Web Site)
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ewt@redhat.com Wed Aug  7 17:19:35 1996
-Message-ID: <199608072056.QAA05818@mailserver2.tiac.net>
+Message-ID: <e4c96efc50142eaeaaf053d437f0df99.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608072056.QAA05818@mailserver2.tiac.net>
 Date: Wed, 7 Aug 1996 17:18:27 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: more Questions
@@ -7795,7 +7887,8 @@ Erik
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From davem@magnet.com Wed Aug  7 17:20:21 1996
-Message-ID: <199608072056.QAA05818@mailserver2.tiac.net>
+Message-ID: <b84245b7a9c292e17fdfc413c9f21a84.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608072056.QAA05818@mailserver2.tiac.net>
 Date: Wed, 7 Aug 1996 17:06:34 -0400 (EDT)
 From: Dave Mitchell <davem@magnet.com>
 Subject: redhat
@@ -7815,7 +7908,8 @@ so I never saw the messages from cron...
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From elric@dealernet.com Wed Aug  7 17:36:03 1996
-Message-ID: <199608072056.QAA05818@mailserver2.tiac.net>
+Message-ID: <b5a41d954b2a587be9a437e098b0c5b8.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608072056.QAA05818@mailserver2.tiac.net>
 Date: Wed, 7 Aug 1996 14:31:16 -0700 (PDT)
 From: J. Elric Scott <elric@dealernet.com>
 Subject: Re: more Questions
@@ -7858,7 +7952,8 @@ http://www.elric.com		(Personal Web Site)
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ewt@redhat.com Wed Aug  7 17:39:20 1996
-Message-ID: <199608072056.QAA05818@mailserver2.tiac.net>
+Message-ID: <eaa2c95d301a4c9007c3d422d6326b46.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608072056.QAA05818@mailserver2.tiac.net>
 Date: Wed, 7 Aug 1996 17:33:46 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: more Questions
@@ -7885,7 +7980,8 @@ Erik
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From invid@optera.com Wed Aug  7 18:16:32 1996
-Message-ID: <199608072056.QAA05818@mailserver2.tiac.net>
+Message-ID: <1cc07d639d2310514b6b2cadfd6a25df.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608072056.QAA05818@mailserver2.tiac.net>
 Date: Wed, 7 Aug 1996 18:14:44 -0400 (EDT)
 From: Joshua M. Thompson <invid@optera.com>
 Subject: got sound fixed; why is PPP so slow though?
@@ -7968,7 +8064,8 @@ nbalsino@moltech.com
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From eric@goonsquad.spies.com Wed Aug  7 20:01:32 1996
-Message-ID: <m0uoIXF-001UxBC@goonsquad.spies.com>
+Message-ID: <effd8f0977f08fbffd29448d71ef4c36.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uoIXF-001UxBC@goonsquad.spies.com>
 Date: Wed, 7 Aug 1996 17:01:09 -0700 (PDT)
 From: Eric Smith <eric@goonsquad.spies.com>
 Subject: Re: SCSI Tape Drive Problem
@@ -7988,7 +8085,8 @@ Eric
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From beww@intac.com Wed Aug  7 20:07:28 1996
-Message-ID: <m0uoIXF-001UxBC@goonsquad.spies.com>
+Message-ID: <31de59e0ce3499b2335bbe31f903d80f.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uoIXF-001UxBC@goonsquad.spies.com>
 Date: Wed, 7 Aug 1996 20:06:26 -0400 (EDT)
 From: Brian E.W. Wood <beww@intac.com>
 Subject: Re: more Questions
@@ -8056,7 +8154,8 @@ On Wed, 7 Aug 1996, J. Elric Scott wrote:
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From beww@intac.com Wed Aug  7 20:11:28 1996
-Message-ID: <m0uoIXF-001UxBC@goonsquad.spies.com>
+Message-ID: <12d6fc1b2ce1d6197d0974712da16447.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uoIXF-001UxBC@goonsquad.spies.com>
 Date: Wed, 7 Aug 1996 20:10:25 -0400 (EDT)
 From: Brian E.W. Wood <beww@intac.com>
 Subject: Re: SCSI Tape Drive Problem
@@ -8078,7 +8177,8 @@ beww@intac.com
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From eric@goonsquad.spies.com Wed Aug  7 20:29:52 1996
-Message-ID: <m0uoIyl-001UwtC@goonsquad.spies.com>
+Message-ID: <a9115ff571272356a80e54ded2a188d6.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uoIyl-001UwtC@goonsquad.spies.com>
 Date: Wed, 7 Aug 1996 17:29:35 -0700 (PDT)
 From: Eric Smith <eric@goonsquad.spies.com>
 Subject: libpcap installation
@@ -8122,7 +8222,8 @@ Eric
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From tljlb@tomserver.phys.ttu.edu Wed Aug  7 21:58:22 1996
-Message-ID: <m0uoIyl-001UwtC@goonsquad.spies.com>
+Message-ID: <be951616d8389a4c228c034c056eed28.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uoIyl-001UwtC@goonsquad.spies.com>
 Date: Wed, 07 Aug 1996 19:56:14 -0500 (CDT)
 From: Lee Burnside <tljlb@tomserver.phys.ttu.edu>
 Subject: Re: SCSI Tape Drive Problem
@@ -8236,7 +8337,8 @@ Blue Baron = Wim van Dorst, Voice (+31) 33 4676365, (+31) 35 5242319
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From maurice@ellpspace.math.ualberta.ca Wed Aug  7 22:38:53 1996
-Message-ID: <m0uoL04-000MjeC@ellpspace.math.ualberta.ca>
+Message-ID: <52e9e3635d1138a6b984d8dc2f802313.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uoL04-000MjeC@ellpspace.math.ualberta.ca>
 Date: Wed, 7 Aug 96 20:39 MDT
 From: Maurice Hilarius <maurice@ellpspace.math.ualberta.ca>
 Subject: Re: more Questions
@@ -8274,7 +8376,8 @@ Cheers,
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From invid@optera.com Thu Aug  8 00:14:57 1996
-Message-ID: <m0uoL04-000MjeC@ellpspace.math.ualberta.ca>
+Message-ID: <704a1566d35a9f981dde72557fb82080.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uoL04-000MjeC@ellpspace.math.ualberta.ca>
 Date: Thu, 8 Aug 1996 00:14:43 -0400 (EDT)
 From: Joshua M. Thompson <invid@optera.com>
 Subject: OK, _another_ UDB sound question :-)
@@ -8292,7 +8395,8 @@ http://www.optera.com/~invid | We stand between the Candle and the Star
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From macbnr@saratoga.compassnet.com Thu Aug  8 01:13:07 1996
-Message-ID: <199608080508.AAA06099@saratoga.compassnet.com>
+Message-ID: <cf29ade34e01f60c4c1236339165477d.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608080508.AAA06099@saratoga.compassnet.com>
 Date: Thu, 8 Aug 96 00:11:41 -0500
 From: Brian Walters <macbnr@saratoga.compassnet.com>
 Subject: Serial ports and AXP
@@ -8327,7 +8431,8 @@ www.compassnet.com/~macbnr/bill_in_hell.html        Joke about Bill Gates
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From invid@optera.com Thu Aug  8 02:01:23 1996
-Message-ID: <199608080508.AAA06099@saratoga.compassnet.com>
+Message-ID: <5cefa8b1ff71981648135cb3e7c2ac18.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608080508.AAA06099@saratoga.compassnet.com>
 Date: Thu, 8 Aug 1996 02:01:28 -0400 (EDT)
 From: Joshua M. Thompson <invid@optera.com>
 Subject: Never mind; PPP problem fixed. :-)
@@ -8352,7 +8457,8 @@ http://www.optera.com/~invid | We stand between the Candle and the Star
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From mcruse@cti-ltd.com Thu Aug  8 02:43:25 1996
-Message-ID: <199608080508.AAA06099@saratoga.compassnet.com>
+Message-ID: <55f63b5e0c6511cad48d289ceeb8b1c7.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608080508.AAA06099@saratoga.compassnet.com>
 Date: Wed, 07 Aug 1996 23:44:32 -0700
 From: Mike Cruse <mcruse@cti-ltd.com>
 Subject: Dynamic libraries
@@ -8428,7 +8534,8 @@ Dave
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From rusling@linux.reo.dec.com Thu Aug  8 03:33:39 1996
-Message-ID: <199608080832.IAA07576@linux.reo.dec.com>
+Message-ID: <67f01a15e4eb1a8e7c6c2401a2aba8d0.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608080832.IAA07576@linux.reo.dec.com>
 Date: Thu, 8 Aug 1996 08:32:12 GMT
 From: David A Rusling <rusling@linux.reo.dec.com>
 Subject: Re: Serial ports and AXP
@@ -8453,7 +8560,8 @@ Dave
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From max@cis.uni-muenchen.de Thu Aug  8 03:52:00 1996
-Message-ID: <199608080832.IAA07576@linux.reo.dec.com>
+Message-ID: <1cc7811f5f45d401c24268ae8c858dc2.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608080832.IAA07576@linux.reo.dec.com>
 Date: Thu, 08 Aug 1996 09:50:51 +0200
 From: Max Hadersbeck <max@cis.uni-muenchen.de>
 Subject: Summary : Problem with UDB: NVRAM not writeable
@@ -8487,7 +8595,8 @@ MAX
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From bill@MATH.Ucdavis.EDU Thu Aug  8 05:06:06 1996
-Message-ID: <199608080905.CAA05696@proto.math.ucdavis.edu>
+Message-ID: <a559cda8fc1bbf9f4b6761587dc64915.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608080905.CAA05696@proto.math.ucdavis.edu>
 Date: Thu, 8 Aug 1996 02:05:36 -0700 (PDT)
 From: Bill Broadley <bill@MATH.Ucdavis.EDU>
 Subject: Re: Problem with UDB: NVRAM not writeable
@@ -8542,7 +8651,8 @@ Linux is great.         http://ucdmath.ucdavis.edu/~broadley            PGP-ok
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From max@cis.uni-muenchen.de Thu Aug  8 05:49:17 1996
-Message-ID: <199608080905.CAA05696@proto.math.ucdavis.edu>
+Message-ID: <e309c16e3f27a6685d16b5c5e67ec1e2.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608080905.CAA05696@proto.math.ucdavis.edu>
 Date: Thu, 08 Aug 1996 11:46:44 +0200
 From: Max Hadersbeck <max@cis.uni-muenchen.de>
 Subject: VRT19HA works on UDB
@@ -9401,7 +9511,8 @@ Brian McElree
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From david@sidehack.gweep.net Thu Aug  8 12:33:25 1996
-Message-ID: <199608081636.MAA16297@sidehack.gweep.net>
+Message-ID: <4ec64e04da22af8c5c88c959bcc5ecb0.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608081636.MAA16297@sidehack.gweep.net>
 Date: Thu, 8 Aug 1996 12:36:47 -0400 (EDT)
 From: David Evans <david@sidehack.gweep.net>
 Subject: MSS sound and UDB
@@ -9418,7 +9529,8 @@ david@sidehack.gweep.net
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ddj@aisb.org Thu Aug  8 13:00:52 1996
-Message-ID: <199608081636.MAA16297@sidehack.gweep.net>
+Message-ID: <0229fb212c1edabd43327d033073fe55.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608081636.MAA16297@sidehack.gweep.net>
 Date: Thu, 8 Aug 1996 09:03:06 -0400 (EDT)
 From: Doug DeJulio <ddj@aisb.org>
 Subject: Re: UDB Floppy
@@ -9444,7 +9556,8 @@ Ancient Illuminated Seers of Bavaria | http://www.aisb.org/~ddj/
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ddj@aisb.org Thu Aug  8 13:09:05 1996
-Message-ID: <199608081636.MAA16297@sidehack.gweep.net>
+Message-ID: <7579096b3377e9fba8155fd5a9bd1f1d.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608081636.MAA16297@sidehack.gweep.net>
 Date: Thu, 8 Aug 1996 09:07:51 -0400 (EDT)
 From: Doug DeJulio <ddj@aisb.org>
 Subject: Re: MSS sound and UDB
@@ -9473,7 +9586,8 @@ Ancient Illuminated Seers of Bavaria | http://www.aisb.org/~ddj/
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From hogge@arete.com Thu Aug  8 13:23:26 1996
-Message-ID: <199608081720.KAA14962@topanga.backroom.arete.com>
+Message-ID: <1844b3d74314a9612664b9609c958b3f.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608081720.KAA14962@topanga.backroom.arete.com>
 Date: Thu, 8 Aug 1996 10:20:31 -0700 (PDT)
 From: Dwight Hogge <hogge@arete.com>
 Subject: aic7xxx driver
@@ -9504,7 +9618,8 @@ hogge@vcnet.com                          Address:   P.O. Box 6024
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From beww@intac.com Thu Aug  8 13:34:07 1996
-Message-ID: <199608081720.KAA14962@topanga.backroom.arete.com>
+Message-ID: <bca115736ed510dde421f34cbbfcb976.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608081720.KAA14962@topanga.backroom.arete.com>
 Date: Thu, 8 Aug 1996 13:33:37 -0400 (EDT)
 From: Brian E.W. Wood <beww@intac.com>
 Subject: Re: UDB Floppy
@@ -9536,7 +9651,8 @@ beww@intac.com
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From beww@intac.com Thu Aug  8 13:36:31 1996
-Message-ID: <199608081720.KAA14962@topanga.backroom.arete.com>
+Message-ID: <9e7b761d45bae75d47b8cb1b39206a40.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608081720.KAA14962@topanga.backroom.arete.com>
 Date: Thu, 8 Aug 1996 13:35:29 -0400 (EDT)
 From: Brian E.W. Wood <beww@intac.com>
 Subject: Re: MSS sound and UDB
@@ -9558,7 +9674,8 @@ beww@intac.com
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From dawild@symix.com Thu Aug  8 14:16:50 1996
-Message-ID: <199608081720.KAA14962@topanga.backroom.arete.com>
+Message-ID: <cd53f9cab68c1f83e14a758465518952.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608081720.KAA14962@topanga.backroom.arete.com>
 Date: Thu, 08 Aug 96 14:08:00 EDT
 From: David Wild <dawild@symix.com>
 Subject: Re: PLIP
@@ -9596,7 +9713,8 @@ Dave
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From m.dickebohm@uni-koeln.de Thu Aug  8 14:39:11 1996
-Message-ID: <199608081720.KAA14962@topanga.backroom.arete.com>
+Message-ID: <4870f0d2d3f9ac90fe35155e417e68fb.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608081720.KAA14962@topanga.backroom.arete.com>
 Date: 08 Aug 1996 19:58:20 +0200
 From: Markus Dickebohm <m.dickebohm@uni-koeln.de>
 Subject: MSS sound and Avanti (was: MSS sound and UDB)
@@ -9848,7 +9966,8 @@ And lines to code before I sleep, And lines to code before I sleep."
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From eric@goonsquad.spies.com Thu Aug  8 19:30:58 1996
-Message-ID: <m0uoeXK-001UuGC@goonsquad.spies.com>
+Message-ID: <c3b7e399f7aa6f3d366c7aff4673e34e.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uoeXK-001UuGC@goonsquad.spies.com>
 Date: Thu, 8 Aug 1996 16:30:42 -0700 (PDT)
 From: Eric Smith <eric@goonsquad.spies.com>
 Subject: Re: request for help
@@ -9873,7 +9992,8 @@ Eric
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From tljlb@tomserver.phys.ttu.edu Thu Aug  8 19:34:56 1996
-Message-ID: <m0uoeXK-001UuGC@goonsquad.spies.com>
+Message-ID: <2c83954bfe4fb938a6981e1d51b15cd2.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uoeXK-001UuGC@goonsquad.spies.com>
 Date: Thu, 08 Aug 1996 18:32:58 -0500 (CDT)
 From: Lee Burnside <tljlb@tomserver.phys.ttu.edu>
 Subject: Re: A question about large disks?
@@ -9901,7 +10021,8 @@ broken and had to be shipped back, and our UDB's haven't arrived yet [sob]).
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From netman@szem.szeg.matav.hu Fri Aug  9 02:07:53 1996
-Message-ID: <m0uoeXK-001UuGC@goonsquad.spies.com>
+Message-ID: <011e749777482b063ac6b755f5af9de6.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uoeXK-001UuGC@goonsquad.spies.com>
 Date: Fri, 9 Aug 1996 07:31:34 +0200
 From: Mihaly HOMONNAI <netman@szem.szeg.matav.hu>
 Subject: RedHat FTP site
@@ -9994,7 +10115,8 @@ koenig@tat.physik.uni-tuebingen.de                     ^^^^^       ^^^^^
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From m.schwingen@stochastik.rwth-aachen.de Fri Aug  9 08:40:01 1996
-Message-ID: <199608091238.OAA13644@jupiter.stochastik.rwth-aachen.de>
+Message-ID: <7020f6ea4bf77a14ac099d497dbfe437.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608091238.OAA13644@jupiter.stochastik.rwth-aachen.de>
 Date: Fri, 9 Aug 1996 14:38:25 +0200 (MET DST)
 From: Michael Schwingen <m.schwingen@stochastik.rwth-aachen.de>
 Subject: Re: Drivers for CD-R??
@@ -10019,7 +10141,8 @@ Wuellnerstr. 3, 52056 Aachen                       | nothing, which exploded.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ile@mars.lunetix.de Fri Aug  9 09:51:18 1996
-Message-ID: <199608091238.OAA13644@jupiter.stochastik.rwth-aachen.de>
+Message-ID: <52088ba8c7a5c0ee3a29fbd839564002.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608091238.OAA13644@jupiter.stochastik.rwth-aachen.de>
 Date: Fri, 09 Aug 1996 15:50:24 +0200
 From: Caldera Desktop User <ile@mars.lunetix.de>
 Subject: GLIBC source tree
@@ -10036,7 +10159,8 @@ thanks,
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ile@mars.lunetix.de Fri Aug  9 12:02:32 1996
-Message-ID: <199608091238.OAA13644@jupiter.stochastik.rwth-aachen.de>
+Message-ID: <b3b38f8181abcc9cb604129fe7c17d0b.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608091238.OAA13644@jupiter.stochastik.rwth-aachen.de>
 Date: Fri, 09 Aug 1996 17:56:04 +0200
 From: A. Ilker Egilmez <ile@mars.lunetix.de>
 Subject: modules-2.0.0 AXP ???
@@ -10053,7 +10177,8 @@ ecoff.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From elric@dealernet.com Fri Aug  9 12:14:01 1996
-Message-ID: <199608091238.OAA13644@jupiter.stochastik.rwth-aachen.de>
+Message-ID: <04663af8382ac4b4be8bd5756d4140c9.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608091238.OAA13644@jupiter.stochastik.rwth-aachen.de>
 Date: Fri, 9 Aug 1996 09:10:39 -0700 (PDT)
 From: J. Elric Scott <elric@dealernet.com>
 Subject: Volume...
@@ -10087,7 +10212,8 @@ http://www.elric.com		(Personal Web Site)
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ewt@redhat.com Fri Aug  9 12:18:27 1996
-Message-ID: <199608091238.OAA13644@jupiter.stochastik.rwth-aachen.de>
+Message-ID: <40fa407680fb50117f7500289eaf8abe.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608091238.OAA13644@jupiter.stochastik.rwth-aachen.de>
 Date: Fri, 9 Aug 1996 12:15:54 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: Volume...
@@ -10115,7 +10241,8 @@ Erik
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From davidm@AZStarNet.com Fri Aug  9 12:24:03 1996
-Message-ID: <199608091620.JAA18728@panda.azstarnet.com>
+Message-ID: <e96609374a7acd11df88ffbf4c34bbe7.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608091620.JAA18728@panda.azstarnet.com>
 Date: Fri, 9 Aug 1996 09:20:35 -0700
 From: David Mosberger-Tang <davidm@AZStarNet.com>
 Subject: Re: modules-2.0.0 AXP ???
@@ -10135,7 +10262,8 @@ but it also comes with Red Hat.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From invid@optera.com Fri Aug  9 12:24:59 1996
-Message-ID: <199608091620.JAA18728@panda.azstarnet.com>
+Message-ID: <84146625b00695368c3e12bfdb138750.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608091620.JAA18728@panda.azstarnet.com>
 Date: Fri, 9 Aug 1996 12:20:24 -0400 (EDT)
 From: Joshua M. Thompson <invid@optera.com>
 Subject: Re: Volume...
@@ -10164,7 +10292,8 @@ http://www.optera.com/~invid | We stand between the Candle and the Star
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From spdracer@america.com Fri Aug  9 12:30:14 1996
-Message-ID: <199608091620.JAA18728@panda.azstarnet.com>
+Message-ID: <53eff615c9a33c05b0e164aa1da84e94.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608091620.JAA18728@panda.azstarnet.com>
 Date: Fri, 9 Aug 1996 12:28:55 -0400 (EDT)
 From: Aaron <spdracer@america.com>
 Subject: Netscape
@@ -10196,7 +10325,8 @@ TIA
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ddj@aisb.org Fri Aug  9 13:02:17 1996
-Message-ID: <199608091620.JAA18728@panda.azstarnet.com>
+Message-ID: <51c50e45b76fa72ab2098dc9b441fbd0.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608091620.JAA18728@panda.azstarnet.com>
 Date: Fri, 9 Aug 1996 09:03:59 -0400 (EDT)
 From: Doug DeJulio <ddj@aisb.org>
 Subject: Re: Volume...
@@ -10220,7 +10350,8 @@ Ancient Illuminated Seers of Bavaria | http://www.aisb.org/~ddj/
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ddj@aisb.org Fri Aug  9 13:07:35 1996
-Message-ID: <199608091620.JAA18728@panda.azstarnet.com>
+Message-ID: <0029438d52e38082af35c7abab065d74.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608091620.JAA18728@panda.azstarnet.com>
 Date: Fri, 9 Aug 1996 09:09:30 -0400 (EDT)
 From: Doug DeJulio <ddj@aisb.org>
 Subject: Re: Netscape
@@ -10254,7 +10385,8 @@ Ancient Illuminated Seers of Bavaria | http://www.aisb.org/~ddj/
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From elric@dealernet.com Fri Aug  9 13:08:47 1996
-Message-ID: <199608091620.JAA18728@panda.azstarnet.com>
+Message-ID: <f7e53e16a733e422b08d850923a43210.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608091620.JAA18728@panda.azstarnet.com>
 Date: Fri, 9 Aug 1996 10:06:36 -0700 (PDT)
 From: J. Elric Scott <elric@dealernet.com>
 Subject: Re: Volume...
@@ -10289,7 +10421,8 @@ http://www.elric.com		(Personal Web Site)
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ddj@aisb.org Fri Aug  9 13:12:19 1996
-Message-ID: <199608091620.JAA18728@panda.azstarnet.com>
+Message-ID: <0119a57bf4d6b1f374e3a7725dfb7933.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608091620.JAA18728@panda.azstarnet.com>
 Date: Fri, 9 Aug 1996 09:14:19 -0400 (EDT)
 From: Doug DeJulio <ddj@aisb.org>
 Subject: Re: Volume...
@@ -10317,7 +10450,8 @@ Ancient Illuminated Seers of Bavaria | http://www.aisb.org/~ddj/
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From elric@dealernet.com Fri Aug  9 13:17:47 1996
-Message-ID: <199608091620.JAA18728@panda.azstarnet.com>
+Message-ID: <ccf93b2cdbef61faf83c3b1a4c4ba230.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608091620.JAA18728@panda.azstarnet.com>
 Date: Fri, 9 Aug 1996 10:16:05 -0700 (PDT)
 From: J. Elric Scott <elric@dealernet.com>
 Subject: Re: Volume...
@@ -10356,7 +10490,8 @@ http://www.elric.com		(Personal Web Site)
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From elric@dealernet.com Fri Aug  9 16:34:16 1996
-Message-ID: <199608091620.JAA18728@panda.azstarnet.com>
+Message-ID: <03457341fb0af02a922c2f245f38c35b.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608091620.JAA18728@panda.azstarnet.com>
 Date: Fri, 9 Aug 1996 13:32:51 -0700 (PDT)
 From: J. Elric Scott <elric@dealernet.com>
 Subject: Sound [was volume]
@@ -10400,7 +10535,8 @@ http://www.elric.com		(Personal Web Site)
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From richard@atheist.tamu.edu Fri Aug  9 17:24:23 1996
-Message-ID: <m0uoz4g-0001uLC@atheist.tamu.edu>
+Message-ID: <970337ed1afdcbed3b5118da138ef4eb.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uoz4g-0001uLC@atheist.tamu.edu>
 Date: Fri, 9 Aug 1996 16:26:27 -0500 (CDT)
 From: Richard Henderson <richard@atheist.tamu.edu>
 Subject: Re: threads for Linux/Alpha
@@ -10421,7 +10557,8 @@ r~
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From mcruse@cti-ltd.com Fri Aug  9 19:14:45 1996
-Message-ID: <m0uoz4g-0001uLC@atheist.tamu.edu>
+Message-ID: <73928ca081d4bd5191807d2876c33c54.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uoz4g-0001uLC@atheist.tamu.edu>
 Date: Fri, 09 Aug 1996 16:07:27 -0700
 From: Mike Cruse <mcruse@cti-ltd.com>
 Subject: Re: threads for Linux/Alpha
@@ -10547,7 +10684,8 @@ Littleton, MA 01460-1407                decnet: tallis::jestabro
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From davidm@AZStarNet.com Fri Aug  9 23:13:52 1996
-Message-ID: <199608100312.UAA06858@panda.azstarnet.com>
+Message-ID: <832b37dd83906b0f572bcfb806e02409.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608100312.UAA06858@panda.azstarnet.com>
 Date: Fri, 9 Aug 1996 20:12:34 -0700
 From: David Mosberger-Tang <davidm@AZStarNet.com>
 Subject: Re: Sound [was volume]
@@ -10574,7 +10712,8 @@ Emacs binary. ;-)
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From invid@optera.com Fri Aug  9 23:19:09 1996
-Message-ID: <199608100312.UAA06858@panda.azstarnet.com>
+Message-ID: <ebe2758e5260d4a79d6d7c49c8dea8e6.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608100312.UAA06858@panda.azstarnet.com>
 Date: Fri, 9 Aug 1996 23:17:36 -0400 (EDT)
 From: Joshua M. Thompson <invid@optera.com>
 Subject: Re: Sound [was volume]
@@ -10602,7 +10741,8 @@ http://www.optera.com/~invid | We stand between the Candle and the Star
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From os2@kpi.kharkov.ua Sat Aug 10 14:11:27 1996
-Message-ID: <199608100312.UAA06858@panda.azstarnet.com>
+Message-ID: <bcc55c86761f8e21ec65f4a08938e67e.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608100312.UAA06858@panda.azstarnet.com>
 Date: Sat, 10 Aug 1996 21:08:25 +0000 (EET)
 From: Oleg Shein #2 <os2@kpi.kharkov.ua>
 Subject: DE425 EISA weird behavior...
@@ -10632,7 +10772,8 @@ Sincerely yours,
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From os2@kpi.kharkov.ua Sat Aug 10 14:28:17 1996
-Message-ID: <199608100312.UAA06858@panda.azstarnet.com>
+Message-ID: <299914b09bba2cb894f4c08546e16839.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608100312.UAA06858@panda.azstarnet.com>
 Date: Sat, 10 Aug 1996 21:26:46 +0000 (EET)
 From: Oleg Shein #2 <os2@kpi.kharkov.ua>
 Subject: DE425 EISA weirdness
@@ -10677,7 +10818,8 @@ Cheers,
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From spdracer@america.com Sat Aug 10 19:47:47 1996
-Message-ID: <m0upNch-000MjeC@ellpspace.math.ualberta.ca>
+Message-ID: <c27d8ad4b72e8c7fb90945907c3bc130.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0upNch-000MjeC@ellpspace.math.ualberta.ca>
 Date: Sat, 10 Aug 1996 19:47:32 -0400 (EDT)
 From: Aaron <spdracer@america.com>
 Subject: Re: Sure is quiet lately.. 2.0.12 Linux diffs
@@ -10823,7 +10965,8 @@ In-Reply-To: <199608111121.AA30722@server.net4you.co.at>
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From jestabro@amt.tay1.dec.com Sun Aug 11 09:51:35 1996
-Message-ID: <199608100350.XAA01721@linux00.amt.tay1.dec.com>
+Message-ID: <309a8711c69fb97a6b0d4e4bec62b0ad.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608100350.XAA01721@linux00.amt.tay1.dec.com>
 Date: Fri, 09 Aug 1996 23:50:16 -0400
 From: jestabro@amt.tay1.dec.com <jestabro@amt.tay1.dec.com>
 Subject: Re: Sound [was volume]
@@ -10879,7 +11022,8 @@ Littleton, MA 01460-1407                decnet: tallis::jestabro
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ewt@redhat.com Sun Aug 11 11:08:59 1996
-Message-ID: <199608100350.XAA01721@linux00.amt.tay1.dec.com>
+Message-ID: <35bf591b0740c20d578a74e9c5def44a.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608100350.XAA01721@linux00.amt.tay1.dec.com>
 Date: Sun, 11 Aug 1996 11:08:07 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: 42b903
@@ -10933,7 +11077,8 @@ Cheers,
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From wdr@quant-x.com Sun Aug 11 12:00:38 1996
-Message-ID: <199608111559.AA01218@server.net4you.co.at>
+Message-ID: <640e2caf0a6d68e75b957bcae661757f.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608111559.AA01218@server.net4you.co.at>
 Date: Sun, 11 Aug 96 17:52:44 -0000
 From: Dreyer <wdr@quant-x.com>
 Subject: Re: 42b903
@@ -10970,7 +11115,8 @@ Thanks for any input.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ewt@redhat.com Sun Aug 11 12:05:27 1996
-Message-ID: <199608111559.AA01218@server.net4you.co.at>
+Message-ID: <05d4e9ff157fcc6cef7af67647a4d822.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608111559.AA01218@server.net4you.co.at>
 Date: Sun, 11 Aug 1996 12:05:08 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: 42b903
@@ -11001,7 +11147,8 @@ Erik
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From scall@ccnet.com Sun Aug 11 13:54:16 1996
-Message-ID: <199608111559.AA01218@server.net4you.co.at>
+Message-ID: <0a8911fcf806a6ddb5e20ffa6e767660.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608111559.AA01218@server.net4you.co.at>
 Date: Sun, 11 Aug 1996 10:53:45 -0700 (PDT)
 From: Scott Call <scall@ccnet.com>
 Subject: Re: 42b903
@@ -11163,7 +11310,8 @@ only.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From michal@ellpspace.math.ualberta.ca Sun Aug 11 21:03:09 1996
-Message-ID: <m0uplBh-000MjeC@ellpspace.math.ualberta.ca>
+Message-ID: <6bb1990070066d15e438e940c9120963.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uplBh-000MjeC@ellpspace.math.ualberta.ca>
 Date: Sun, 11 Aug 1996 18:48:57 -0600 (MDT)
 From: Michal Jaegermann <michal@ellpspace.math.ualberta.ca>
 Subject: Re: Fun with modules - 2.0.12
@@ -11228,7 +11376,8 @@ a show-stopper, but...
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From invid@optera.com Sun Aug 11 21:04:50 1996
-Message-ID: <m0uplBh-000MjeC@ellpspace.math.ualberta.ca>
+Message-ID: <b7613852afcae70eb79a3c07888d71a6.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uplBh-000MjeC@ellpspace.math.ualberta.ca>
 Date: Sun, 11 Aug 1996 21:01:47 -0400 (EDT)
 From: Joshua M. Thompson <invid@optera.com>
 Subject: Re: Sound [was volume]
@@ -11457,7 +11606,8 @@ Multia Technical Support
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From baron@clifton.hobby.nl Mon Aug 12 12:23:58 1996
-Message-ID: <m0upvb0-0003BoC@clifton.hobby.nl>
+Message-ID: <c4211adb7b57cdd30e2d9560f52dce79.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0upvb0-0003BoC@clifton.hobby.nl>
 Date: Mon, 12 Aug 1996 13:55:46 +0200 (CEST)
 From: Wim van Dorst <baron@clifton.hobby.nl>
 Subject: Patch: Toshiba SCSI CD-ROMs on Linux/Alpha
@@ -11560,7 +11710,8 @@ Blue Baron = Wim van Dorst, Voice (+31) 33 4676365, (+31) 35 5242319
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From peter.cullmann@darmstadt.netsurf.de Mon Aug 12 13:03:21 1996
-Message-ID: <m0upvb0-0003BoC@clifton.hobby.nl>
+Message-ID: <ab719d0f6ca86ed4a2a2738e7803be7d.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0upvb0-0003BoC@clifton.hobby.nl>
 Date: Mon, 12 Aug 1996 19:02:26 +0200 (MET DST)
 From: Peter Cullmann <peter.cullmann@darmstadt.netsurf.de>
 Subject: Error from X-server ?
@@ -11786,7 +11937,8 @@ miquels@het.net | Tel: +31-172-419445 (Voice) 430979 (Fax) 442580 (Data)
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From davidm@azstarnet.com Mon Aug 12 16:33:52 1996
-Message-ID: <199608122033.NAA29641@web.azstarnet.com>
+Message-ID: <b5055d7e297a894f9d04e10d76ac61f5.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608122033.NAA29641@web.azstarnet.com>
 Date: Mon, 12 Aug 1996 13:33:40 -0700 (MST)
 From: David  Mosberger <davidm@azstarnet.com>
 Subject: Re: MORE fun with the RTC!
@@ -11814,7 +11966,8 @@ it a try and see how that doess?
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From spdracer@america.com Mon Aug 12 16:49:19 1996
-Message-ID: <199608122033.NAA29641@web.azstarnet.com>
+Message-ID: <3cc57bd7abc80403499cc33ad1a403b5.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608122033.NAA29641@web.azstarnet.com>
 Date: Mon, 12 Aug 1996 16:46:59 -0400 (EDT)
 From: Aaron <spdracer@america.com>
 Subject: Re: Shadow Suite
@@ -11852,7 +12005,8 @@ if it is similair to craftworks, then it works fine.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From matthew@sleeper.apana.org.au Mon Aug 12 16:53:45 1996
-Message-ID: <199608122052.GAA03052@sleeper.apana.org.au>
+Message-ID: <801438ca197c710cd91edac16e72b0ca.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608122052.GAA03052@sleeper.apana.org.au>
 Date: Tue, 13 Aug 1996 06:52:49 +1000 (EST)
 From: Matthew Geier <matthew@sleeper.apana.org.au>
 Subject: Re: Error from X-server ?
@@ -11875,7 +12029,8 @@ I upgraded to 2.0.12 it started again. I havent had time to go back to
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ddt@crack.crack.com Mon Aug 12 20:17:17 1996
-Message-ID: <199608122052.GAA03052@sleeper.apana.org.au>
+Message-ID: <7d805b3c2c1093ecc55ada2568be602a.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608122052.GAA03052@sleeper.apana.org.au>
 Date: Mon, 12 Aug 1996 19:13:05 -0500 (CDT)
 From: Dave Taylor <ddt@crack.crack.com>
 Subject: Alpha Linux Quake
@@ -11942,7 +12097,8 @@ leave a message."
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From maurice@ellpspace.math.ualberta.ca Tue Aug 13 02:15:56 1996
-Message-ID: <m0uqClN-000MjJC@ellpspace.math.ualberta.ca>
+Message-ID: <33a9e4bf52b06ecbf20524c6cd05a42a.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uqClN-000MjJC@ellpspace.math.ualberta.ca>
 Date: Tue, 13 Aug 96 00:15 MDT
 From: Maurice Hilarius <maurice@ellpspace.math.ualberta.ca>
 Subject: Re: Shadow Suite
@@ -11972,7 +12128,8 @@ Cheers,
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ost@comnets.rwth-aachen.de Tue Aug 13 02:42:19 1996
-Message-ID: <m0uqClN-000MjJC@ellpspace.math.ualberta.ca>
+Message-ID: <9a1de2032c18886da1f29133d46454e1.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uqClN-000MjJC@ellpspace.math.ualberta.ca>
 Date: 13 Aug 1996 08:41:42 +0200
 From: Martin Ostermann <ost@comnets.rwth-aachen.de>
 Subject: Re: Fun with the RTC (no, NOT the Religious Tech. Center)
@@ -12046,7 +12203,8 @@ Linux, Alpha, StrongArm, PCI		Tel: UK-(0)1734-204380
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From Nigel.Metheringham@theplanet.net Tue Aug 13 04:24:11 1996
-Message-ID: <m0uqEkP-000DdeC@dingo.theplanet.co.uk>
+Message-ID: <f0ec5550ae5c150bdd9f02050d12ea39.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uqEkP-000DdeC@dingo.theplanet.co.uk>
 Date: Tue, 13 Aug 1996 09:22:45 +0100
 From: Nigel Metheringham <Nigel.Metheringham@theplanet.net>
 Subject: Re: Shadow Suite
@@ -12084,7 +12242,8 @@ around to load).
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From netman@szem.szeg.matav.hu Tue Aug 13 04:30:45 1996
-Message-ID: <m0uqEkP-000DdeC@dingo.theplanet.co.uk>
+Message-ID: <d5a87151d915d4dd5be654ae9b760b0f.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uqEkP-000DdeC@dingo.theplanet.co.uk>
 Date: Tue, 13 Aug 1996 10:30:04 +0200
 From: Mihaly HOMONNAI <netman@szem.szeg.matav.hu>
 Subject: new redhat release for alpha?
@@ -12097,7 +12256,8 @@ Mihaly
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From bdi@thecore.com Tue Aug 13 04:33:58 1996
-Message-ID: <m0uqEkP-000DdeC@dingo.theplanet.co.uk>
+Message-ID: <b207dfa6b41ee318cde7e0bd65f7a3d0.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uqEkP-000DdeC@dingo.theplanet.co.uk>
 Date: Tue, 13 Aug 1996 04:32:57 -0400
 From: Christopher Rossi <bdi@thecore.com>
 Subject: What do I need?
@@ -12255,7 +12415,8 @@ Jim
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From rusling@linux.reo.dec.com Tue Aug 13 07:50:05 1996
-Message-ID: <199608131250.MAA08861@linux.reo.dec.com>
+Message-ID: <9f8b3842acf42fb9a11c0ffff9989b8b.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608131250.MAA08861@linux.reo.dec.com>
 Date: Tue, 13 Aug 1996 12:50:02 GMT
 From: David A Rusling <rusling@linux.reo.dec.com>
 Subject: Re: The spys are gone
@@ -12276,7 +12437,8 @@ Dave
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From torvalds@cs.Helsinki.FI Tue Aug 13 08:14:20 1996
-Message-ID: <199608131250.MAA08861@linux.reo.dec.com>
+Message-ID: <c06872f9c190126f55e592674146a20a.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608131250.MAA08861@linux.reo.dec.com>
 Date: Tue, 13 Aug 1996 15:12:18 +0300 (EET DST)
 From: Linus Torvalds <torvalds@cs.Helsinki.FI>
 Subject: Re: Alpha Linux Quake
@@ -12300,7 +12462,8 @@ out on my home alpha.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ost@comnets.rwth-aachen.de Tue Aug 13 08:55:56 1996
-Message-ID: <199608131250.MAA08861@linux.reo.dec.com>
+Message-ID: <e1f204e810533b0e7e8c695122ff20bb.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608131250.MAA08861@linux.reo.dec.com>
 Date: 13 Aug 1996 14:52:31 +0200
 From: Martin Ostermann <ost@comnets.rwth-aachen.de>
 Subject: Re: Alpha Linux Quake
@@ -12334,7 +12497,8 @@ Germany                         | faxto:++49/241/8890378
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From miquels@cistron.nl Tue Aug 13 09:04:01 1996
-Message-ID: <199608131303.PAA22006@picard.cistron.nl>
+Message-ID: <fea49cfb5235b4f9cac12ea2caa58edd.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608131303.PAA22006@picard.cistron.nl>
 Date: Tue, 13 Aug 1996 15:03:42 +0200 (MET DST)
 From: Miquel van Smoorenburg <miquels@cistron.nl>
 Subject: Re: MORE fun with the RTC!
@@ -12377,7 +12541,8 @@ miquels@het.net | Tel: +31-172-419445 (Voice) 430979 (Fax) 442580 (Data)
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From torvalds@cs.Helsinki.FI Tue Aug 13 09:23:29 1996
-Message-ID: <199608131303.PAA22006@picard.cistron.nl>
+Message-ID: <0086aacf5c48d2ec06f435194b6e7aa2.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608131303.PAA22006@picard.cistron.nl>
 Date: Tue, 13 Aug 1996 16:20:58 +0300 (EET DST)
 From: Linus Torvalds <torvalds@cs.Helsinki.FI>
 Subject: Re: Alpha Linux Quake
@@ -12419,7 +12584,8 @@ Indeed, know what you mean..
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From maurice@ellpspace.math.ualberta.ca Tue Aug 13 10:23:10 1996
-Message-ID: <m0uqKLB-000MjJC@ellpspace.math.ualberta.ca>
+Message-ID: <30c26d5f9ac53f1a98277028d83a70a6.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uqKLB-000MjJC@ellpspace.math.ualberta.ca>
 Date: Tue, 13 Aug 96 08:21 MDT
 From: Maurice Hilarius <maurice@ellpspace.math.ualberta.ca>
 Subject: Re: What do I need?
@@ -12454,7 +12620,8 @@ Cheers,
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ewt@redhat.com Tue Aug 13 10:49:39 1996
-Message-ID: <m0uqKLB-000MjJC@ellpspace.math.ualberta.ca>
+Message-ID: <e5f5757ab692b2f06fbb8c45f2a52fab.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uqKLB-000MjJC@ellpspace.math.ualberta.ca>
 Date: Tue, 13 Aug 1996 10:45:12 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: new redhat release for alpha?
@@ -12667,7 +12834,8 @@ PS: Sorry, I really speak english like a spanish cow (as we say in France)
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ewt@redhat.com Tue Aug 13 11:34:20 1996
-Message-ID: <9608131527.AA04489@aladin>
+Message-ID: <4809d9579aad895868924b40558c1a8f.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <9608131527.AA04489@aladin>
 Date: Tue, 13 Aug 1996 11:29:42 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: gnu make 3.74 recompile all targets...
@@ -12816,7 +12984,8 @@ little when playing Quake... ;-)
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From jpf@tarka.dircon.co.uk Tue Aug 13 13:16:54 1996
-Message-ID: <199608131714.SAA00224@tarka.dircon.co.uk>
+Message-ID: <f018cc71de98e50741c3ee2590dff848.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608131714.SAA00224@tarka.dircon.co.uk>
 Date: Tue, 13 Aug 1996 18:14:45 +0100 (BST)
 From: jpf <jpf@tarka.dircon.co.uk>
 Subject: INN1.4unoff4 config.data ?
@@ -12837,7 +13006,8 @@ JP
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From davem@magnet.com Tue Aug 13 13:19:56 1996
-Message-ID: <199608131714.SAA00224@tarka.dircon.co.uk>
+Message-ID: <e8282e640e996644d6abf8775a0720c2.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608131714.SAA00224@tarka.dircon.co.uk>
 Date: Tue, 13 Aug 1996 13:07:15 -0400 (EDT)
 From: Dave Mitchell <davem@magnet.com>
 Subject: low-res modes for TGA X11?
@@ -12862,7 +13032,8 @@ ps- yahoo!!
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From jestabro@amt.tay1.dec.com Tue Aug 13 14:15:57 1996
-Message-ID: <199608131754.NAA20812@linux03.amt.tay1.dec.com>
+Message-ID: <c7edc64ffef07fce200dd4e4e857878b.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608131754.NAA20812@linux03.amt.tay1.dec.com>
 Date: Tue, 13 Aug 1996 13:54:03 -0400
 From: jestabro@amt.tay1.dec.com <jestabro@amt.tay1.dec.com>
 Subject: Re: low-res modes for TGA X11?
@@ -12904,7 +13075,8 @@ Littleton, MA 01460-1407                decnet: tallis::jestabro
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From invid@optera.com Tue Aug 13 14:20:23 1996
-Message-ID: <199608131754.NAA20812@linux03.amt.tay1.dec.com>
+Message-ID: <21be508e773eb5bc4dd24ebf00f08e5e.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608131754.NAA20812@linux03.amt.tay1.dec.com>
 Date: Tue, 13 Aug 1996 14:11:46 -0400 (EDT)
 From: Joshua M. Thompson <invid@optera.com>
 Subject: Mailbox corruption under Redhat 3.0.3
@@ -12934,7 +13106,8 @@ http://www.optera.com/~invid | We stand between the Candle and the Star
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ewt@redhat.com Tue Aug 13 14:25:36 1996
-Message-ID: <199608131754.NAA20812@linux03.amt.tay1.dec.com>
+Message-ID: <89ae0298adfa02bf38905683fc5de8fa.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608131754.NAA20812@linux03.amt.tay1.dec.com>
 Date: Tue, 13 Aug 1996 14:18:44 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: Mailbox corruption under Redhat 3.0.3
@@ -12966,7 +13139,8 @@ Erik
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From invid@optera.com Tue Aug 13 14:35:34 1996
-Message-ID: <199608131754.NAA20812@linux03.amt.tay1.dec.com>
+Message-ID: <b93c50c5ce0b648084a9c2fd1cf34a40.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608131754.NAA20812@linux03.amt.tay1.dec.com>
 Date: Tue, 13 Aug 1996 14:31:09 -0400 (EDT)
 From: Joshua M. Thompson <invid@optera.com>
 Subject: Re: Mailbox corruption under Redhat 3.0.3
@@ -13015,7 +13189,8 @@ Not an earth shattering issue, but it would be nice... :-)
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From michal@ellpspace.math.ualberta.ca Tue Aug 13 19:40:16 1996
-Message-ID: <m0uqT4I-000MjJC@ellpspace.math.ualberta.ca>
+Message-ID: <472932445b08e3ad105ff98607b5db01.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uqT4I-000MjJC@ellpspace.math.ualberta.ca>
 Date: Tue, 13 Aug 1996 17:40:14 -0600 (MDT)
 From: Michal Jaegermann <michal@ellpspace.math.ualberta.ca>
 Subject: libg++
@@ -13035,7 +13210,8 @@ command line capabilites of 'rpm' as glint cannot find a single
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From tmw20@cyberelk.demon.co.uk Tue Aug 13 19:48:45 1996
-Message-ID: <m0uqT4I-000MjJC@ellpspace.math.ualberta.ca>
+Message-ID: <1663feb4ff2ffdf09647427a2d9f68fc.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uqT4I-000MjJC@ellpspace.math.ualberta.ca>
 Date: Wed, 14 Aug 1996 00:41:48 +0100 (BST)
 From: Tim Waugh <tmw20@cyberelk.demon.co.uk>
 Subject: MILO difficulties
@@ -13069,7 +13245,8 @@ Tim.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From eric@goonsquad.spies.com Tue Aug 13 21:14:36 1996
-Message-ID: <m0uqUBt-001UwjC@goonsquad.spies.com>
+Message-ID: <e2ab3596c7df7d15d226b63051027f61.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uqUBt-001UwjC@goonsquad.spies.com>
 Date: Tue, 13 Aug 1996 17:52:09 -0700 (PDT)
 From: Eric Smith <eric@goonsquad.spies.com>
 Subject: Re: Mailbox corruption under Redhat 3.0.3
@@ -13093,7 +13270,8 @@ Eric
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ewt@redhat.com Tue Aug 13 21:20:11 1996
-Message-ID: <m0uqUBt-001UwjC@goonsquad.spies.com>
+Message-ID: <775bf736ebd773e07757f44b5888f105.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uqUBt-001UwjC@goonsquad.spies.com>
 Date: Tue, 13 Aug 1996 21:19:59 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: libg++
@@ -13126,7 +13304,8 @@ Erik
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From invid@optera.com Tue Aug 13 23:32:33 1996
-Message-ID: <m0uqUBt-001UwjC@goonsquad.spies.com>
+Message-ID: <32f4d26fcd56c1a65595d01f9b6d6eda.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uqUBt-001UwjC@goonsquad.spies.com>
 Date: Tue, 13 Aug 1996 23:27:32 -0400 (EDT)
 From: Joshua M. Thompson <invid@optera.com>
 Subject: UDB Ethernet acting up
@@ -13154,7 +13333,8 @@ http://www.optera.com/~invid | We stand between the Candle and the Star
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ddj@aisb.org Wed Aug 14 00:40:07 1996
-Message-ID: <m0uqUBt-001UwjC@goonsquad.spies.com>
+Message-ID: <87eb5081b1620c78ef4200c2e473c64a.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uqUBt-001UwjC@goonsquad.spies.com>
 Date: Tue, 13 Aug 1996 20:42:44 -0400 (EDT)
 From: Doug DeJulio <ddj@aisb.org>
 Subject: Re: UDB Ethernet acting up
@@ -13178,7 +13358,8 @@ Ancient Illuminated Seers of Bavaria | http://www.aisb.org/~ddj/
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From topcat@ns.net Wed Aug 14 02:46:29 1996
-Message-ID: <m0uqUBt-001UwjC@goonsquad.spies.com>
+Message-ID: <730105c880e10270737e4972cf5ca8c9.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uqUBt-001UwjC@goonsquad.spies.com>
 Date: Tue, 13 Aug 1996 23:43:44 +0000
 From: Tim Barthel <topcat@ns.net>
 Subject: Re: PCMCIA on UDB Works (Finally!)
@@ -13198,7 +13379,8 @@ topcat@ns.net
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From topcat@ns.net Wed Aug 14 02:49:21 1996
-Message-ID: <m0uqUBt-001UwjC@goonsquad.spies.com>
+Message-ID: <d60d7079d854d4dbf4760fbaf7837a21.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uqUBt-001UwjC@goonsquad.spies.com>
 Date: Tue, 13 Aug 1996 23:46:16 +0000
 From: Tim Barthel <topcat@ns.net>
 Subject: Setting time doesn't stick
@@ -13215,7 +13397,8 @@ topcat@ns.net
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From torvalds@cs.Helsinki.FI Wed Aug 14 02:51:41 1996
-Message-ID: <m0uqUBt-001UwjC@goonsquad.spies.com>
+Message-ID: <f5fcf9f11efcab0f1343fa06e7fd42a8.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uqUBt-001UwjC@goonsquad.spies.com>
 Date: Wed, 14 Aug 1996 09:49:32 +0300 (EET DST)
 From: Linus Torvalds <torvalds@cs.Helsinki.FI>
 Subject: Re: Alpha Linux Quake
@@ -13236,7 +13419,8 @@ level). I sent the stack trace and as much information as I could to ddt.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From netman@szem.szeg.matav.hu Wed Aug 14 02:54:43 1996
-Message-ID: <m0uqUBt-001UwjC@goonsquad.spies.com>
+Message-ID: <9bdcb8e6a90dab29ee7e2bdf8370971b.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uqUBt-001UwjC@goonsquad.spies.com>
 Date: Wed, 14 Aug 1996 08:53:33 +0200
 From: Mihaly HOMONNAI <netman@szem.szeg.matav.hu>
 Subject: Re: Alpha Linux Quake
@@ -13255,7 +13439,8 @@ Mihaly
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From netman@szem.szeg.matav.hu Wed Aug 14 03:38:44 1996
-Message-ID: <m0uqUBt-001UwjC@goonsquad.spies.com>
+Message-ID: <a48a575e5cb175d90d370b7f5f13da4a.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0uqUBt-001UwjC@goonsquad.spies.com>
 Date: Wed, 14 Aug 1996 09:37:55 +0200
 From: Mihaly HOMONNAI <netman@szem.szeg.matav.hu>
 Subject: Re: MILO difficulties
@@ -13462,7 +13647,8 @@ a+
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From seafire@ix.netcom.com Wed Aug 14 09:03:45 1996
-Message-ID: <199608141303.GAA00996@dfw-ix2.ix.netcom.com>
+Message-ID: <27d28fffdce68a434aa3b2af8521c454.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608141303.GAA00996@dfw-ix2.ix.netcom.com>
 Date: Wed, 14 Aug 1996 09:04:45 +0000
 From: Thunderhawk Alpha <seafire@ix.netcom.com>
 Subject: Re: PCMCIA on UDB Works (Finally!)
@@ -13497,7 +13683,8 @@ Newly happy Linux/UDB user
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ewt@redhat.com Wed Aug 14 09:12:12 1996
-Message-ID: <199608141303.GAA00996@dfw-ix2.ix.netcom.com>
+Message-ID: <b697c732c4a4dd5d198d951196965fa9.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608141303.GAA00996@dfw-ix2.ix.netcom.com>
 Date: Wed, 14 Aug 1996 09:10:51 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: Setting time doesn't stick
@@ -13605,7 +13792,8 @@ ECOFF system.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From scall@ccnet.com Wed Aug 14 13:34:16 1996
-Message-ID: <199608141636.JAA16291@panda.azstarnet.com>
+Message-ID: <258510a61dfedadb9b68461e661cd3dd.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608141636.JAA16291@panda.azstarnet.com>
 Date: Wed, 14 Aug 1996 10:33:13 -0700 (PDT)
 From: Scott Call <scall@ccnet.com>
 Subject: Re: glibc source tree
@@ -13652,7 +13840,8 @@ safe, for you can watch both of his.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From sct@dcs.ed.ac.uk Wed Aug 14 15:17:44 1996
-Message-ID: <199608141759.SAA01369@dax.dcs.ed.ac.uk>
+Message-ID: <eea81705916d1c1bac96e3bc77bc5286.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608141759.SAA01369@dax.dcs.ed.ac.uk>
 Date: Wed, 14 Aug 1996 18:59:40 +0100
 From: Stephen C. Tweedie <sct@dcs.ed.ac.uk>
 Subject: Re: Mailbox corruption under Redhat 3.0.3
@@ -13695,7 +13884,8 @@ Department of Computer Science, Edinburgh University, Scotland.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From olle@hammar.se Wed Aug 14 15:25:10 1996
-Message-ID: <199608141759.SAA01369@dax.dcs.ed.ac.uk>
+Message-ID: <16f3ec6e32f899ab4124854422b8b6d2.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608141759.SAA01369@dax.dcs.ed.ac.uk>
 Date: Wed, 14 Aug 1996 21:24:49 +0200
 From: Olle Hammar <olle@hammar.se>
 Subject: UDB: Problems with fdisk
@@ -13716,7 +13906,8 @@ Olle Hammar
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From scall@ccnet.com Wed Aug 14 15:45:09 1996
-Message-ID: <199608141759.SAA01369@dax.dcs.ed.ac.uk>
+Message-ID: <3cc97ac30c8dc44d62dbf0828798e46a.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608141759.SAA01369@dax.dcs.ed.ac.uk>
 Date: Wed, 14 Aug 1996 12:44:44 -0700
 From: Scott Call <scall@ccnet.com>
 Subject: Re: glibc source tree
@@ -13766,7 +13957,8 @@ Regretfully a pain in your side,
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ewt@redhat.com Wed Aug 14 15:53:26 1996
-Message-ID: <199608141759.SAA01369@dax.dcs.ed.ac.uk>
+Message-ID: <b51da262f2046e6b983f10329093f3ce.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608141759.SAA01369@dax.dcs.ed.ac.uk>
 Date: Wed, 14 Aug 1996 15:53:07 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: glibc source tree
@@ -13844,7 +14036,8 @@ Littleton, MA 01460-1407                decnet: tallis::jestabro
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ethan_shayne@mail.amsinc.com Wed Aug 14 16:01:39 1996
-Message-ID: <9607148400.AA840063521@mail.amsinc.com>
+Message-ID: <d446395c15839dc2d1a99ee9b90e175c.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <9607148400.AA840063521@mail.amsinc.com>
 Date: Wed, 14 Aug 96 15:50:15 EST
 From: ethan_shayne@mail.amsinc.com <ethan_shayne@mail.amsinc.com>
 Subject: Re: UDB: Problems with fdisk
@@ -13883,7 +14076,8 @@ To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From invid@optera.com Wed Aug 14 16:02:55 1996
-Message-ID: <9607148400.AA840063521@mail.amsinc.com>
+Message-ID: <8c1b7bb257224e39b8207c29eb036660.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <9607148400.AA840063521@mail.amsinc.com>
 Date: Wed, 14 Aug 1996 16:01:52 -0400 (EDT)
 From: Joshua M. Thompson <invid@optera.com>
 Subject: Re: Mailbox corruption under Redhat 3.0.3
@@ -13910,7 +14104,8 @@ http://www.optera.com/~invid | We stand between the Candle and the Star
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ddj@aisb.org Wed Aug 14 16:48:09 1996
-Message-ID: <9607148400.AA840063521@mail.amsinc.com>
+Message-ID: <267a31344612d580d6d0383889bd2754.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <9607148400.AA840063521@mail.amsinc.com>
 Date: Wed, 14 Aug 1996 12:50:37 -0400 (EDT)
 From: Doug DeJulio <ddj@aisb.org>
 Subject: Re: Re[2]: Alpha Linux Quake
@@ -14087,7 +14282,8 @@ It's only cheating, if you get caught
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From terran@ecn.purdue.edu Wed Aug 14 17:25:02 1996
-Message-ID: <199608142123.QAA15591@engibous.ecn.purdue.edu>
+Message-ID: <89b80c8839d4d09f6b01714e8586f477.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608142123.QAA15591@engibous.ecn.purdue.edu>
 Date: Wed, 14 Aug 1996 16:23:39 -0500 (EST)
 From: Terran Lane <terran@ecn.purdue.edu>
 Subject: Re: Re[2]: Alpha Linux Quake
@@ -14149,7 +14345,8 @@ Terran Lane   e-mail=terran@ecn.purdue.edu
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From peter.cullmann@darmstadt.netsurf.de Wed Aug 14 17:32:01 1996
-Message-ID: <199608142123.QAA15591@engibous.ecn.purdue.edu>
+Message-ID: <f70b9d677aa885252ea889f3c1046bad.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608142123.QAA15591@engibous.ecn.purdue.edu>
 Date: Wed, 14 Aug 1996 23:30:02 +0200 (MET DST)
 From: Peter Cullmann <peter.cullmann@darmstadt.netsurf.de>
 Subject: Update on error from X-server
@@ -14192,7 +14389,8 @@ Phone: 49-6147-57079 (home), 49-69-27112-285 (work), Fax: 49-6147-57079
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From luis.miguel@handrade.pt Wed Aug 14 18:50:29 1996
-Message-ID: <199608142123.QAA15591@engibous.ecn.purdue.edu>
+Message-ID: <a4740a7055607abb2e0cebddb36471f2.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608142123.QAA15591@engibous.ecn.purdue.edu>
 Date: Wed, 14 Aug 1996 18:44:09 +0200
 From: Luis Silva <luis.miguel@handrade.pt>
 Subject: (no subject)
@@ -14203,7 +14401,8 @@ unsuscribe axp-list luis.miguel@handrade.pt
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From scall@ccnet.com Wed Aug 14 19:01:37 1996
-Message-ID: <199608142123.QAA15591@engibous.ecn.purdue.edu>
+Message-ID: <ec17633dabf81303d3c11c7fd2f80ea9.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608142123.QAA15591@engibous.ecn.purdue.edu>
 Date: Wed, 14 Aug 1996 16:01:01 -0700 (PDT)
 From: Scott Call <scall@ccnet.com>
 Subject: Sorry more lame questions (crtbegin.o)
@@ -14233,7 +14432,8 @@ safe, for you can watch both of his.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ewt@redhat.com Wed Aug 14 19:08:56 1996
-Message-ID: <199608142123.QAA15591@engibous.ecn.purdue.edu>
+Message-ID: <2621d743db4110cf6a66c4fdc0bc826b.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608142123.QAA15591@engibous.ecn.purdue.edu>
 Date: Wed, 14 Aug 1996 19:07:06 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: Sorry more lame questions (crtbegin.o)
@@ -14258,7 +14458,8 @@ Erik
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ewt@redhat.com Wed Aug 14 19:10:08 1996
-Message-ID: <199608142123.QAA15591@engibous.ecn.purdue.edu>
+Message-ID: <97ea9c57330b8980fefd823e58b4cf4d.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608142123.QAA15591@engibous.ecn.purdue.edu>
 Date: Wed, 14 Aug 1996 19:07:37 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: Sorry more lame questions (crtbegin.o)
@@ -14460,7 +14661,8 @@ suggestions for improvement.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From bheadley@interaccess.com Wed Aug 14 22:41:47 1996
-Message-ID: <9608142141.ZM897@davros.bwh.com>
+Message-ID: <7f3fc18e339a2bee0b47af79092e17c4.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <9608142141.ZM897@davros.bwh.com>
 Date: Wed, 14 Aug 1996 21:41:59 -0500
 From: Bryan W. Headley <bheadley@interaccess.com>
 Subject: Re: 42b903  -- applix for AXP ?
@@ -14499,7 +14701,8 @@ Round Lake Park, IL 60073           Phone:  847 740-1446
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From mdlewis@clark.net Wed Aug 14 22:54:44 1996
-Message-ID: <9608142141.ZM897@davros.bwh.com>
+Message-ID: <5a332cd7a997eb38707c3352c5394e1d.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <9608142141.ZM897@davros.bwh.com>
 Date: Wed, 14 Aug 1996 22:54:27 -0400 (EDT)
 From: Micahel D. Lewis <mdlewis@clark.net>
 Subject: Fixed-frequency monitor on a UDB?
@@ -14519,7 +14722,8 @@ Mike Lewis
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From rusling@linux.reo.dec.com Wed Aug 14 23:27:22 1996
-Message-ID: <199608150425.FAA00744@win31.reo.dec.com>
+Message-ID: <5688022dd7297ba577bc29ea7509e417.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608150425.FAA00744@win31.reo.dec.com>
 Date: Thu, 15 Aug 1996 05:25:29 +0100
 From: David A Rusling <rusling@linux.reo.dec.com>
 Subject: Re: Fixed-frequency monitor on a UDB?
@@ -14544,7 +14748,8 @@ Linux, Alpha, StrongArm, PCI		Tel: UK-(0)1734-204380
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From torvalds@cs.Helsinki.FI Thu Aug 15 01:06:19 1996
-Message-ID: <199608150425.FAA00744@win31.reo.dec.com>
+Message-ID: <0c9e3813a4adb0cbbe43408a89342046.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608150425.FAA00744@win31.reo.dec.com>
 Date: Thu, 15 Aug 1996 08:04:09 +0300 (EET DST)
 From: Linus Torvalds <torvalds@cs.Helsinki.FI>
 Subject: Re: Re[2]: Alpha Linux Quake
@@ -14586,7 +14791,8 @@ had it happen with a new game).
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From mcruse@cti-ltd.com Thu Aug 15 01:35:05 1996
-Message-ID: <199608150425.FAA00744@win31.reo.dec.com>
+Message-ID: <71a2dc15653e9bd912de5af8509d506f.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608150425.FAA00744@win31.reo.dec.com>
 Date: Wed, 14 Aug 1996 22:35:37 -0700
 From: Mike Cruse <mcruse@cti-ltd.com>
 Subject: Re: 42b903  -- applix for AXP ?
@@ -14644,7 +14850,8 @@ Bryan W. Headley wrote:
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From topcat@ns.net Thu Aug 15 01:43:00 1996
-Message-ID: <199608150425.FAA00744@win31.reo.dec.com>
+Message-ID: <4d5ed5f33de9ce7c8c907229a34a65a1.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608150425.FAA00744@win31.reo.dec.com>
 Date: Wed, 14 Aug 1996 22:39:24 +0000
 From: Tim Barthel <topcat@ns.net>
 Subject: Re: Setting time doesn't stick
@@ -14672,7 +14879,8 @@ topcat@ns.net
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From topcat@ns.net Thu Aug 15 01:48:01 1996
-Message-ID: <199608150425.FAA00744@win31.reo.dec.com>
+Message-ID: <b113030c4d9859880b6c90e8957724f9.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608150425.FAA00744@win31.reo.dec.com>
 Date: Wed, 14 Aug 1996 22:44:10 +0000
 From: Tim Barthel <topcat@ns.net>
 Subject: Re: Setting time doesn't stick
@@ -14699,7 +14907,8 @@ topcat@ns.net
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From koenig@tat.physik.uni-tuebingen.de Thu Aug 15 02:05:53 1996
-Message-ID: <199608150605.IAA15641@ceres.tat.physik.uni-tuebingen.de>
+Message-ID: <343161438405b9c6e657e2fbda53093b.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608150605.IAA15641@ceres.tat.physik.uni-tuebingen.de>
 Date: Thu, 15 Aug 1996 00:02:03 +0200 (MET DST)
 From: Harald Koenig <koenig@tat.physik.uni-tuebingen.de>
 Subject: Re: Update on error from X-server
@@ -14742,7 +14951,8 @@ koenig@tat.physik.uni-tuebingen.de                     ^^^^^       ^^^^^
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From netman@szem.szeg.matav.hu Thu Aug 15 04:44:23 1996
-Message-ID: <199608150605.IAA15641@ceres.tat.physik.uni-tuebingen.de>
+Message-ID: <330ffbcb66a908b2bfdb8e1ba19a4655.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608150605.IAA15641@ceres.tat.physik.uni-tuebingen.de>
 Date: Thu, 15 Aug 1996 10:43:09 +0200
 From: Mihaly HOMONNAI <netman@szem.szeg.matav.hu>
 Subject: Re: UDB Firmware Update Available on the Net
@@ -14758,7 +14968,8 @@ Mihaly
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From gat@superlink.net Thu Aug 15 08:01:58 1996
-Message-ID: <199608150605.IAA15641@ceres.tat.physik.uni-tuebingen.de>
+Message-ID: <6101980e159a38d45ff2a6395b35f811.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608150605.IAA15641@ceres.tat.physik.uni-tuebingen.de>
 Date: Thu, 15 Aug 1996 08:11:37 -0400
 From: Uncle George <gat@superlink.net>
 Subject: Re: UDB: Problems with fdisk
@@ -14779,7 +14990,8 @@ have to read fast though.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ewt@redhat.com Thu Aug 15 08:52:46 1996
-Message-ID: <199608150605.IAA15641@ceres.tat.physik.uni-tuebingen.de>
+Message-ID: <bee31b4eb5516c2c82cdce6847939ed2.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608150605.IAA15641@ceres.tat.physik.uni-tuebingen.de>
 Date: Thu, 15 Aug 1996 08:51:50 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: Setting time doesn't stick
@@ -14813,7 +15025,8 @@ Erik
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From cruff@niwot.scd.ucar.EDU Thu Aug 15 09:52:58 1996
-Message-ID: <199608151352.HAA10049@newmaroon>
+Message-ID: <349eac3000adc371753854faf38cad74.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608151352.HAA10049@newmaroon>
 Date: Thu, 15 Aug 1996 07:52:40 -0600 (MDT)
 From: Craig Ruff <cruff@niwot.scd.ucar.EDU>
 Subject: Re: Re[2]: Alpha Linux Quake
@@ -14850,7 +15063,8 @@ but that just makes things worse.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From zeus@msx2.pha.jhu.edu Thu Aug 15 11:12:52 1996
-Message-ID: <199608151352.HAA10049@newmaroon>
+Message-ID: <c8b014ffc4a44c7b0556d60b853ba617.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608151352.HAA10049@newmaroon>
 Date: Thu, 15 Aug 1996 11:12:25 -0400 (EDT)
 From: Jeffrey M. Odom <zeus@msx2.pha.jhu.edu>
 Subject: Re: Setting time doesn't stick
@@ -14930,7 +15144,8 @@ koenig@tat.physik.uni-tuebingen.de                     ^^^^^       ^^^^^
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From rusling@linux.reo.dec.com Thu Aug 15 11:30:55 1996
-Message-ID: <199608151628.QAA10287@linux.reo.dec.com>
+Message-ID: <d64f876725d25ec8c1d2d606955c394e.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608151628.QAA10287@linux.reo.dec.com>
 Date: Thu, 15 Aug 1996 16:28:28 GMT
 From: David A Rusling <rusling@linux.reo.dec.com>
 Subject: repeating keys, or rather not
@@ -14949,7 +15164,8 @@ weeks so if you want me to fix something then shout now...
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From zen@digitalf.com Thu Aug 15 11:38:30 1996
-Message-ID: <199608151628.QAA10287@linux.reo.dec.com>
+Message-ID: <550ec1172f587ba96bdd76858d8b9c70.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608151628.QAA10287@linux.reo.dec.com>
 Date: Thu, 15 Aug 1996 08:40:10 -0700
 From: Robert Hendley <zen@digitalf.com>
 Subject: Re: repeating keys, or rather not
@@ -15244,7 +15460,8 @@ JP
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ajo@ludd.luth.se Thu Aug 15 16:56:41 1996
-Message-ID: <199608152055.WAA13779@father.ludd.luth.se>
+Message-ID: <09d9eb1e4aa343eeb6d35c26b7592a59.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608152055.WAA13779@father.ludd.luth.se>
 Date: Thu, 15 Aug 1996 22:55:33 +0200 (MET DST)
 From: Andreas Johansson <ajo@ludd.luth.se>
 Subject: Re: 3c509 AXP support
@@ -15285,7 +15502,8 @@ but a quick-and-dirty hack, but it works on my noname 233 MHz.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From pp000081@interramp.com Thu Aug 15 17:14:26 1996
-Message-ID: <199608152055.WAA13779@father.ludd.luth.se>
+Message-ID: <db5d8b44dcc4bd8dfcc0a314e3e4e455.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608152055.WAA13779@father.ludd.luth.se>
 Date: Thu, 15 Aug 1996 17:01:29 -0400
 From: Ted Wolf Jr <pp000081@interramp.com>
 Subject: Milo Problems
@@ -15318,7 +15536,8 @@ ted@usa.net
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From scall@ccnet.com Thu Aug 15 17:17:27 1996
-Message-ID: <199608152055.WAA13779@father.ludd.luth.se>
+Message-ID: <c51bfc3da25d95d440271f9b6712c0a5.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608152055.WAA13779@father.ludd.luth.se>
 Date: Thu, 15 Aug 1996 14:17:00 -0700 (PDT)
 From: Scott Call <scall@ccnet.com>
 Subject: that darn crtbegin.o
@@ -15348,7 +15567,8 @@ safe, for you can watch both of his.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From miquels@cistron.nl Thu Aug 15 17:19:43 1996
-Message-ID: <199608152118.XAA29214@picard.cistron.nl>
+Message-ID: <f3613f96a686c2b5796fa61e7e559ac8.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608152118.XAA29214@picard.cistron.nl>
 Date: Thu, 15 Aug 1996 23:18:36 +0200 (MET DST)
 From: Miquel van Smoorenburg <miquels@cistron.nl>
 Subject: More about the RTC (Real Time Clock).
@@ -15403,7 +15623,8 @@ miquels@het.net | Tel: +31-172-419445 (Voice) 430979 (Fax) 442580 (Data)
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ewt@redhat.com Thu Aug 15 17:21:52 1996
-Message-ID: <199608152118.XAA29214@picard.cistron.nl>
+Message-ID: <1126e601420676b4abeea4a6e96ab7fd.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608152118.XAA29214@picard.cistron.nl>
 Date: Thu, 15 Aug 1996 17:20:47 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: that darn crtbegin.o
@@ -15432,7 +15653,8 @@ Erik
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From andreas@karlsberg.usask.ca Thu Aug 15 17:52:07 1996
-Message-ID: <199608152141.PAA04049@karlsberg.usask.ca>
+Message-ID: <ba8654629f292b02e93873fa6a22b1e3.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608152141.PAA04049@karlsberg.usask.ca>
 Date: Thu, 15 Aug 1996 15:41:38 -0600 (CST)
 From: Andreas Schiffler <andreas@karlsberg.usask.ca>
 Subject: Linux running on AlphaStation 500/333?
@@ -15464,7 +15686,8 @@ Regards
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From tljlb@tomserver.phys.ttu.edu Thu Aug 15 18:07:03 1996
-Message-ID: <199608152141.PAA04049@karlsberg.usask.ca>
+Message-ID: <34c76142f6ffc840d93e1ba8c721be15.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608152141.PAA04049@karlsberg.usask.ca>
 Date: Thu, 15 Aug 1996 17:05:52 -0500 (CDT)
 From: Lee Burnside <tljlb@tomserver.phys.ttu.edu>
 Subject: 2.0 kernel upgrade
@@ -15483,7 +15706,8 @@ my own.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From invid@optera.com Thu Aug 15 19:15:17 1996
-Message-ID: <199608152141.PAA04049@karlsberg.usask.ca>
+Message-ID: <6fc48b1b421718b2e31ae65c70783c7c.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608152141.PAA04049@karlsberg.usask.ca>
 Date: Thu, 15 Aug 1996 19:14:58 -0400 (EDT)
 From: Joshua M. Thompson <invid@optera.com>
 Subject: UDB Ethernet problem, part 2
@@ -15818,7 +16042,8 @@ http://www.optera.com/~invid | We stand between the Candle and the Star
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From tmw20@cyberelk.demon.co.uk Thu Aug 15 20:23:06 1996
-Message-ID: <199608152141.PAA04049@karlsberg.usask.ca>
+Message-ID: <be07ff2bd5a9709229add6dc7ae82613.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608152141.PAA04049@karlsberg.usask.ca>
 Date: Fri, 16 Aug 1996 00:53:18 +0100 (BST)
 From: Tim Waugh <tmw20@cyberelk.demon.co.uk>
 Subject: Re: UDB: Problems with fdisk
@@ -16077,7 +16302,8 @@ Littleton, MA 01460-1407                decnet: tallis::jestabro
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From koyama@infocity.co.jp Thu Aug 15 21:59:50 1996
-Message-ID: <199608160158.KAA11560@antenna.infocity.co.jp>
+Message-ID: <bb0b6b1867066147305c3ceb12e30f7a.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608160158.KAA11560@antenna.infocity.co.jp>
 Date: Fri, 16 Aug 1996 10:58:43 +0900
 From: Koyama Tadayoshi <koyama@infocity.co.jp>
 Subject: Re: UDB: Problems with fdisk
@@ -16098,7 +16324,8 @@ style partitioning (or unexistance of partitioning?).
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ewt@redhat.com Thu Aug 15 23:35:00 1996
-Message-ID: <199608160158.KAA11560@antenna.infocity.co.jp>
+Message-ID: <25954c3b758798187f388db39538a7b2.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608160158.KAA11560@antenna.infocity.co.jp>
 Date: Thu, 15 Aug 1996 23:34:31 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: 2.0 kernel upgrade
@@ -16227,7 +16454,8 @@ You might try "make boot"
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From maurice@ellpspace.math.ualberta.ca Fri Aug 16 01:29:42 1996
-Message-ID: <m0urHSR-000MjJC@ellpspace.math.ualberta.ca>
+Message-ID: <f5edc5f7834e55a440c2c5d5628b0ccd.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0urHSR-000MjJC@ellpspace.math.ualberta.ca>
 Date: Thu, 15 Aug 96 23:28 MDT
 From: Maurice Hilarius <maurice@ellpspace.math.ualberta.ca>
 Subject: fun with EB164 ( EBP41AN )
@@ -16276,7 +16504,8 @@ Cheers,
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From syzygy@mcs.net Fri Aug 16 01:33:37 1996
-Message-ID: <m0urHSR-000MjJC@ellpspace.math.ualberta.ca>
+Message-ID: <87adf02209c1bb4fd413933b61b8ec5d.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0urHSR-000MjJC@ellpspace.math.ualberta.ca>
 Date: Fri, 16 Aug 1996 00:31:59 -0500 (CDT)
 From: Christopher S. Rider <syzygy@mcs.net>
 Subject: UBD scsi terminator power questions
@@ -16299,7 +16528,8 @@ to know if the 4221's default of supplying terminator power to pin
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From netman@szem.szeg.matav.hu Fri Aug 16 01:42:30 1996
-Message-ID: <m0urHSR-000MjJC@ellpspace.math.ualberta.ca>
+Message-ID: <bfe603a59754291fbd748902543e0152.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <m0urHSR-000MjJC@ellpspace.math.ualberta.ca>
 Date: Fri, 16 Aug 1996 07:41:45 +0200
 From: Mihaly HOMONNAI <netman@szem.szeg.matav.hu>
 Subject: Re: 3c509 AXP support
@@ -16470,7 +16700,8 @@ koenig@tat.physik.uni-tuebingen.de                     ^^^^^       ^^^^^
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From rusling@linux.reo.dec.com Fri Aug 16 03:48:27 1996
-Message-ID: <199608160845.JAA00318@win31.reo.dec.com>
+Message-ID: <7b2bf43e968771c4a3174912e51c7d43.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608160845.JAA00318@win31.reo.dec.com>
 Date: Fri, 16 Aug 1996 09:45:16 +0100
 From: David A Rusling <rusling@linux.reo.dec.com>
 Subject: Re: Milo Problems
@@ -16496,7 +16727,8 @@ Linux, Alpha, StrongArm, PCI		Tel: UK-(0)1734-204380
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From torvalds@cs.Helsinki.FI Fri Aug 16 05:07:25 1996
-Message-ID: <199608160845.JAA00318@win31.reo.dec.com>
+Message-ID: <ac1261961f67f98c571f366a853ecb06.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608160845.JAA00318@win31.reo.dec.com>
 Date: Fri, 16 Aug 1996 12:05:14 +0300 (EET DST)
 From: Linus Torvalds <torvalds@cs.Helsinki.FI>
 Subject: Re: 3c509 AXP support
@@ -16518,7 +16750,8 @@ Does "udelay(1)" work for you? That would be a better macro.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From macbnr@saratoga.compassnet.com Fri Aug 16 07:51:13 1996
-Message-ID: <199608161145.GAA14664@saratoga.compassnet.com>
+Message-ID: <e6b002ecf7dc2cf311bf110eeadd6b6c.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608161145.GAA14664@saratoga.compassnet.com>
 Date: Fri, 16 Aug 96 06:48:10 -0500
 From: Brian Walters <macbnr@saratoga.compassnet.com>
 Subject: Re: UDB Firmware Update Available on the Net
@@ -16554,7 +16787,8 @@ http://www.compassnet.com/~macbnr/bill_in_hell.html Joke about Bill Gates
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From oquinn@dev-null.com Fri Aug 16 08:18:37 1996
-Message-ID: <199608161145.GAA14664@saratoga.compassnet.com>
+Message-ID: <ab1b49487891f957832ac32d679862a3.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608161145.GAA14664@saratoga.compassnet.com>
 Date: Fri, 16 Aug 1996 07:26:47 -0500
 From: Jim O'Quinn <oquinn@dev-null.com>
 Subject: hardware (memory) question
@@ -16578,7 +16812,8 @@ http://www.dev-null.com            Run Damn It, Run
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From tljlb@tomserver.phys.ttu.edu Fri Aug 16 09:20:36 1996
-Message-ID: <199608161145.GAA14664@saratoga.compassnet.com>
+Message-ID: <76c5cc005fa323e7d63882ac50316547.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608161145.GAA14664@saratoga.compassnet.com>
 Date: Fri, 16 Aug 1996 08:19:19 -0500 (CDT)
 From: Lee Burnside <tljlb@tomserver.phys.ttu.edu>
 Subject: Re: 2.0 kernel upgrade
@@ -16608,7 +16843,8 @@ only an issue with the EB164;  any ideas?
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ewt@redhat.com Fri Aug 16 09:55:15 1996
-Message-ID: <199608161145.GAA14664@saratoga.compassnet.com>
+Message-ID: <2afcab84638fece103e7affe5cf8e5b3.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608161145.GAA14664@saratoga.compassnet.com>
 Date: Fri, 16 Aug 1996 09:54:53 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: 2.0 kernel upgrade
@@ -16634,7 +16870,8 @@ Erik
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ewt@redhat.com Fri Aug 16 09:59:06 1996
-Message-ID: <199608161145.GAA14664@saratoga.compassnet.com>
+Message-ID: <b5de6cb316008f00d70f32cf36c9dbb8.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608161145.GAA14664@saratoga.compassnet.com>
 Date: Fri, 16 Aug 1996 09:58:30 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: X patches
@@ -16669,7 +16906,8 @@ Erik
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From budke@ringo.agency.com Fri Aug 16 10:43:17 1996
-Message-ID: <199608161447.KAA14825@ringo.agency.com>
+Message-ID: <235a16c6bbb15eb3631f9127b20510ad.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608161447.KAA14825@ringo.agency.com>
 Date: Fri, 16 Aug 1996 10:47:51 -0400 (EDT)
 From: Budke <budke@ringo.agency.com>
 Subject: Apache 1.1.1 anyone get it compiled?
@@ -16689,7 +16927,8 @@ Page:(800)211-3819
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From zen@digitalf.com Fri Aug 16 11:11:57 1996
-Message-ID: <199608161447.KAA14825@ringo.agency.com>
+Message-ID: <101835bac6275b57312d79aaabd8d191.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608161447.KAA14825@ringo.agency.com>
 Date: Fri, 16 Aug 1996 08:11:16 -0700
 From: Robert Hendley <zen@digitalf.com>
 Subject: Basic Install ?
@@ -16723,7 +16962,8 @@ Thank You !
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ewt@redhat.com Fri Aug 16 11:23:39 1996
-Message-ID: <199608161447.KAA14825@ringo.agency.com>
+Message-ID: <b31a2281383700b280f5d6bdd55aac78.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608161447.KAA14825@ringo.agency.com>
 Date: Fri, 16 Aug 1996 11:20:36 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: 2.0 kernel upgrade
@@ -16752,7 +16992,8 @@ Erik
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From tljlb@tomserver.phys.ttu.edu Fri Aug 16 11:40:12 1996
-Message-ID: <199608161447.KAA14825@ringo.agency.com>
+Message-ID: <d0a2f8f8557feea02fad66acc41c1bc7.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608161447.KAA14825@ringo.agency.com>
 Date: Fri, 16 Aug 1996 10:32:38 -0500 (CDT)
 From: Lee Burnside <tljlb@tomserver.phys.ttu.edu>
 Subject: Re: 2.0 kernel upgrade
@@ -16778,7 +17019,8 @@ we got the Alphas, but somehow forgot.  Again, thanks many.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From topcat@ns.net Fri Aug 16 11:51:03 1996
-Message-ID: <199608161447.KAA14825@ringo.agency.com>
+Message-ID: <b4f1e29883a55332f4f2e9effadc7d28.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608161447.KAA14825@ringo.agency.com>
 Date: Fri, 16 Aug 1996 08:47:38 +0000
 From: Tim Barthel <topcat@ns.net>
 Subject: Re: Setting time doesn't stick
@@ -16817,7 +17059,8 @@ topcat@ns.net
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From macbnr@compassnet.com Fri Aug 16 11:57:27 1996
-Message-ID: <199608161447.KAA14825@ringo.agency.com>
+Message-ID: <8e1f3823397cf8aaa2049d7b96d3e85b.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608161447.KAA14825@ringo.agency.com>
 Date: Fri, 16 Aug 1996 11:07:21 -0500
 From: Brian <macbnr@compassnet.com>
 Subject: Re: Basic Install ?
@@ -16853,7 +17096,8 @@ _______________________________________________________________________Brian Wal
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From olympia@naih1p8.nai.net Fri Aug 16 12:18:20 1996
-Message-ID: <23082748.u8t20e.59852-olympia@naih1p8.nai.net>
+Message-ID: <2b418d7738032a1df2e10e3182997404.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <23082748.u8t20e.59852-olympia@naih1p8.nai.net>
 Date: Fri, 16 Aug 96 12:16:21
 From: Jonathan Zimmitti <olympia@naih1p8.nai.net>
 Subject: Re: Interesting Kernel Compiling Debacle (newbie)
@@ -16890,7 +17134,8 @@ olympia@nai.net
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ewt@redhat.com Fri Aug 16 12:21:28 1996
-Message-ID: <23082748.u8t20e.59852-olympia@naih1p8.nai.net>
+Message-ID: <0a2286d94eed70b98bc2b1a515deb5b0.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <23082748.u8t20e.59852-olympia@naih1p8.nai.net>
 Date: Fri, 16 Aug 1996 12:18:57 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: Basic Install ?
@@ -16956,7 +17201,8 @@ http://www.wilpaterson.edu  would get equally worthless prizes in the end.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From scottw@frontier.wilpaterson.edu Fri Aug 16 12:45:52 1996
-Message-ID: <Pine.LNX.3.95.960816123738.204D-100000@alphabits.spatz.com>
+Message-ID: <46cdd6ed03aeb07d5bd18f7e5a2dba7e.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <Pine.LNX.3.95.960816123738.204D-100000@alphabits.spatz.com>
 Date: Fri, 16 Aug 1996 12:39:27 -0400 (EDT)
 From: Scott D. Webster <scottw@frontier.wilpaterson.edu>
 Subject: Re: Interesting Kernel Compiling Debacle (newbie)
@@ -16985,7 +17231,8 @@ http://www.wilpaterson.edu  would get equally worthless prizes in the end.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From zen@digitalf.com Fri Aug 16 12:50:14 1996
-Message-ID: <Pine.LNX.3.95.960816123738.204D-100000@alphabits.spatz.com>
+Message-ID: <70abfcc27de82e125e78bd751e0eea61.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <Pine.LNX.3.95.960816123738.204D-100000@alphabits.spatz.com>
 Date: Fri, 16 Aug 1996 09:42:25 -0700
 From: Robert Hendley <zen@digitalf.com>
 Subject: Re: Basic Install ?
@@ -17017,7 +17264,8 @@ a:" is not the correct call to make the boot disk for linux itself ?
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From davidm@AZStarNet.com Fri Aug 16 12:56:23 1996
-Message-ID: <199608161642.JAA23430@panda.azstarnet.com>
+Message-ID: <8249603409e298d978c1f51759271e71.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608161642.JAA23430@panda.azstarnet.com>
 Date: Fri, 16 Aug 1996 09:42:10 -0700
 From: David Mosberger-Tang <davidm@AZStarNet.com>
 Subject: Re: X patches
@@ -17069,7 +17317,8 @@ servers, so I'm not familiar with what it needs.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From zen@digitalf.com Fri Aug 16 12:59:47 1996
-Message-ID: <199608161642.JAA23430@panda.azstarnet.com>
+Message-ID: <0cf7a5e6ef783036e346ec4bff97fcb9.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608161642.JAA23430@panda.azstarnet.com>
 Date: Fri, 16 Aug 1996 09:49:34 -0700
 From: Robert Hendley <zen@digitalf.com>
 Subject: Re: Basic Install ?
@@ -17119,7 +17368,8 @@ dos    copy noname.img neither disk will seem to work
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From scall@ccnet.com Fri Aug 16 13:02:50 1996
-Message-ID: <199608161642.JAA23430@panda.azstarnet.com>
+Message-ID: <bb21c29e091409076ca89ac9373c22d4.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608161642.JAA23430@panda.azstarnet.com>
 Date: Fri, 16 Aug 1996 09:50:18 -0700
 From: Scott Call <scall@ccnet.com>
 Subject: ELF/Shared Libs is GREAT! :)
@@ -17151,7 +17401,8 @@ Thanks for your time.
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From zen@digitalf.com Fri Aug 16 13:08:28 1996
-Message-ID: <199608161642.JAA23430@panda.azstarnet.com>
+Message-ID: <0121a9cad2a0a98f728bf122077c66a1.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608161642.JAA23430@panda.azstarnet.com>
 Date: Fri, 16 Aug 1996 09:58:26 -0700
 From: Robert Hendley <zen@digitalf.com>
 Subject: Adventures by Robert
@@ -17167,7 +17418,8 @@ Thanks Robert
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From ewt@redhat.com Fri Aug 16 13:09:47 1996
-Message-ID: <199608161642.JAA23430@panda.azstarnet.com>
+Message-ID: <cc6ee79a9ab2821bd1f902877d3caa87.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608161642.JAA23430@panda.azstarnet.com>
 Date: Fri, 16 Aug 1996 12:56:42 -0400 (EDT)
 From: Erik Troan <ewt@redhat.com>
 Subject: Re: Basic Install ?
@@ -17212,7 +17464,8 @@ Hola, Linux at 0.5 Gigahertz---now we're getting somewhere!  ;-)
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From davidm@AZStarNet.com Fri Aug 16 13:16:50 1996
-Message-ID: <199608161707.KAA23458@panda.azstarnet.com>
+Message-ID: <b1a377fef43cdc976b8ea2566088d2df.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608161707.KAA23458@panda.azstarnet.com>
 Date: Fri, 16 Aug 1996 10:07:08 -0700
 From: David Mosberger-Tang <davidm@AZStarNet.com>
 Subject: Re: ELF/Shared Libs is GREAT! :)
@@ -17237,7 +17490,8 @@ OSF/1 version remains unaffected).
 To unsubscribe: mail -s unsubscribe axp-list-request@redhat.com < /dev/null
 
 From zen@digitalf.com Fri Aug 16 13:19:45 1996
-Message-ID: <199608161707.KAA23458@panda.azstarnet.com>
+Message-ID: <79828c339f594272bef82bee42232daa.axp-list@archive.invalid>
+X-Archive-Original-Message-ID: <199608161707.KAA23458@panda.azstarnet.com>
 Date: Fri, 16 Aug 1996 10:16:27 -0700
 From: Robert Hendley <zen@digitalf.com>
 Subject: Re: Basic Install ?
