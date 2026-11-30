@@ -18,6 +18,8 @@ date from Date:, or the epoch for undated messages), and body lines matching
 separator (public-inbox, mutt) then split correctly, and the original dump
 text is recovered by dropping the date and one ">".
 
+The output still contains spam; run remove-spam.py afterwards.
+
 Usage: fetch-usenet-archive-mbox.py <group> <out-dir>
 """
 import datetime

@@ -383,6 +383,11 @@ so comp.* groups come from `usenet-comp` and the biz.digital.* groups from
   Unparseable dates go to `googlegroups-undated.mbox` for manual triage.
 - Message-ID present on most but not all messages (~1% missing in
   comp.sys.dec).
+- Spam (sex sites, make-money-fast chains, drug ads, and the 2004
+  "matt parker" floods, with their replies) is removed afterwards by
+  `remove-spam.py`, which drops the messages listed in
+  `spam-messages.tsv` and leaves the rest byte for byte. Rerun it after
+  refetching a group.
 
 **Coverage and undated fraction:**
 | Group | Months | Messages | Undated |
