@@ -1,4 +1,4 @@
-From 6908322956915678556
+From 6908322956915678556 Sun Dec 11 02:33:17 2011
 X-Google-Thread: fdd80,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,9c914b94071198b2
@@ -45,7 +45,7 @@ Did the PDP-11 cross assembler work on both Tops-10 and TOPS-20?
 	Johnny
 
 
-From -1411297662451763693
+From -1411297662451763693 Sun Dec 11 04:01:50 2011
 X-Google-Thread: d180ab3bd8,9c914b94071198b2
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -98,7 +98,7 @@ http://en.wikipedia.org/wiki/TOPS-20
 Ian
 
 
-From -4358389561335369200
+From -4358389561335369200 Sun Dec 11 04:09:59 2011
 X-Google-Thread: fdd80,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Thread: ffc31,9c914b94071198b2
@@ -161,7 +161,7 @@ good enough for many things.
 	Johnny
 
 
-From 5110795670013583681
+From 5110795670013583681 Sun Dec 11 06:22:14 2011
 X-Google-Thread: 1164f8,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -235,7 +235,7 @@ were able to reflect the other details of the EMT calls.
 Ian
 
 
-From 3350687042213677601
+From 3350687042213677601 Sun Dec 11 06:41:29 2011
 X-Google-Thread: fdd80,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,9c914b94071198b2
@@ -323,7 +323,7 @@ in the hardware development cycle.
 Ian
 
 
-From -2220403959389661076
+From -2220403959389661076 Mon Dec 12 01:52:25 2011
 X-Google-Thread: fdd80,ad1d10b21e2642a4,start
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,ad1d10b21e2642a4,start
@@ -367,7 +367,7 @@ both the bit and pdf sections, but there was nothing there.
 Jerome Fine
 
 
-From -8314287860721054088
+From -8314287860721054088 Mon Dec 12 06:28:31 2011
 X-Google-Thread: fdd80,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,9c914b94071198b2
@@ -432,7 +432,7 @@ TOPS-20 using PA1050, because I've been there and done that...
 
 
 
-From 2730634357695443050
+From 2730634357695443050 Mon Dec 12 06:29:19 2011
 X-Google-Thread: fdd80,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,9c914b94071198b2
@@ -497,7 +497,7 @@ TOPS-20 using PA1050, because I've been there and done that...
 
 
 
-From -7339798909349208054
+From -7339798909349208054 Mon Dec 12 10:32:29 2011
 X-Google-Thread: ffc31,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,9c914b94071198b2
@@ -560,7 +560,7 @@ hiseg memory in Tops-10.
 	Johnny
 
 
-From 9021341283575995068
+From 9021341283575995068 Mon Dec 12 14:21:48 2011
 X-Google-Thread: 1164f8,281aa1c3eb5c3a8b
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -604,7 +604,7 @@ In article <35eb6df2-22ad-4734-9476-3f8dc052f94d@i6g2000vbh.googlegroups.com>, J
 
 
 
-From 2424342939068977315
+From 2424342939068977315 Mon Dec 12 14:27:40 2011
 X-Google-Thread: 1164f8,281aa1c3eb5c3a8b
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -641,7 +641,7 @@ In article <mddpqfws9fj.fsf@panix5.panix.com>, Rich Alderson <news@alderson.user
 
 
 
-From 3879369439279192393
+From 3879369439279192393 Mon Dec 12 14:31:44 2011
 X-Google-Thread: fdd80,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,9c914b94071198b2
@@ -692,7 +692,7 @@ In article <jc14pd$31j$2@Iltempo.Update.UU.SE>, Johnny Billquist <bqt@softjar.se
 
 
 
-From 6082016470250787002
+From 6082016470250787002 Mon Dec 12 15:58:28 2011
 X-Google-Thread: 1164f8,281aa1c3eb5c3a8b
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -745,7 +745,7 @@ VT52-compatibility mode you can switch in to does not really change this.
 	Johnny
 
 
-From -4186548157957702352
+From -4186548157957702352 Mon Dec 12 20:58:03 2011
 X-Google-Thread: 1164f8,281aa1c3eb5c3a8b
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -794,7 +794,7 @@ And lots of things with 10 aren't.
 
 
 
-From -5784241904352970439
+From -5784241904352970439 Tue Dec 13 13:03:21 2011
 X-Google-Thread: fdd80,ad1d10b21e2642a4
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,ad1d10b21e2642a4
@@ -861,7 +861,7 @@ mind). There were diags for some of these, though finding an engineer
 who knew what to do with a voltmeter and a trimpot wasn't always easy.
 
 
-From -4650638701205524298
+From -4650638701205524298 Tue Dec 13 14:20:42 2011
 X-Google-Thread: 1164f8,281aa1c3eb5c3a8b
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -902,7 +902,7 @@ In article <jc58b4$to5$1@Iltempo.Update.UU.SE>, Johnny Billquist <bqt@softjar.se
 
 
 
-From 5766142887736094949
+From 5766142887736094949 Tue Dec 13 14:40:13 2011
 X-Google-Thread: fdd80,ad1d10b21e2642a4
 X-Google-NewGroupId: yes
 X-Google-Thread: ffc31,ad1d10b21e2642a4
@@ -996,7 +996,7 @@ pretty easy to convert. There may be others.
 Ian
 
 
-From 214894712625022289
+From 214894712625022289 Tue Dec 13 15:33:45 2011
 X-Google-Thread: 1164f8,281aa1c3eb5c3a8b
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -1063,7 +1063,7 @@ things I remember offhand.
 	Johnny
 
 
-From -1799700370924170097
+From -1799700370924170097 Tue Dec 13 17:18:03 2011
 X-Google-Thread: fdd80,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,9c914b94071198b2
@@ -1124,7 +1124,7 @@ and their own stuff.
 I'll forward the MACROM.MAC file to you shortly.
 
 
-From -3452249079078099164
+From -3452249079078099164 Tue Dec 13 20:45:50 2011
 X-Google-Thread: 1164f8,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -1169,7 +1169,7 @@ Rich Alderson                                   news@alderson.users.panix.com
     to take up his pen/and essay to place his meagre words upon the page...
 
 
-From 1413571175403598443
+From 1413571175403598443 Tue Dec 13 21:51:26 2011
 X-Google-Thread: fdd80,ad1d10b21e2642a4
 X-Google-NewGroupId: yes
 X-Google-Thread: ffc31,ad1d10b21e2642a4
@@ -1364,7 +1364,7 @@ Jerome Fine<br>
 
 --------------030102060102010706030102--
 
-From 2410545385592412896
+From 2410545385592412896 Thu Dec 15 15:44:33 2011
 X-Google-Thread: fdd80,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,9c914b94071198b2
@@ -1439,7 +1439,7 @@ Many thanks...
 Ian
 
 
-From -7359394326705448686
+From -7359394326705448686 Mon Dec 19 15:32:55 2011
 X-Google-Thread: fdd80,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Thread: ffc31,9c914b94071198b2
@@ -1518,7 +1518,7 @@ Digital had it then.  Don't you wish you could buy it now!
               pechter-at-pechter.dyndns.org
 
 
-From -6466340219120976202
+From -6466340219120976202 Tue Dec 20 13:51:51 2011
 X-Google-Thread: fdd80,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,9c914b94071198b2
@@ -1615,7 +1615,7 @@ developed under TOPS.
 Ian
 
 
-From 8468952224374882562
+From 8468952224374882562 Tue Dec 20 20:50:10 2011
 X-Google-Thread: fdd80,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Thread: ffc31,9c914b94071198b2
@@ -1764,7 +1764,7 @@ email: bqt@softjar.se             ||  Reading murder books
 pdp is alive!                     ||  tryin' to stay hip" - B. Idol
 
 
-From 4115617270774436770
+From 4115617270774436770 Tue Dec 20 21:16:36 2011
 X-Google-Thread: fdd80,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,9c914b94071198b2
@@ -1873,7 +1873,7 @@ http://www.bitsavers.org/pdf/dec/pdp11/xxdp/fiche/AH-S867A-MC_XXDP+_fileStruct_A
 
 
 
-From -3518672870910338711
+From -3518672870910338711 Fri Dec 23 12:11:14 2011
 X-Google-Thread: fdd80,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Thread: ffc31,9c914b94071198b2
@@ -2037,7 +2037,7 @@ Perhaps there was an extended in-house version of FLX.
 Ian
 
 
-From 7083478697573355345
+From 7083478697573355345 Fri Dec 23 23:46:57 2011
 X-Google-Thread: fdd80,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Thread: ffc31,9c914b94071198b2
@@ -2178,7 +2178,7 @@ FLX do not understand it.
 	Johnny
 
 
-From -4602851578351943243
+From -4602851578351943243 Sat Dec 24 14:27:02 2011
 X-Google-Thread: fdd80,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,9c914b94071198b2
@@ -2324,7 +2324,7 @@ unclear that DOS-11 ever supported DL:).
 Ian
 
 
-From 5844953204863426724
+From 5844953204863426724 Sat Dec 24 14:38:56 2011
 X-Google-Thread: fdd80,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,9c914b94071198b2
@@ -2483,7 +2483,7 @@ word/characters.
 Ian
 
 
-From -1025878582546131023
+From -1025878582546131023 Tue Dec 27 23:24:10 2011
 X-Google-Thread: fdd80,95c44e0344e4f0c5,start
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,95c44e0344e4f0c5,start
@@ -2524,7 +2524,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From -207362909185532314
+From -207362909185532314 Wed Dec 28 13:32:55 2011
 X-Google-Thread: 1164f8,95c44e0344e4f0c5
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -2565,7 +2565,7 @@ All your spirit rack abuses, come to haunt you back by day.
 All your Byzantine excuses, given time, given you away.
 
 
-From -7701614088793620184
+From -7701614088793620184 Wed Dec 28 16:08:36 2011
 X-Google-Thread: 1164f8,95c44e0344e4f0c5
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -2627,7 +2627,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From 5983719942525759252
+From 5983719942525759252 Wed Dec 28 16:49:18 2011
 X-Google-Thread: 1164f8,95c44e0344e4f0c5
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -2689,7 +2689,7 @@ All your spirit rack abuses, come to haunt you back by day.
 All your Byzantine excuses, given time, given you away.
 
 
-From -6353686766474789092
+From -6353686766474789092 Wed Dec 28 17:31:07 2011
 X-Google-Thread: 1164f8,95c44e0344e4f0c5
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -2772,7 +2772,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From -8550942278464592211
+From -8550942278464592211 Wed Dec 28 18:41:04 2011
 X-Google-Thread: 1164f8,95c44e0344e4f0c5
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -2817,7 +2817,7 @@ All your spirit rack abuses, come to haunt you back by day.
 All your Byzantine excuses, given time, given you away.
 
 
-From -6606195574132988528
+From -6606195574132988528 Thu Dec 29 00:39:12 2011
 X-Google-Thread: 1164f8,95c44e0344e4f0c5
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -2854,7 +2854,7 @@ they will erase eventually, and in sunlight even faster.
 -- glen
 
 
-From 4822014254665287375
+From 4822014254665287375 Thu Dec 29 01:55:56 2011
 X-Google-Thread: 1164f8,95c44e0344e4f0c5
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -2917,7 +2917,7 @@ On 12.28.2011 7:39 PM, glen herrmannsfeldt wrote:
 
 
 
-From -5671741144304342148
+From -5671741144304342148 Thu Dec 29 12:32:52 2011
 X-Google-Thread: 1164f8,95c44e0344e4f0c5
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -2984,7 +2984,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From 5948073318066834384
+From 5948073318066834384 Thu Dec 29 19:41:36 2011
 X-Google-Thread: fdd80,95c44e0344e4f0c5
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,95c44e0344e4f0c5
@@ -3048,7 +3048,7 @@ on the comparator, to verify that there is sufficient charge.
 -- glen
 
 
-From 1965791232621823563
+From 1965791232621823563 Thu Dec 29 21:35:33 2011
 X-Google-Thread: 1164f8,95c44e0344e4f0c5
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -3130,7 +3130,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From -1601702936602304372
+From -1601702936602304372 Fri Dec 30 00:47:14 2011
 X-Google-Thread: 1164f8,95c44e0344e4f0c5
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -3216,7 +3216,7 @@ Dave Conroy
 
 
 
-From 6504985345331748076
+From 6504985345331748076 Fri Dec 30 12:25:43 2011
 X-Google-Thread: 1164f8,95c44e0344e4f0c5
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -3302,7 +3302,7 @@ All your spirit rack abuses, come to haunt you back by day.
 All your Byzantine excuses, given time, given you away.
 
 
-From -5419304622704870474
+From -5419304622704870474 Fri Dec 30 19:52:57 2011
 X-Google-Thread: 1164f8,95c44e0344e4f0c5
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -3358,7 +3358,7 @@ used to do in the lab all the time.
 dgc (dgcx@mac.com)
 
 
-From -7862266856873322752
+From -7862266856873322752 Sat Dec 31 20:52:53 2011
 X-Google-Thread: d180ab3bd8,95c44e0344e4f0c5
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -3396,7 +3396,7 @@ In article <347748b2-45a8-48a0-8b8e-eba238316e4e@t14g2000prh.googlegroups.com>, 
 
 
 
-From 5835252937199051253
+From 5835252937199051253 Sat Dec 31 22:09:45 2011
 X-Google-Thread: d180ab3bd8,95c44e0344e4f0c5
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -3447,7 +3447,7 @@ All your spirit rack abuses, come to haunt you back by day.
 All your Byzantine excuses, given time, given you away.
 
 
-From -2660686863236560548
+From -2660686863236560548 Sun Jan  1 00:28:47 2012
 X-Google-Thread: fdd80,8b103f093296ac65
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,a7bab3883869b4aa,start
@@ -3659,7 +3659,7 @@ Jerome Fine<br>
 
 --------------050400080201000002070302--
 
-From -5365724761826455941
+From -5365724761826455941 Sun Jan  1 00:35:45 2012
 X-Google-Thread: fdd80,8b103f093296ac65
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,a7bab3883869b4aa
@@ -3837,7 +3837,7 @@ Jerome Fine<br>
 
 --------------030005060005070406030808--
 
-From 4873997060374482136
+From 4873997060374482136 Fri Dec  2 16:07:45 2011
 X-Google-Thread: 1164f8,b6c82a3750bbff2a,start
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -3886,7 +3886,7 @@ Thanks for considering this.
 John
 
 
-From 8597936223494417268
+From 8597936223494417268 Fri Dec  2 17:23:33 2011
 X-Google-Thread: 1164f8,b6c82a3750bbff2a
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -3952,7 +3952,7 @@ take all sizes).
 	Johnny
 
 
-From -2251573985282328270
+From -2251573985282328270 Fri Dec  2 17:49:57 2011
 X-Google-Thread: 1164f8,b6c82a3750bbff2a
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -4011,7 +4011,7 @@ Use the BIG mirror service in the UK:
 *lightning protection* - a w_tom conductor
 
 
-From -679066510198650818
+From -679066510198650818 Sat Dec  3 01:59:26 2011
 X-Google-Thread: 1164f8,b6c82a3750bbff2a
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -4051,7 +4051,7 @@ roger ivie
 rivie@ridgenet.net
 
 
-From -8123479322362449272
+From -8123479322362449272 Sat Dec  3 15:10:32 2011
 X-Google-Thread: 1164f8,b6c82a3750bbff2a
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -4091,7 +4091,7 @@ to get it on the net (and available to you).
 "C'est un Nagra. C'est suisse, et tres, tres precis."
 
 
-From 2996958884659368797
+From 2996958884659368797 Mon Dec  5 12:17:17 2011
 X-Google-Thread: 1164f8,7d9263da602796d4,start
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -4137,7 +4137,7 @@ P.S.
 Manuals for old versions of VAX DSM are welcome, too!
 
 
-From 5556883952370965617
+From 5556883952370965617 Mon Dec  5 13:20:56 2011
 X-Google-Thread: d180ab3bd8,9c914b94071198b2,start
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -4178,7 +4178,7 @@ Here's the reference:
 Ian
 
 
-From 8293014557135654067
+From 8293014557135654067 Mon Dec  5 15:08:32 2011
 X-Google-Thread: 1164f8,b6c82a3750bbff2a
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -4249,7 +4249,7 @@ Thanks again.
 John
 
 
-From -5171403600197250987
+From -5171403600197250987 Mon Dec  5 16:47:20 2011
 X-Google-Thread: 1164f8,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -4298,7 +4298,7 @@ tape diagnostics easier.
 	Johnny
 
 
-From 906608341634273964
+From 906608341634273964 Mon Dec  5 18:51:01 2011
 X-Google-Thread: fdd80,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,9c914b94071198b2
@@ -4346,7 +4346,7 @@ load and run the diagnostics.  The diagnostics were assembled on a PDP
 running RSX, a VAX or a TOPS system with a cross assembler.
 
 
-From -5373424509635843813
+From -5373424509635843813 Mon Dec  5 19:31:41 2011
 X-Google-Thread: 1164f8,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -4405,7 +4405,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From 9124525866830871779
+From 9124525866830871779 Mon Dec  5 20:48:44 2011
 X-Google-Thread: 1164f8,b6c82a3750bbff2a
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -4452,7 +4452,7 @@ that was out of alignment, or both.
 -- glen
 
 
-From 8452123563825667984
+From 8452123563825667984 Mon Dec  5 21:20:48 2011
 X-Google-Thread: 1164f8,b6c82a3750bbff2a
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -4500,7 +4500,7 @@ Use the BIG mirror service in the UK:
 *lightning protection* - a w_tom conductor
 
 
-From 5015654591704737362
+From 5015654591704737362 Mon Dec  5 22:12:51 2011
 X-Google-Thread: ffc31,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,9c914b94071198b2
@@ -4559,7 +4559,7 @@ Digital had it then.  Don't you wish you could buy it now!
               pechter-at-pechter.dyndns.org
 
 
-From -3144712191353068096
+From -3144712191353068096 Mon Dec  5 23:04:29 2011
 X-Google-Thread: 1164f8,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -4617,7 +4617,7 @@ Well, there was xteco... :-)
 	Johnny
 
 
-From -8274011799639585631
+From -8274011799639585631 Mon Dec  5 23:04:40 2011
 X-Google-Thread: 1164f8,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -4702,7 +4702,7 @@ Some folk still insist on buying cheap kit on the basis that staff
 time apparently comes for free.
 
 
-From -4636287093430493385
+From -4636287093430493385 Mon Dec  5 23:06:31 2011
 X-Google-Thread: 1164f8,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -4763,7 +4763,7 @@ format DOS-11 used.
 	Johnny
 
 
-From -3067125618785862006
+From -3067125618785862006 Mon Dec  5 23:28:30 2011
 X-Google-Thread: 1164f8,b6c82a3750bbff2a
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -4819,7 +4819,7 @@ reliable than 1600 PE.
 
 
 
-From -4065168746909729371
+From -4065168746909729371 Mon Dec  5 23:40:06 2011
 X-Google-Thread: fdd80,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,9c914b94071198b2
@@ -4874,7 +4874,7 @@ someone might think was a primitive version of BASIC I suppose.
 Tim.
 
 
-From 1093184930507778641
+From 1093184930507778641 Mon Dec  5 23:43:26 2011
 X-Google-Thread: 1164f8,b6c82a3750bbff2a
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -4929,7 +4929,7 @@ Use the BIG mirror service in the UK:
 *lightning protection* - a w_tom conductor
 
 
-From -2546207873772129675
+From -2546207873772129675 Mon Dec  5 23:41:59 2011
 X-Google-Thread: 1164f8,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -4982,7 +4982,7 @@ someone might think was a primitive version of BASIC.
 Tim.
 
 
-From -4595233775429630327
+From -4595233775429630327 Tue Dec  6 02:45:13 2011
 X-Google-Thread: 1164f8,b6c82a3750bbff2a
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -5031,7 +5031,7 @@ back to factory specs.
 "C'est un Nagra. C'est suisse, et tres, tres precis."
 
 
-From 79572747520879436
+From 79572747520879436 Tue Dec  6 02:47:21 2011
 X-Google-Thread: ffc31,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,9c914b94071198b2
@@ -5072,7 +5072,7 @@ framework to load it.  Which someone may have done.
 "C'est un Nagra. C'est suisse, et tres, tres precis."
 
 
-From 5248484165019752811
+From 5248484165019752811 Tue Dec  6 03:33:11 2011
 X-Google-Thread: 1164f8,b6c82a3750bbff2a
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -5119,7 +5119,7 @@ head cleaning operation and tries again.
 -- glen
 
 
-From 3025592812778813905
+From 3025592812778813905 Tue Dec  6 05:55:22 2011
 X-Google-Thread: fdd80,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,9c914b94071198b2
@@ -5180,7 +5180,7 @@ XXDP as a papertape loader for BASIC/PTS.
 Ian
 
 
-From -8608644800795291962
+From -8608644800795291962 Tue Dec  6 11:13:33 2011
 X-Google-Thread: 1164f8,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -5250,7 +5250,7 @@ Ian
 Ian
 
 
-From 6198963960104313796
+From 6198963960104313796 Tue Dec  6 11:16:12 2011
 X-Google-Thread: 1164f8,7d9263da602796d4
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -5302,7 +5302,7 @@ Regards,
 Kari
 
 
-From -6738481350682229560
+From -6738481350682229560 Tue Dec  6 16:43:41 2011
 X-Google-Thread: 1164f8,b6c82a3750bbff2a
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -5354,7 +5354,7 @@ Yes, this is also a good plan, just in case you have a shedding tape.
 "C'est un Nagra. C'est suisse, et tres, tres precis."
 
 
-From -4179576603088389373
+From -4179576603088389373 Tue Dec  6 20:09:47 2011
 X-Google-Thread: 1164f8,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -5404,7 +5404,7 @@ Weird hobby!
 I wasn't involved in the development of XXDP itself.
 
 
-From 7446332826499728858
+From 7446332826499728858 Thu Dec  8 02:46:32 2011
 X-Google-Thread: 1164f8,8be954c62f56389c,start
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -5496,7 +5496,7 @@ John Santos
 Evans Griffiths & Hart, Inc.
 
 
-From -8153613011624845033
+From -8153613011624845033 Thu Dec  8 11:21:43 2011
 X-Google-Thread: 1164f8,b6c82a3750bbff2a
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -5559,7 +5559,7 @@ Chris
 
 
 
-From 399498113850802000
+From 399498113850802000 Fri Dec  9 04:17:43 2011
 X-Google-Thread: fdd80,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,9c914b94071198b2
@@ -5624,7 +5624,7 @@ name of the utility?
 Ian
 
 
-From 8568579173899563473
+From 8568579173899563473 Fri Dec  9 08:07:23 2011
 X-Google-Thread: 1164f8,281aa1c3eb5c3a8b,start
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -5665,7 +5665,7 @@ David Griffith
 davidmylastname@acm.org   <--- Put my last name where it belongs
 
 
-From -2280419061895666969
+From -2280419061895666969 Fri Dec  9 09:04:20 2011
 X-Google-Thread: ffc31,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,9c914b94071198b2
@@ -5737,7 +5737,7 @@ Like I said before: XXDP tapes use more or less the normal DOS-11 format.
 	Johnny
 
 
-From -3557223050471339402
+From -3557223050471339402 Fri Dec  9 09:15:58 2011
 X-Google-Thread: 1164f8,281aa1c3eb5c3a8b
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -5796,7 +5796,7 @@ Sorry, but I don't have any suggestion for PDP-10.
 	(Who wrote ZEMU about 10 years ago...)
 
 
-From 4754254697675827054
+From 4754254697675827054 Fri Dec  9 10:31:13 2011
 X-Google-Thread: 1164f8,281aa1c3eb5c3a8b
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -5848,7 +5848,7 @@ David Griffith
 davidmylastname@acm.org   <--- Put my last name where it belongs
 
 
-From 2604112841219788422
+From 2604112841219788422 Fri Dec  9 10:43:04 2011
 X-Google-Thread: 1164f8,281aa1c3eb5c3a8b
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -5906,7 +5906,7 @@ withstanding...)
 	Johnny
 
 
-From -8818695579013070591
+From -8818695579013070591 Fri Dec  9 12:24:49 2011
 X-Google-Thread: 1164f8,281aa1c3eb5c3a8b
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -5947,7 +5947,7 @@ of terminals.
 -- glen
 
 
-From 5160946819262765342
+From 5160946819262765342 Fri Dec  9 12:50:19 2011
 X-Google-Thread: fdd80,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,9c914b94071198b2
@@ -6031,7 +6031,7 @@ that the past few days.
 Ian
 
 
-From -7996131858011812671
+From -7996131858011812671 Fri Dec  9 15:02:51 2011
 X-Google-Thread: 1164f8,281aa1c3eb5c3a8b
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -6085,7 +6085,7 @@ VT4xx and VT5xx separately, as well as dealing with any screen sizes.)
 	Johnny
 
 
-From -8382688597035518757
+From -8382688597035518757 Fri Dec  9 15:13:45 2011
 X-Google-Thread: 1164f8,281aa1c3eb5c3a8b
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -6121,7 +6121,7 @@ In article <jbsono$him$3@Iltempo.Update.UU.SE>, Johnny Billquist <bqt@softjar.se
 
 
 
-From 7493242726572530745
+From 7493242726572530745 Fri Dec  9 18:57:16 2011
 X-Google-Thread: fdd80,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,9c914b94071198b2
@@ -6169,7 +6169,7 @@ Before executables could be used on XXDP they had to be converted to
 I have, if anything.
 
 
-From -8930850914483115999
+From -8930850914483115999 Fri Dec  9 22:51:08 2011
 X-Google-Thread: 1164f8,281aa1c3eb5c3a8b
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -6231,7 +6231,7 @@ remember why it was called PLOT 10 but I don't think it was in honour
 of the PDP-10. Bitsavers has a variety of docs, as usual.
 
 
-From -5536228693935965588
+From -5536228693935965588 Sat Dec 10 06:44:29 2011
 X-Google-Thread: fdd80,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,9c914b94071198b2
@@ -6308,7 +6308,7 @@ always the case.
 Ian
 
 
-From 4133305153039749113
+From 4133305153039749113 Sat Dec 10 11:48:28 2011
 X-Google-Thread: fdd80,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,9c914b94071198b2
@@ -6406,7 +6406,7 @@ the development cycle of diagnostics.
 	Johnny
 
 
-From -5477990801122645994
+From -5477990801122645994 Sat Dec 10 15:43:56 2011
 X-Google-Thread: fdd80,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,9c914b94071198b2
@@ -6447,7 +6447,7 @@ Rich Alderson                                   news@alderson.users.panix.com
     to take up his pen/and essay to place his meagre words upon the page...
 
 
-From 1788624743027224676
+From 1788624743027224676 Sat Dec 10 15:52:45 2011
 X-Google-Thread: 1164f8,b6c82a3750bbff2a
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -6494,7 +6494,7 @@ Rich Alderson                                   news@alderson.users.panix.com
     to take up his pen/and essay to place his meagre words upon the page...
 
 
-From -6235908252074861029
+From -6235908252074861029 Sat Dec 10 16:01:04 2011
 X-Google-Thread: 1164f8,281aa1c3eb5c3a8b
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -6540,7 +6540,7 @@ Rich Alderson                                   news@alderson.users.panix.com
     to take up his pen/and essay to place his meagre words upon the page...
 
 
-From -8886207201551497328
+From -8886207201551497328 Sat Dec 10 16:15:29 2011
 X-Google-Thread: fdd80,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,9c914b94071198b2
@@ -6600,7 +6600,7 @@ others.  It never would have gotten very far since it would have only
 run on PDP-11s with a DEQNA trying to boot from the network.
 
 
-From 3128837457237881456
+From 3128837457237881456 Sat Dec 10 17:22:54 2011
 X-Google-Thread: fdd80,9c914b94071198b2
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,9c914b94071198b2
@@ -6643,7 +6643,7 @@ XXDP EMT functions as macros.  Many diagnostics were assembled with
 these.
 
 
-From 3203843619155868485
+From 3203843619155868485 Sat Dec 10 18:42:38 2011
 X-Google-Thread: 1164f8,281aa1c3eb5c3a8b
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -6706,7 +6706,7 @@ email: bqt@softjar.se             ||  Reading murder books
 pdp is alive!                     ||  tryin' to stay hip" - B. Idol
 
 
-From 1675876069922017873
+From 1675876069922017873 Sat Dec 10 22:17:16 2011
 X-Google-Thread: 1164f8,b6c82a3750bbff2a
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -6766,7 +6766,7 @@ and Happy DEC-10 to you, too.
 -- glen
 
 
-From 8255111211043920023
+From 8255111211043920023 Sat Dec 10 22:20:00 2011
 X-Google-Thread: 1164f8,281aa1c3eb5c3a8b
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet

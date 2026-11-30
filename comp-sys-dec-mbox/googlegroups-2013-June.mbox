@@ -1,4 +1,4 @@
-From -1791042644760245218
+From -1791042644760245218 Sat Jun  1 19:22:03 2013
 X-Google-Thread: f7344,57c352e431d01aed,start
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,57c352e431d01aed,start
@@ -40,7 +40,7 @@ first.
 
 
 
-From -1887590418213788701
+From -1887590418213788701 Sat Jun  1 19:46:51 2013
 X-Google-Thread: 1164f8,61e3c80d3bf9191,start
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -123,7 +123,7 @@ owners is also welcome.
 rodent@NetBSD.org
 
 
-From -2114932365831712016
+From -2114932365831712016 Sat Jun  1 20:48:49 2013
 X-Google-Thread: f7344,57c352e431d01aed
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,57c352e431d01aed
@@ -177,7 +177,7 @@ And what kind of errors get logged?
 Hans
 
 
-From 7564361471207411407
+From 7564361471207411407 Sun Jun  2 07:31:30 2013
 X-Google-Thread: 1164f8,57c352e431d01aed
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -221,7 +221,7 @@ think that I should now swap the disk before something nasty happens.
 
 
 
-From -6887987205109637435
+From -6887987205109637435 Sun Jun  2 10:48:47 2013
 X-Google-Thread: 1164f8,57c352e431d01aed
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -287,7 +287,7 @@ PEA0:.
 
 
 
-From -8184926536545906816
+From -8184926536545906816 Sun Jun  2 10:59:09 2013
 X-Google-Thread: 1164f8,57c352e431d01aed
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -326,7 +326,7 @@ much slower and b) I doubt CPU speed is the bottleneck here.)
 
 
 
-From -6496734429773110999
+From -6496734429773110999 Sun Jun  2 13:35:32 2013
 X-Google-Thread: 1164f8,57c352e431d01aed
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -413,7 +413,7 @@ such questions.  But from what you write, the disk is failing.
 No reason to see such.
 
 
-From 2824969228950143924
+From 2824969228950143924 Sun Jun  2 18:24:17 2013
 X-Google-Thread: 1164f8,57c352e431d01aed
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -460,7 +460,7 @@ accompanied by PEA0: errors.
 
 
 
-From 6610354277852025615
+From 6610354277852025615 Sun Jun  2 16:53:23 2013
 X-Google-Thread: 1164f8,57c352e431d01aed
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -513,7 +513,7 @@ I have also seen individual slots within a disk rack fail...
 Paul Sture
 
 
-From -4394149100367522343
+From -4394149100367522343 Mon Jun  3 01:18:22 2013
 X-Google-Thread: d180ab3bd8,57c352e431d01aed
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -574,7 +574,7 @@ mounted has the disk as a device.  Do you see what I'm rather poorly
 trying to say?
 
 
-From -4709820315217718654
+From -4709820315217718654 Sun Jun  2 19:45:39 2013
 X-Google-Thread: 1164f8,57c352e431d01aed
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -635,7 +635,7 @@ the end of its useful life.
 George
 
 
-From 8909718364867123904
+From 8909718364867123904 Mon Jun  3 20:35:19 2013
 X-Google-Thread: 1164f8,57c352e431d01aed
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -670,7 +670,7 @@ hardware---that I have now.)
 
 
 
-From -311696479525811760
+From -311696479525811760 Tue Jun  4 03:03:35 2013
 X-Google-Thread: d180ab3bd8,1b0e337c9ace3fea
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -752,7 +752,7 @@ it might not have been sysgen'ed into a system.
 Ian
 
 
-From -3239502410058609800
+From -3239502410058609800 Tue Jun  4 18:57:27 2013
 X-Google-Thread: 1164f8,1b0e337c9ace3fea
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -850,7 +850,7 @@ But using send reference is much more efficient sometimes...
 
 
 
-From 1122488565434862009
+From 1122488565434862009 Thu Jun  6 14:21:59 2013
 X-Google-Thread: d180ab3bd8,1b0e337c9ace3fea
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -1094,7 +1094,7 @@ Jerome Fine<br>
 --------------060708050109000409090503--
 
 
-From 2527303899978694838
+From 2527303899978694838 Thu Jun  6 20:29:06 2013
 X-Google-Thread: ffc31,1b0e337c9ace3fea
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,1b0e337c9ace3fea
@@ -1160,7 +1160,7 @@ email: bqt@softjar.se             ||  Reading murder books
 pdp is alive!                     ||  tryin' to stay hip" - B. Idol
 
 
-From -306007819591570978
+From -306007819591570978 Sun Jun  9 10:17:09 2013
 X-Google-Thread: 1164f8,28f6bb8eed241211,start
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -1213,7 +1213,7 @@ needs something like this.
 
 
 
-From -8077462670581806509
+From -8077462670581806509 Sun Jun  9 12:16:07 2013
 X-Google-Thread: 1164f8,28f6bb8eed241211
 X-Google-NewGroupId: yes
 X-Google-Thread: f7344,28f6bb8eed241211
@@ -1287,7 +1287,7 @@ firmware might be less ignorant.
       http://antinode.info/ftp/degxa/
 
 
-From 6535297158187028839
+From 6535297158187028839 Mon Jun 10 20:52:06 2013
 X-Google-Thread: fdd80,d225b4d06b2a57e3,start
 X-Google-NewGroupId: yes
 X-Google-Thread: ffc31,d225b4d06b2a57e3,start
@@ -1422,7 +1422,7 @@ Jerome Fine<br>
 --------------090702050302070607040800--
 
 
-From 1095234749769852135
+From 1095234749769852135 Tue Jun 11 06:59:26 2013
 X-Google-Thread: 1164f8,28f6bb8eed241211
 X-Google-NewGroupId: yes
 X-Google-Thread: f7344,28f6bb8eed241211
@@ -1495,7 +1495,7 @@ So it seems that GbE controllers are only for EV6 machines and later.
 Hans
 
 
-From -1908551565846798319
+From -1908551565846798319 Tue Jun 11 15:35:29 2013
 X-Google-Thread: 1164f8,28f6bb8eed241211
 X-Google-NewGroupId: yes
 X-Google-Thread: f7344,28f6bb8eed241211
@@ -1530,7 +1530,7 @@ In fact, if you go for (e.g.) an AlphaServer DS15 you could even use
 
 
 
-From 4609023616770022514
+From 4609023616770022514 Wed Jun 12 07:00:04 2013
 X-Google-Thread: 1164f8,598ea8bd68ea8006,start
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet

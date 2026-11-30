@@ -372,6 +372,11 @@ so comp.* groups come from `usenet-comp` and the biz.digital.* groups from
   starting with "From " are common and are NOT escaped in the source
   dump — splitting naively on any `^From ` line corrupts messages. The
   script requires the numeric-ID pattern to recognize a real separator.
+- The output is mboxrd, so ordinary mbox readers split it correctly: each
+  separator is rewritten as `From <deja-id> <asctime>` (the date from the
+  `Date:` header, or `Thu Jan  1 00:00:00 1970` for undated messages), and
+  body lines matching `>*From ` get one more `>`. Dropping the date and one
+  `>` gives back the dump text byte for byte.
 - No reliable sender/date in the separator line, so messages are bucketed
   by the `Date:` header, which is present but highly irregular (RFC822
   variants, bare `YYYY/MM/DD` for comp.sys.vms, occasional prose dates).

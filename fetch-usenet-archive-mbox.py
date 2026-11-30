@@ -11,6 +11,13 @@ sender+date, so the Date: header is used for bucketing instead. Date formats
 vary wildly (RFC822 variants, bare "YYYY/MM/DD", even prose dates); anything
 unparseable is dumped in an "undated" bucket for manual triage.
 
+The dumps do not escape body lines starting with "From ", so the output is
+rewritten as mboxrd: each separator becomes "From <deja-id> <date>" (the
+date from Date:, or the epoch for undated messages), and body lines matching
+">*From " get one more ">". Readers that need a strict "From sender date"
+separator (public-inbox, mutt) then split correctly, and the original dump
+text is recovered by dropping the date and one ">".
+
 Usage: fetch-usenet-archive-mbox.py <group> <out-dir>
 """
 import datetime
@@ -18,6 +25,7 @@ import email.utils
 import os
 import re
 import sys
+import time
 import urllib.request
 import zipfile
 
@@ -72,6 +80,22 @@ def message_date(chunk):
     return None
 
 
+SEPARATOR_RE = re.compile(rb"\AFrom (-?\d+)(\r?\n)")
+BODY_FROM_RE = re.compile(rb"^(>*From )", re.M)
+EPOCH = datetime.datetime(1970, 1, 1, tzinfo=datetime.timezone.utc)
+
+
+def to_mboxrd(chunk, date):
+    """Give a dump chunk a dated separator and mboxrd-escape its body."""
+    match = SEPARATOR_RE.match(chunk)
+    if not match:
+        raise SystemExit(f"bad separator: {chunk[:40]!r}")
+    deja_id, eol = match.groups()
+    stamp = time.asctime((date or EPOCH).astimezone(datetime.timezone.utc).timetuple())
+    body = BODY_FROM_RE.sub(rb">\1", chunk[match.end():])
+    return b"From " + deja_id + b" " + stamp.encode() + eol + body
+
+
 def download(group, dest):
     url = ARCHIVE_URL.format(hierarchy=group.split(".")[0], group=group)
     print(f"downloading {url}")
@@ -109,9 +133,9 @@ def main():
     for chunk in chunks:
         date = message_date(chunk)
         if date is None:
-            undated.append(chunk)
+            undated.append(to_mboxrd(chunk, None))
             continue
-        months.setdefault((date.year, date.month), []).append(chunk)
+        months.setdefault((date.year, date.month), []).append(to_mboxrd(chunk, date))
 
     total = 0
     for (year, month), messages in sorted(months.items()):

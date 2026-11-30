@@ -1,4 +1,4 @@
-From 5770978738105068552
+From 5770978738105068552 Mon Dec 29 21:01:21 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,7996588610a4dde1,start
 X-Google-Attributes: gidfee84,public
@@ -42,7 +42,7 @@ oracle_domain2#database    19765248     2681156    17077520    14%
 oracle_domain3#database    26658816    24730306     1919640    93%   
 /ora04
 
-From what I found poking around, I can show the volumes in a domain
+>From what I found poking around, I can show the volumes in a domain
 with the showfdmn command as follows;
 
 showfdmn oracle_domain2

@@ -1,4 +1,4 @@
-From -6383072124589629618
+From -6383072124589629618 Wed Jun 29 16:06:47 2005
 X-Google-Thread: 1164f8,3e7859610488a498
 X-Google-Thread: f7344,6b18dced3ea8c9de
 X-Google-Attributes: gid1164f8,gidf7344,public
@@ -39,7 +39,7 @@ each disk device; it may have been called disktool or diskinfo.
 
 
 
-From -5707086823073818256
+From -5707086823073818256 Wed Jun 29 16:45:19 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -104,7 +104,7 @@ unnecessary bad feeling amongst people with legitimate uses for the
 technology obstructed by such restrictions.
 
 
-From 3804349063989515362
+From 3804349063989515362 Wed Jun 29 17:05:16 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -167,7 +167,7 @@ never be able to steal VMS customers (ironic that a few years later,
 palmer did just that: move VMS customers to windows).
 
 
-From 7432590592957454912
+From 7432590592957454912 Wed Jun 29 21:06:48 2005
 X-Google-Thread: 1164f8,3e7859610488a498
 X-Google-Thread: f7344,6b18dced3ea8c9de
 X-Google-Attributes: gid1164f8,gidf7344,public
@@ -215,7 +215,7 @@ Dan
 
 
 
-From 7189227927556021513
+From 7189227927556021513 Wed Jun 29 23:37:26 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -393,7 +393,7 @@ OK.
 
 
 
-From 1850628765767190583
+From 1850628765767190583 Wed Jun 29 18:59:40 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -456,7 +456,7 @@ George Cook
 WVNET
 
 
-From -3820754045143789523
+From -3820754045143789523 Wed Jun 29 17:39:17 2005
 X-Google-Thread: 1164f8,3e7859610488a498
 X-Google-Thread: f7344,6b18dced3ea8c9de
 X-Google-Attributes: gid1164f8,gidf7344,public
@@ -507,7 +507,7 @@ D.
 
 
 
-From 754301086051278922
+From 754301086051278922 Thu Jun 30 08:08:09 2005
 X-Google-Thread: 1164f8,5c9a98851929fbe2
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -535,7 +535,7 @@ If you've a second SCSI disc in the box then  simply boot the CD once, get
 to the menu, go to DCL commands, then MOU/FOR <disc_device:> (one of the two
 SCSI discs) and then BACKUP <cd_device:>/IMAGE/NOALIAS <disc_device:>/INIT.
 
-From there on your bootable kit is on real disc - way faster. I tend to add
+>From there on your bootable kit is on real disc - way faster. I tend to add
 all the other stuff I'd want to the kit disc at that point - LD, DFU,
 ZIP/UNZIP and all the other tools you think you can't live without (see the
 VMS freeware CDs or the VMS freeware on the web).
@@ -551,7 +551,7 @@ It's not mine, but I like this definition: Legacy = stuff that works.
 
 
 
-From -6575803626625555527
+From -6575803626625555527 Thu Jun 30 20:35:16 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -602,7 +602,7 @@ http://www.newsfeeds.com The #1 Newsgroup Service in the World! 120,000+ Newsgro
 ----= East and West-Coast Server Farms - Total Privacy via Encryption =----
 
 
-From -2923318462349772093
+From -2923318462349772093 Thu Jun 30 21:11:45 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -689,7 +689,7 @@ Coming soon:
 Unofficial OpenVMS Marketing Home Page
 
 
-From 2044134870906465588
+From 2044134870906465588 Fri Jul  1 03:59:18 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -880,7 +880,7 @@ techincal questions in this newsgroup.
 
 
 
-From 7223035437280954575
+From 7223035437280954575 Thu Jun 30 12:43:52 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -925,7 +925,7 @@ Raw, Cooked or Well-done, it's all half baked.
 EPIC, The Architecture of the future, always has been, always will be.
 
 
-From 1064788502377849087
+From 1064788502377849087 Tue Jun 28 17:03:23 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -1596,7 +1596,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From -4587684337611120456
+From -4587684337611120456 Tue Jun 28 17:42:03 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -1657,7 +1657,7 @@ DFE Ultralights, Inc.              E-Mail: davef@tsoft-inc.com
 Vanderbilt, PA  15486
 
 
-From -2543798426870021540
+From -2543798426870021540 Tue Jun 28 17:47:59 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -1698,7 +1698,7 @@ DFE Ultralights, Inc.              E-Mail: davef@tsoft-inc.com
 Vanderbilt, PA  15486
 
 
-From -8008008928548187869
+From -8008008928548187869 Tue Jun 28 17:47:37 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -1738,7 +1738,7 @@ It is not possible to buy VMS on CDROM, it is only possible to license
 it.  So good luck with your Linux future.
 
 
-From -706144717368906641
+From -706144717368906641 Tue Jun 28 17:54:19 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -1819,7 +1819,7 @@ Kaplow Klips & Baffle:	http://nira-rocketry.org/LeadingEdge/Phantom4000.pdf
         Benjamin Franklin Historical Review of Pennsylvania. 1759
 
 
-From -6005043798422695955
+From -6005043798422695955 Tue Jun 28 17:52:43 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -1847,7 +1847,7 @@ In article <d9rplo$c1v$1@lnx107.hrz.tu-darmstadt.de>, m.kraemer@gsi.de (Michael 
 Then become a lawyer, or legislator, and get the law changed.
 
 
-From -7566694705033920692
+From -7566694705033920692 Tue Jun 28 18:02:37 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -1886,7 +1886,7 @@ DFE Ultralights, Inc.              E-Mail: davef@tsoft-inc.com
 Vanderbilt, PA  15486
 
 
-From 3813816428208432907
+From 3813816428208432907 Tue Jun 28 18:08:02 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -1986,7 +1986,7 @@ DFE Ultralights, Inc.              E-Mail: davef@tsoft-inc.com
 Vanderbilt, PA  15486
 
 
-From -861346803681084246
+From -861346803681084246 Tue Jun 28 18:09:52 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -2326,7 +2326,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From -8357631045982200415
+From -8357631045982200415 Tue Jun 28 18:12:49 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -2409,7 +2409,7 @@ DFE Ultralights, Inc.              E-Mail: davef@tsoft-inc.com
 Vanderbilt, PA  15486
 
 
-From -6473200977094149896
+From -6473200977094149896 Tue Jun 28 19:35:59 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -2453,7 +2453,7 @@ OpenVMS:     Eight out of ten hackers prefer *other* operating systems.
 http://www.openvms-rocks.com    Deathrow Public-Access OpenVMS Cluster.
 
 
-From 8960980941227260406
+From 8960980941227260406 Tue Jun 28 20:06:20 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -2486,7 +2486,7 @@ HP Now nows
 
 
 
-From 5959457695607164063
+From 5959457695607164063 Tue Jun 28 20:31:27 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -2533,7 +2533,7 @@ would be the catalyst to get things moving (especially with you now at
 the helm of the hobbyist programme).
 
 
-From -7006046017748841628
+From -7006046017748841628 Tue Jun 28 15:48:39 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -2572,7 +2572,7 @@ Thomas Jahns
 D. E. Knuth, The TeXbook, Addison-Wesley 1984, 1986, 1996, p. 9
 
 
-From -1318101224699654737
+From -1318101224699654737 Mon Jun 27 23:22:42 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -2687,7 +2687,7 @@ Thomas Jahns
 D. E. Knuth, The TeXbook, Addison-Wesley 1984, 1986, 1996, p. 9
 
 
-From 6813257838879667786
+From 6813257838879667786 Tue Jun 28 15:45:51 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -2745,7 +2745,7 @@ Thomas Jahns
 D. E. Knuth, The TeXbook, Addison-Wesley 1984, 1986, 1996, p. 9
 
 
-From 8024426422368027191
+From 8024426422368027191 Mon Jun 27 22:51:11 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -2821,7 +2821,7 @@ Thomas Jahns
 D. E. Knuth, The TeXbook, Addison-Wesley 1984, 1986, 1996, p. 9
 
 
-From 2241967251978768127
+From 2241967251978768127 Tue Jun 28 21:31:47 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -2861,7 +2861,7 @@ OpenVMS:     Eight out of ten hackers prefer *other* operating systems.
 http://www.openvms-rocks.com    Deathrow Public-Access OpenVMS Cluster.
 
 
-From -4897655960971792150
+From -4897655960971792150 Tue Jun 28 22:21:19 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -3025,7 +3025,7 @@ OpenVMS:     Eight out of ten hackers prefer *other* operating systems.
 http://www.openvms-rocks.com    Deathrow Public-Access OpenVMS Cluster.
 
 
-From 8474750075624973462
+From 8474750075624973462 Tue Jun 28 22:50:37 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -3070,7 +3070,7 @@ if you delimit it properly.
 
 
 
-From 260585276753837141
+From 260585276753837141 Tue Jun 28 23:32:21 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -3231,7 +3231,7 @@ George Cook
 WVNET
 
 
-From -7739902516580830804
+From -7739902516580830804 Wed Jun 29 00:04:05 2005
 X-Google-Thread: 1164f8,3e7859610488a498,start
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -3267,7 +3267,7 @@ that I do not want?
 Socrates, while strolling through the marketplace in Athens
 
 
-From 1355265160339395164
+From 1355265160339395164 Wed Jun 29 00:10:11 2005
 X-Google-Thread: 1164f8,3e7859610488a498
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -3313,7 +3313,7 @@ that I do not want?
 Socrates, while strolling through the marketplace in Athens
 
 
-From 3594555564532915963
+From 3594555564532915963 Wed Jun 29 01:19:07 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -3377,7 +3377,7 @@ Coming soon:
 Unofficial OpenVMS Marketing Home Page
 
 
-From -7696755288903290237
+From -7696755288903290237 Wed Jun 29 02:26:20 2005
 X-Google-Thread: 1164f8,3e7859610488a498
 X-Google-Thread: f7344,6b18dced3ea8c9de,start
 X-Google-Attributes: gid1164f8,gidf7344,public
@@ -3439,7 +3439,7 @@ Coming soon:
 Unofficial OpenVMS Marketing Home Page
 
 
-From -6201147074483171475
+From -6201147074483171475 Wed Jun 29 02:27:33 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -3671,7 +3671,7 @@ Oh, please.
 
 
 
-From -955538269675754581
+From -955538269675754581 Wed Jun 29 02:33:59 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -3802,7 +3802,7 @@ Stephen King has the right to burn my copy of his book? Huh?
 
 
 
-From 1889826459708845603
+From 1889826459708845603 Wed Jun 29 02:49:27 2005
 X-Google-Thread: 1164f8,3e7859610488a498
 X-Google-Thread: f7344,6b18dced3ea8c9de
 X-Google-Attributes: gid1164f8,gidf7344,public
@@ -3850,7 +3850,7 @@ http://www.wherry.com/gadgets/retrocomputing/vax-simh.html
 -Dan
 
 
-From 7638031544222040462
+From 7638031544222040462 Wed Jun 29 03:24:33 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -3915,7 +3915,7 @@ a competition on how far off-topic can people get?]
 
 
 
-From 8836407381295188938
+From 8836407381295188938 Wed Jun 29 03:30:59 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -4603,7 +4603,7 @@ OK. But Whew, these posts are getting LONG! (I did some major snips.)
 
 
 
-From 4323014506968087656
+From 4323014506968087656 Wed Jun 29 04:01:41 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -4648,7 +4648,7 @@ BCET Basic Compiler Page: http://www.arargh.com/basic/index.html
 To reply by email, remove the garbage from the reply address.
 
 
-From -6045206530428016719
+From -6045206530428016719 Wed Jun 29 04:45:57 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -4698,7 +4698,7 @@ make me a good enough offer and we could deal.
 
 
 
-From -1996904642629961370
+From -1996904642629961370 Wed Jun 29 06:27:23 2005
 X-Google-Thread: 1164f8,3e7859610488a498
 X-Google-Thread: f7344,6b18dced3ea8c9de
 X-Google-Attributes: gid1164f8,gidf7344,public
@@ -4742,7 +4742,7 @@ D.
 
 
 
-From 5710856117065701154
+From 5710856117065701154 Wed Jun 29 06:45:59 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -4780,7 +4780,7 @@ DFE Ultralights, Inc.              E-Mail: davef@tsoft-inc.com
 Vanderbilt, PA  15486
 
 
-From 6078431868811611634
+From 6078431868811611634 Wed Jun 29 07:06:07 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -4835,7 +4835,7 @@ and remove the pyramids :-)
 
 
 
-From -6492702102311229583
+From -6492702102311229583 Wed Jun 29 07:30:53 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -4876,7 +4876,7 @@ remained and took root.
 
 
 
-From -303985379604232592
+From -303985379604232592 Wed Jun 29 10:15:56 2005
 X-Google-Thread: 1164f8,3e7859610488a498
 X-Google-Thread: f7344,6b18dced3ea8c9de
 X-Google-Attributes: gid1164f8,gidf7344,public
@@ -4939,7 +4939,7 @@ The instructions are otherwise exactly the same.
 -Dan
 
 
-From 5307268065067393439
+From 5307268065067393439 Wed Jun 29 08:17:00 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -5010,7 +5010,7 @@ I just wrote.  I'm speaking through you to the bit sitters.
 Subtract a hundred and four for e-mail.
 
 
-From -3526658937030500971
+From -3526658937030500971 Wed Jun 29 08:35:52 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -5132,7 +5132,7 @@ in that copyright statement?
 Subtract a hundred and four for e-mail.
 
 
-From -5549381614035649724
+From -5549381614035649724 Wed Jun 29 08:45:37 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -5176,7 +5176,7 @@ This idea didn't work 8 years ago, why should it work now?
 Subtract a hundred and four for e-mail.
 
 
-From -6472930355050214306
+From -6472930355050214306 Wed Jun 29 11:47:38 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -5258,7 +5258,7 @@ The vast majority of software on the consolidated distribution is old DEC
 software which HP totally owns.
 Only a few items attract Royalty payments 
 
-From the DECCAMPUS listing for Alpha VMS
+>From the DECCAMPUS listing for Alpha VMS
 
 ALL-IN-1 Office Server options (in various language variants)
 DSM/Japanese
@@ -5293,7 +5293,7 @@ Middlesex University
 >Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From 5613173177976671857
+From 5613173177976671857 Wed Jun 29 11:51:35 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -5343,7 +5343,7 @@ CCSS
 Middlesex University
 
 
-From -1147054277614063299
+From -1147054277614063299 Wed Jun 29 12:34:28 2005
 X-Google-Thread: 1164f8,3e7859610488a498
 X-Google-Thread: f7344,6b18dced3ea8c9de
 X-Google-Attributes: gid1164f8,gidf7344,public
@@ -5378,7 +5378,7 @@ In article <42C206CC.E192AB70@comcast.net>, David J Dachtera <djesys.nospam@comc
 
 
 
-From -5026959581411808393
+From -5026959581411808393 Wed Jun 29 10:20:15 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -5556,7 +5556,7 @@ phone.
 Subtract a hundred and four for e-mail.
 
 
-From 6923049429053322568
+From 6923049429053322568 Wed Jun 29 12:36:27 2005
 X-Google-Thread: 1164f8,3e7859610488a498
 X-Google-Thread: f7344,6b18dced3ea8c9de
 X-Google-Attributes: gid1164f8,gidf7344,public
@@ -5596,7 +5596,7 @@ In article <42c23f4a$0$694$626a14ce@news.free.fr>, Didier Morandi <prenom.nom@fr
 
 
 
-From 910364423125495157
+From 910364423125495157 Wed Jun 29 12:56:48 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -5750,7 +5750,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From -4744642040060453982
+From -4744642040060453982 Wed Jun 29 13:16:55 2005
 X-Google-Thread: 1164f8,3e7859610488a498
 X-Google-Thread: f7344,6b18dced3ea8c9de
 X-Google-Attributes: gid1164f8,gidf7344,public
@@ -5783,7 +5783,7 @@ image the same way you can on Linux.
 
 
 
-From 2925599685242185328
+From 2925599685242185328 Wed Jun 29 14:44:37 2005
 X-Google-Thread: 1164f8,73cbe262073372fc
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -5835,7 +5835,7 @@ archives if interested.
 Posted via Mailgate.ORG Server - http://www.Mailgate.ORG
 
 
-From -7843524721483239059
+From -7843524721483239059 Wed Jun 29 15:22:07 2005
 X-Google-Thread: 1164f8,73cbe262073372fc
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -5897,7 +5897,7 @@ On Wed, 29 Jun 2005 14:44:37 +0000 (UTC), "Emeric Maschino"
 
 
 
-From 4164207458449642753
+From 4164207458449642753 Wed Jun 29 15:33:41 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -5962,7 +5962,7 @@ manufacturer's lawyers came calling.
 
 
 
-From -8053346887385898763
+From -8053346887385898763 Tue Jun 28 02:27:16 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -6013,7 +6013,7 @@ DFE Ultralights, Inc.              E-Mail: davef@tsoft-inc.com
 Vanderbilt, PA  15486
 
 
-From -4317532580077955431
+From -4317532580077955431 Tue Jun 28 03:11:50 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -6054,7 +6054,7 @@ yours too."
 		-- Dave Haynie
 
 
-From -8269568027037198716
+From -8269568027037198716 Tue Jun 28 03:49:38 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -6103,7 +6103,7 @@ VMS is or if they even own it.
 Adam
 
 
-From -6802100605510720660
+From -6802100605510720660 Tue Jun 28 04:09:50 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -6185,7 +6185,7 @@ Computerese Irregular Verb Conjugation:
      He/She has prejudices.
 
 
-From -7219998709271286530
+From -7219998709271286530 Tue Jun 28 04:12:47 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -6287,7 +6287,7 @@ rpl
 >      He/She has prejudices.
 
 
-From -7526074909622243028
+From -7526074909622243028 Tue Jun 28 05:51:10 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -6344,7 +6344,7 @@ civil suit to me.
 
 
 
-From -1924108177521290993
+From -1924108177521290993 Tue Jun 28 06:46:18 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -6382,7 +6382,7 @@ freely available on the net? Give me a link and I'll download it.
 
 
 
-From -5593450213487918080
+From -5593450213487918080 Tue Jun 28 08:17:05 2005
 X-Google-Thread: 1164f8,73cbe262073372fc,start
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -6425,7 +6425,7 @@ Thanks for any input/suggestion.
 Posted via Mailgate.ORG Server - http://www.Mailgate.ORG
 
 
-From 5791035773094762625
+From 5791035773094762625 Tue Jun 28 08:42:33 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -6485,7 +6485,7 @@ the public good and should be taken down.
 
 
 
-From 5061607304175803115
+From 5061607304175803115 Tue Jun 28 09:33:15 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -6547,7 +6547,7 @@ Regards,
 	-is
 
 
-From -6138081184861697831
+From -6138081184861697831 Tue Jun 28 09:49:10 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -6591,7 +6591,7 @@ do people have to hammer that point home?
 
 
 
-From 913991646017534745
+From 913991646017534745 Tue Jun 28 07:51:07 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -6638,7 +6638,7 @@ them.
 Subtract a hundred and four for e-mail.
 
 
-From 8106090104998485516
+From 8106090104998485516 Tue Jun 28 07:55:23 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -6683,7 +6683,7 @@ address break trap.
 Subtract a hundred and four for e-mail.
 
 
-From -2982987739271443279
+From -2982987739271443279 Tue Jun 28 07:56:36 2005
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -6734,7 +6734,7 @@ Visual Basic on cards?
 /BAH
 
 
-From 5335190143684092316
+From 5335190143684092316 Tue Jun 28 08:01:38 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -6793,7 +6793,7 @@ virus carrier w.r.t. thinking.
 >     in good conscience sign a nondisclosure agreement or a
 >     software license agreement." 
 >
->From this we got the Gnu Public Virus and the idea that there is
+>>From this we got the Gnu Public Virus and the idea that there is
 >no inherent value in programs and so they can be given away at
 >will.  All this because he was too stupid to know what the term
 >"Public Domain" meant when he first gave away the code to his early
@@ -6816,7 +6816,7 @@ things.
 Subtract a hundred and four for e-mail.
 
 
-From 5270264324010880714
+From 5270264324010880714 Tue Jun 28 08:06:22 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -6876,7 +6876,7 @@ nasty biz.
 Subtract a hundred and four for e-mail.
 
 
-From -978455337962428508
+From -978455337962428508 Tue Jun 28 10:26:00 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -6940,7 +6940,7 @@ but not because of the IP blahblah, but rather because it's
 "unwise" and possibly even unnecessary. 
 
 
-From 97613423332726952
+From 97613423332726952 Tue Jun 28 08:17:28 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -7122,7 +7122,7 @@ maximum penalties.
 Subtract a hundred and four for e-mail.
 
 
-From 2110040817066732285
+From 2110040817066732285 Tue Jun 28 08:24:41 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -7204,7 +7204,7 @@ subject
 Subtract a hundred and four for e-mail.
 
 
-From -8128744069385432685
+From -8128744069385432685 Tue Jun 28 10:37:13 2005
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -7253,7 +7253,7 @@ That sounds like a funny thing to do :-)
 Thierry, wondering how high the pile would be...
 
 
-From 1373102324741898351
+From 1373102324741898351 Tue Jun 28 08:32:40 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -7320,7 +7320,7 @@ important aspect to the discussion.
 Subtract a hundred and four for e-mail.
 
 
-From 5550949940619402263
+From 5550949940619402263 Tue Jun 28 08:39:46 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -7377,7 +7377,7 @@ method won't work.
 Subtract a hundred and four for e-mail.
 
 
-From -4107487542142089556
+From -4107487542142089556 Tue Jun 28 12:09:20 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -7441,7 +7441,7 @@ a herd of sheep to listen to his rantings.
 >>     in good conscience sign a nondisclosure agreement or a
 >>     software license agreement." 
 >>
->>From this we got the Gnu Public Virus and the idea that there is
+>>>From this we got the Gnu Public Virus and the idea that there is
 >>no inherent value in programs and so they can be given away at
 >>will.  All this because he was too stupid to know what the term
 >>"Public Domain" meant when he first gave away the code to his early
@@ -7478,7 +7478,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From -2324757615179784714
+From -2324757615179784714 Tue Jun 28 10:23:42 2005
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -7544,7 +7544,7 @@ that is.  Weren't there six boxes/carton?
 Subtract a hundred and four for e-mail.
 
 
-From 7277489906492662943
+From 7277489906492662943 Tue Jun 28 10:26:48 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -7607,7 +7607,7 @@ In article <3icsvgFkudcjU1@individual.net>,
 >>>     in good conscience sign a nondisclosure agreement or a
 >>>     software license agreement." 
 >>>
->>>From this we got the Gnu Public Virus and the idea that there is
+>>>>From this we got the Gnu Public Virus and the idea that there is
 >>>no inherent value in programs and so they can be given away at
 >>>will.  All this because he was too stupid to know what the term
 >>>"Public Domain" meant when he first gave away the code to his early
@@ -7648,7 +7648,7 @@ a source of most of our problems.  I've just slightly exaggerated.
 Subtract a hundred and four for e-mail.
 
 
-From 7728969397922427853
+From 7728969397922427853 Tue Jun 28 12:43:50 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -8033,7 +8033,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From 8593478901831925793
+From 8593478901831925793 Tue Jun 28 12:52:34 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -8081,7 +8081,7 @@ Why ? If the law is crystal-clear consumer-friendly instead
 of producer-friendly there's no need to involve a lawyer.
 
 
-From 4443029146574505202
+From 4443029146574505202 Tue Jun 28 12:55:04 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -8172,7 +8172,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From -723502312811010733
+From -723502312811010733 Tue Jun 28 13:02:25 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -8243,7 +8243,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From 3639853655719017696
+From 3639853655719017696 Tue Jun 28 13:04:42 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -8312,7 +8312,7 @@ to people to learn from it or even improve it on their own is probably
 better than lame classroom or textbook examples.
 
 
-From 6273414506219675660
+From 6273414506219675660 Tue Jun 28 13:14:06 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -8400,7 +8400,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From -5553627698140831889
+From -5553627698140831889 Tue Jun 28 13:33:10 2005
 X-Google-Thread: 1164f8,73cbe262073372fc
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -8452,7 +8452,7 @@ On Tue, 28 Jun 2005 08:17:05 +0000 (UTC), "Emeric Maschino"
 
 
 
-From 4421719432237473760
+From 4421719432237473760 Tue Jun 28 13:33:41 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -8557,7 +8557,7 @@ See above, not if contract law disallowed vendor restrictions.
 > pay enough you could negotiate such a contract with most any company.
 
 
-From -5513852275453890209
+From -5513852275453890209 Tue Jun 28 13:34:50 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -8647,7 +8647,7 @@ Middlesex University
 
 
 
-From 6624744515075034505
+From 6624744515075034505 Tue Jun 28 11:48:46 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -8713,7 +8713,7 @@ you see your name in that copyright statement?
 Subtract a hundred and four for e-mail.
 
 
-From 4742714445188503246
+From 4742714445188503246 Tue Jun 28 13:59:58 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -8815,7 +8815,7 @@ simply because a well-build CD appears to me as an added value
 over a potentially half-broken download.
 
 
-From 4081893061312657652
+From 4081893061312657652 Tue Jun 28 11:53:59 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -8886,7 +8886,7 @@ No, it's based on people's experience with his line.
 Subtract a hundred and four for e-mail.
 
 
-From 5271873346477316784
+From 5271873346477316784 Tue Jun 28 14:09:34 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -9112,7 +9112,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From -8650750542970351387
+From -8650750542970351387 Tue Jun 28 14:24:33 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -9244,7 +9244,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From 8915833783965567605
+From 8915833783965567605 Tue Jun 28 14:27:24 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -9338,7 +9338,7 @@ Agreed.
 
 
 
-From 2023909538833661061
+From 2023909538833661061 Tue Jun 28 14:54:27 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -9509,7 +9509,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From 4126484043687415819
+From 4126484043687415819 Tue Jun 28 14:53:46 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -9757,7 +9757,7 @@ Though I take issue with your last 2 sentences.
 
 
 
-From 1968235956231353365
+From 1968235956231353365 Tue Jun 28 14:57:46 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -9826,7 +9826,7 @@ It's just from the "unexperienced user vs Unix" vs "unexperienced user vs VMS"
 experience I'd say that VMS has a lot to catch up.
 
 
-From 9160557586648588885
+From 9160557586648588885 Tue Jun 28 15:17:12 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -9902,7 +9902,7 @@ Because there are more consumers than producers (your sig comes to mind) ?
 Your point of view sounds pretty arrogant to me as well.
 
 
-From 5680236693995741896
+From 5680236693995741896 Tue Jun 28 15:27:00 2005
 X-Google-Thread: 1164f8,4b30ae1c06cd60a0
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -9950,7 +9950,7 @@ rack-mountable stuff in there, probably.
 The above may not (yet) represent the opinions of my employer.
 
 
-From 6095957943293761181
+From 6095957943293761181 Tue Jun 28 15:30:55 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -10003,7 +10003,7 @@ Do car makers go bankrupt because there are used cars out there ?
 > you see your name in that copyright statement?
 
 
-From 6674251021734030547
+From 6674251021734030547 Tue Jun 28 15:37:15 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -10156,7 +10156,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From 7750044120358814129
+From 7750044120358814129 Tue Jun 28 15:37:21 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -10651,7 +10651,7 @@ I apologize for misspeaking and didn't mean to get you too riled up.
 
 
 
-From -6507216455891804920
+From -6507216455891804920 Tue Jun 28 16:20:02 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -10745,7 +10745,7 @@ y'all are just burning electrons with this thread.
 
 
 
-From 5118085019355851458
+From 5118085019355851458 Tue Jun 28 16:23:36 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -10935,7 +10935,7 @@ with five year plans dictating everything in detail down to the production
 of shoelaces. Little else.
 
 
-From 7650891138706563284
+From 7650891138706563284 Mon Jun 27 14:39:06 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -10981,7 +10981,7 @@ They should sort out their financial stuff internally,
 like any other vendor does.
 
 
-From -9106665037348505520
+From -9106665037348505520 Mon Jun 27 14:46:48 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -11031,7 +11031,7 @@ one of todays computer subculture heroes, Richard Stallman.
      in good conscience sign a nondisclosure agreement or a
      software license agreement." 
 
-From this we got the Gnu Public Virus and the idea that there is
+>From this we got the Gnu Public Virus and the idea that there is
 no inherent value in programs and so they can be given away at
 will.  All this because he was too stupid to know what the term
 "Public Domain" meant when he first gave away the code to his early
@@ -11052,7 +11052,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From 5885527371010877689
+From 5885527371010877689 Mon Jun 27 14:54:19 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -11089,7 +11089,7 @@ so why not give it away for free ?
 Does licensing include that they *must* charge for it ? 
 
 
-From -631481631525094125
+From -631481631525094125 Mon Jun 27 15:00:31 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -11148,7 +11148,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From -8538249740196989383
+From -8538249740196989383 Mon Jun 27 15:00:39 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -11205,7 +11205,7 @@ Well, yes and no. "No" because the hobbyist stuff is free
 anyway, so in some sense the OP even saves HP distribution costs. 
 
 
-From -7653316233579858582
+From -7653316233579858582 Mon Jun 27 15:02:37 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -11259,7 +11259,7 @@ grant rights for others to do the same with his ideas)...
 Rambo
 
 
-From -6371580621114748995
+From -6371580621114748995 Mon Jun 27 15:15:06 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -11304,7 +11304,7 @@ which also has PAKs, but in a less annoying way): put the CD(s)
 into the drive and there you go. 
 
 
-From -677754772313408414
+From -677754772313408414 Mon Jun 27 15:19:18 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -11353,7 +11353,7 @@ Volkswagen or GM or BMW has no say anymore, and rightfully so.
 Why should a software product be treated differently ?
 
 
-From 7751591439705375207
+From 7751591439705375207 Mon Jun 27 15:24:11 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -11435,7 +11435,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From 302660404489684269
+From 302660404489684269 Mon Jun 27 15:43:36 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -11534,7 +11534,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From 6177235344342771979
+From 6177235344342771979 Mon Jun 27 15:47:34 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -11688,7 +11688,7 @@ some things you are not allowed to own at all!
 
 
 
-From -7470174494841422227
+From -7470174494841422227 Mon Jun 27 16:14:46 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -11753,7 +11753,7 @@ interpreter are obfuscated.  I don't remember where I got it.
 
 
 
-From 1944728749658499346
+From 1944728749658499346 Mon Jun 27 16:19:13 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -11846,7 +11846,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From -7644461004917899204
+From -7644461004917899204 Mon Jun 27 17:01:03 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -11954,7 +11954,7 @@ Cheers,
 jec
 
 
-From -3833235681906251953
+From -3833235681906251953 Mon Jun 27 17:20:39 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -12000,7 +12000,7 @@ Still I don't see any business or legal logic that would hinder HP
 have licensed parts of it from others. 
 
 
-From -1603021051114024303
+From -1603021051114024303 Mon Jun 27 17:31:08 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -12045,7 +12045,7 @@ that until the bitter end)
 *No* restrictions on the use of software, except pirating of course.
 
 
-From -6878166942242709126
+From -6878166942242709126 Mon Jun 27 17:55:12 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -12157,7 +12157,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From 587271504100982674
+From 587271504100982674 Mon Jun 27 18:01:32 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -12198,7 +12198,7 @@ DFE Ultralights, Inc.              E-Mail: davef@tsoft-inc.com
 Vanderbilt, PA  15486
 
 
-From 2739317725586554641
+From 2739317725586554641 Mon Jun 27 18:06:31 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -12292,7 +12292,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From 4866383976187462620
+From 4866383976187462620 Mon Jun 27 18:12:43 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -12341,7 +12341,7 @@ DFE Ultralights, Inc.              E-Mail: davef@tsoft-inc.com
 Vanderbilt, PA  15486
 
 
-From -2016708054467594413
+From -2016708054467594413 Mon Jun 27 18:12:00 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -12498,7 +12498,7 @@ True, but the sheep are doing better nowadays.
 
 
 
-From -7331271651455508370
+From -7331271651455508370 Mon Jun 27 18:22:45 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -12540,7 +12540,7 @@ only a relative few of them are on the Montagar CD.
 -Dan
 
 
-From -5177081659314714516
+From -5177081659314714516 Mon Jun 27 18:24:36 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -12580,7 +12580,7 @@ Kaplow Klips & Baffle:	http://nira-rocketry.org/LeadingEdge/Phantom4000.pdf
         society. --Stephen R. Covey
 
 
-From -8260073797586930656
+From -8260073797586930656 Mon Jun 27 20:35:29 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -12629,7 +12629,7 @@ Do any pictures exist of this tinker toy map of Advent???
 +----------------------------------------------------------------+
 
 
-From -8087573701853240165
+From -8087573701853240165 Mon Jun 27 18:40:10 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -12844,7 +12844,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From 6040191002617135859
+From 6040191002617135859 Mon Jun 27 20:39:35 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -12906,7 +12906,7 @@ Bob Kaplow wrote:
 +----------------------------------------------------------------+
 
 
-From -3519990271585938596
+From -3519990271585938596 Mon Jun 27 20:42:33 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -12959,7 +12959,7 @@ a witch's castle???
 +----------------------------------------------------------------+
 
 
-From 3775676706029077298
+From 3775676706029077298 Mon Jun 27 20:42:55 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -13021,7 +13021,7 @@ Bob Kaplow wrote:
 +----------------------------------------------------------------+
 
 
-From 5456233726946216551
+From 5456233726946216551 Mon Jun 27 18:46:06 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -13054,7 +13054,7 @@ In article <d9p5dm$fvn$1@lnx107.hrz.tu-darmstadt.de>, m.kraemer@biors6a.gsi.de (
 
 
 
-From 1015245810782483717
+From 1015245810782483717 Mon Jun 27 18:58:11 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -13098,7 +13098,7 @@ Now the only thing missing is somebody who posts a
 Thierry
 
 
-From -1070061951804299886
+From -1070061951804299886 Mon Jun 27 18:57:20 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -13155,7 +13155,7 @@ The crucial phrase is "if applied to cars".  Nobody is attempting to
 apply software licensing rules to car purchases.  Cars are hardware.
 
 
-From 1101525257459079761
+From 1101525257459079761 Mon Jun 27 18:59:15 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -13196,7 +13196,7 @@ that, but does require that they pay the charge if they do not collect
 it from the customer.
 
 
-From -6204117239681500607
+From -6204117239681500607 Mon Jun 27 19:02:37 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -13228,7 +13228,7 @@ In article <d9p55q$ftm$1@lnx107.hrz.tu-darmstadt.de>, m.kraemer@gsi.de (Michael 
 Your complaint has been heard and is fixed on Itanium.
 
 
-From -8105071040526365432
+From -8105071040526365432 Mon Jun 27 19:01:25 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -13263,7 +13263,7 @@ Hint: Those of us who make a living from licensing software
 are not rooting for you.
 
 
-From 2328207570840590418
+From 2328207570840590418 Mon Jun 27 19:05:21 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -13302,7 +13302,7 @@ the last one to buy VMS.  I am sure you could buy it too, if the price
 was right.
 
 
-From 4663149161942143376
+From 4663149161942143376 Mon Jun 27 19:04:40 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -13385,7 +13385,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From -3648541004271386185
+From -3648541004271386185 Mon Jun 27 19:10:00 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -13426,7 +13426,7 @@ dislike both the HP and FSF style, you can invent a third for that
 software which you write.
 
 
-From 5207354930782119025
+From 5207354930782119025 Mon Jun 27 20:25:22 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -13507,7 +13507,7 @@ But I don't blame open source and GNU, I blame mental state of people...
 Rambo
 
 
-From -461941556649930274
+From -461941556649930274 Mon Jun 27 20:53:25 2005
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -13544,7 +13544,7 @@ You really know how to make a person feel old.
 
 
 
-From 1135930813841212460
+From 1135930813841212460 Mon Jun 27 21:53:59 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -13603,7 +13603,7 @@ and the understanding of human perception and cognitive psychology.
 scs
 
 
-From 8128247527834675447
+From 8128247527834675447 Mon Jun 27 20:05:13 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -13658,7 +13658,7 @@ As complexity rises, precise statements lose meaning,
 and meaningful statements lose precision. -- Lotfi Zadeh 
 
 
-From 1700539275659613187
+From 1700539275659613187 Mon Jun 27 20:02:00 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -13724,7 +13724,7 @@ As complexity rises, precise statements lose meaning,
 and meaningful statements lose precision. -- Lotfi Zadeh 
 
 
-From -3871284725763754492
+From -3871284725763754492 Mon Jun 27 22:26:19 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -14020,7 +14020,7 @@ opponents". I respect your point of view.
 
 
 
-From 8468949419525410229
+From 8468949419525410229 Mon Jun 27 23:54:56 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -14072,7 +14072,7 @@ and there is no "stealing". The question is about distribution of stuff
 we are allowed to use as hobbysists.
 
 
-From -1376682020041299616
+From -1376682020041299616 Tue Jun 28 00:07:14 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -14118,7 +14118,7 @@ CDA converters, once Digital, then sold to some german outfit who then
 let it drop are now on the freeware disks.
 
 
-From -3263354339738485272
+From -3263354339738485272 Tue Jun 28 01:59:23 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -14196,7 +14196,7 @@ Evans Griffiths & Hart, Inc.
 781-861-0670 ext 539
 
 
-From 2904792055568598394
+From 2904792055568598394 Tue Jun 28 02:08:25 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -14274,7 +14274,7 @@ DFE Ultralights, Inc.              E-Mail: davef@tsoft-inc.com
 Vanderbilt, PA  15486
 
 
-From -7859744770288078015
+From -7859744770288078015 Tue Jun 28 02:04:36 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -14398,7 +14398,7 @@ Evans Griffiths & Hart, Inc.
 781-861-0670 ext 539
 
 
-From -4400360995560375227
+From -4400360995560375227 Tue Jun 28 02:14:11 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -14445,7 +14445,7 @@ DFE Ultralights, Inc.              E-Mail: davef@tsoft-inc.com
 Vanderbilt, PA  15486
 
 
-From 7006714402893699165
+From 7006714402893699165 Tue Jun 28 02:23:24 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -14490,7 +14490,7 @@ DFE Ultralights, Inc.              E-Mail: davef@tsoft-inc.com
 Vanderbilt, PA  15486
 
 
-From -7738602008391586667
+From -7738602008391586667 Sat Jun 25 05:45:57 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -14546,7 +14546,7 @@ DFE Ultralights, Inc.              E-Mail: davef@tsoft-inc.com
 Vanderbilt, PA  15486
 
 
-From 6170201835433557569
+From 6170201835433557569 Sat Jun 25 05:49:48 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -14630,7 +14630,7 @@ DFE Ultralights, Inc.              E-Mail: davef@tsoft-inc.com
 Vanderbilt, PA  15486
 
 
-From 3723940086746630221
+From 3723940086746630221 Sat Jun 25 06:14:13 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -14684,7 +14684,7 @@ restrictions to it to prevent abuse. But hobbysist shoudl be able to
 download any kit for which there are hobbyist licences.
 
 
-From 5411476117340342601
+From 5411476117340342601 Sat Jun 25 07:20:10 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -14735,7 +14735,7 @@ That's exactly what it amounts to I'm afraid.
 
 
 
-From 8087985991250155011
+From 8087985991250155011 Sat Jun 25 07:45:59 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -14789,7 +14789,7 @@ enough capital, make them a good enough and they probably won't object.
 
 
 
-From -7843268076568591541
+From -7843268076568591541 Sat Jun 25 08:09:17 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -14849,7 +14849,7 @@ anything in writing...
 
 
 
-From 1274880490183272640
+From 1274880490183272640 Sat Jun 25 10:42:35 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -14901,7 +14901,7 @@ they have been sold mostly in the bundles.  The "PAK hell" you describe
 exists mostly in your mind, or in the distant past.
 
 
-From 1351575591679964555
+From 1351575591679964555 Sat Jun 25 10:45:32 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -14942,7 +14942,7 @@ HP owns the software.  To use it legally, you need HP's permission, in the
 form of a license.
 
 
-From 1044326591618462415
+From 1044326591618462415 Sat Jun 25 08:34:25 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -15029,7 +15029,7 @@ a good objective look at how these games are solved.
 Subtract a hundred and four for e-mail.
 
 
-From 2377217628866499849
+From 2377217628866499849 Sat Jun 25 08:35:31 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -15082,7 +15082,7 @@ You rang, Gramps?  :-)))
 Subtract a hundred and four for e-mail.
 
 
-From 910871775222728838
+From 910871775222728838 Sat Jun 25 08:38:49 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -15146,7 +15146,7 @@ in the coders' tool boxes.
 Subtract a hundred and four for e-mail.
 
 
-From 8339648640421353557
+From 8339648640421353557 Sat Jun 25 11:16:24 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -15199,7 +15199,7 @@ greating
 Hans
 
 
-From 4064812130191679215
+From 4064812130191679215 Sat Jun 25 13:34:50 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -15259,7 +15259,7 @@ IP's and so on, but that also is easy to spoof.
 
 
 
-From -8016442947193790111
+From -8016442947193790111 Sat Jun 25 14:13:49 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -15296,7 +15296,7 @@ Though I've tried, I've fallen... / I have sunk so low
 I have messed up / Better I should know
 
 
-From 2369593921296218246
+From 2369593921296218246 Sat Jun 25 12:19:36 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -15353,7 +15353,7 @@ to act.
 Subtract a hundred and four for e-mail.
 
 
-From 1740131504750102369
+From 1740131504750102369 Sat Jun 25 15:34:50 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -15433,7 +15433,7 @@ http://dogbert.abebooks.com/servlet/SearchResults?an=kernighan&y=0&tn=style&x=0
 
 
 
-From -2344740072065276995
+From -2344740072065276995 Sat Jun 25 16:03:08 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -15513,7 +15513,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From 890381198778198021
+From 890381198778198021 Sat Jun 25 16:22:09 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -15579,7 +15579,7 @@ some headway, but clearly, after years, it hasn't move enough. Perhaps
 there needs to be a push from users to get HP to start moving on this.
 
 
-From -4865734391713492938
+From -4865734391713492938 Sat Jun 25 16:23:47 2005
 X-Google-Thread: 1164f8,5c9a98851929fbe2,start
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -15737,7 +15737,7 @@ Thanks and Regards
 
 
 
-From -6600679312216054944
+From -6600679312216054944 Sat Jun 25 16:34:02 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -15787,7 +15787,7 @@ successfully by everybody; you need background knowledge.
 rpl
 
 
-From -7135693705348906997
+From -7135693705348906997 Sat Jun 25 16:50:24 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -15838,7 +15838,7 @@ If the assumption is incorrect, the above will STILL give some useful history.
 
 
 
-From 5532630587305692867
+From 5532630587305692867 Sat Jun 25 16:59:18 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -15912,7 +15912,7 @@ course, ... (fill in other differences) ....
 
 
 
-From -2695061243760971928
+From -2695061243760971928 Sat Jun 25 17:19:28 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -15977,7 +15977,7 @@ DFE Ultralights, Inc.              E-Mail: davef@tsoft-inc.com
 Vanderbilt, PA  15486
 
 
-From -4553591241041267892
+From -4553591241041267892 Sat Jun 25 17:23:02 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -16032,7 +16032,7 @@ DFE Ultralights, Inc.              E-Mail: davef@tsoft-inc.com
 Vanderbilt, PA  15486
 
 
-From 1348837690214022513
+From 1348837690214022513 Sat Jun 25 17:34:10 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -16103,7 +16103,7 @@ Coming soon:
 Unofficial OpenVMS Marketing Home Page
 
 
-From -3197102083560345725
+From -3197102083560345725 Sat Jun 25 17:29:23 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -16189,7 +16189,7 @@ Brian {Hamilton Kelly}                                     bhk@dsl.co.uk
                              Blaise Pascal, /Lettres Provinciales/, 1657
 
 
-From 6295205004267710840
+From 6295205004267710840 Sat Jun 25 21:00:50 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -16226,7 +16226,7 @@ Though I've tried, I've fallen... / I have sunk so low
 I have messed up / Better I should know
 
 
-From 7143464391930752842
+From 7143464391930752842 Sun Jun 26 02:26:43 2005
 X-Google-Thread: 1164f8,5c9a98851929fbe2
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -16408,7 +16408,7 @@ http://www.newsfeeds.com The #1 Newsgroup Service in the World! 120,000+ Newsgro
 ----= East and West-Coast Server Farms - Total Privacy via Encryption =----
 
 
-From -7986159962527075426
+From -7986159962527075426 Sun Jun 26 04:16:06 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -16447,7 +16447,7 @@ news@alderson.users.panix.com                       | \ / campaign against |
                          --Death, of the Endless    | / \ postings         |
 
 
-From -3635391302251269853
+From -3635391302251269853 Sun Jun 26 04:57:35 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -16498,7 +16498,7 @@ end of the room is a locked door with a basketball net mounted over it.
 rpl
 
 
-From -5835125991599293017
+From -5835125991599293017 Sun Jun 26 05:32:06 2005
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Attributes: gid1164f8,gidf7344,public
@@ -16549,7 +16549,7 @@ mind.
 Cheers - Dave W.
 
 
-From -6773099641866636385
+From -6773099641866636385 Sun Jun 26 06:09:28 2005
 X-Google-Thread: 1164f8,5c9a98851929fbe2
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII
@@ -16590,7 +16590,7 @@ Didier MORANDI - Expert informaticien - VMS / SAP
 T�l. : +33(0)6 7983 6418 ~ www.didiermorandi.com
 
 
-From -8558518052506340270
+From -8558518052506340270 Sun Jun 26 06:15:04 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -16623,7 +16623,7 @@ Nah wirewrap pens were for the hardware types the programmers used plugboards.
 
 
 
-From 795318896385606400
+From 795318896385606400 Sun Jun 26 06:16:25 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -16662,7 +16662,7 @@ Bugger that'll teach me to read the whole thread before I post :)
 
 
 
-From 5262541206610365332
+From 5262541206610365332 Sun Jun 26 08:02:27 2005
 X-Google-Thread: 1164f8,5c9a98851929fbe2
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII
@@ -16703,7 +16703,7 @@ tried to convert to an "au" and maybe wasn't quite successful.
 
 
 
-From -2262740983637604162
+From -2262740983637604162 Sun Jun 26 07:44:52 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -16756,7 +16756,7 @@ system, to either fix something or implement something.
 Subtract a hundred and four for e-mail.
 
 
-From -4689231614782452011
+From -4689231614782452011 Sun Jun 26 07:58:02 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -16864,7 +16864,7 @@ to trying to make money with it).
 Subtract a hundred and four for e-mail.
 
 
-From -4999769011762501973
+From -4999769011762501973 Sun Jun 26 08:10:28 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -16972,7 +16972,7 @@ to get anything done.  (I don't think this has changed in business.)
 Subtract a hundred and four for e-mail.
 
 
-From 8151520913935222971
+From 8151520913935222971 Sun Jun 26 08:13:57 2005
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Attributes: gid1164f8,gidf7344,public
@@ -17034,7 +17034,7 @@ think of several.  I'd rather not bare them here.
 Subtract a hundred and four for e-mail.
 
 
-From 8723705519280590396
+From 8723705519280590396 Sun Jun 26 08:18:39 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -17097,7 +17097,7 @@ anybody to get their work done.
 Subtract a hundred and four for e-mail.
 
 
-From 4059079514243396132
+From 4059079514243396132 Sun Jun 26 08:24:03 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -17166,7 +17166,7 @@ doing the Alpha work if he could simply call it.
 Subtract a hundred and four for e-mail.
 
 
-From -5456056840492170827
+From -5456056840492170827 Sun Jun 26 08:28:45 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -17243,7 +17243,7 @@ same problem in a new medium. :-)
 Subtract a hundred and four for e-mail.
 
 
-From -7396894429331198205
+From -7396894429331198205 Sun Jun 26 00:06:18 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -17287,7 +17287,7 @@ Brian {Hamilton Kelly}                                     bhk@dsl.co.uk
                              Blaise Pascal, /Lettres Provinciales/, 1657
 
 
-From 5301078225071875723
+From 5301078225071875723 Sun Jun 26 00:01:53 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -17337,7 +17337,7 @@ Brian {Hamilton Kelly}                                     bhk@dsl.co.uk
                              Blaise Pascal, /Lettres Provinciales/, 1657
 
 
-From 8634465727403932508
+From 8634465727403932508 Sun Jun 26 00:08:28 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -17412,7 +17412,7 @@ Brian {Hamilton Kelly}                                     bhk@dsl.co.uk
                              Blaise Pascal, /Lettres Provinciales/, 1657
 
 
-From 7560124331545614570
+From 7560124331545614570 Sun Jun 26 11:15:50 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -17480,7 +17480,7 @@ This matches my memory of Zork development.
 
 
 
-From -6656248554979006625
+From -6656248554979006625 Sun Jun 26 11:27:03 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -17549,7 +17549,7 @@ parts as context for the ones I *did* see, the implication flips the other way.
 
 
 
-From -260848665088545479
+From -260848665088545479 Sun Jun 26 12:16:29 2005
 X-Google-Thread: 1164f8,5c9a98851929fbe2
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -17585,7 +17585,7 @@ console                 serial
 
 
 
-From 5738176572969067407
+From 5738176572969067407 Sun Jun 26 10:07:05 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -17682,7 +17682,7 @@ The TOPS-20 types did have this feature.
 Subtract a hundred and four for e-mail.
 
 
-From 3338648751094387281
+From 3338648751094387281 Sun Jun 26 10:08:30 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -17735,7 +17735,7 @@ tool box.
 Subtract a hundred and four for e-mail.
 
 
-From -9035173720301375216
+From -9035173720301375216 Sun Jun 26 12:22:54 2005
 X-Google-Thread: 1164f8,5c9a98851929fbe2
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -17770,7 +17770,7 @@ try, but I don't think it will work.
 
 
 
-From 5915116823232188403
+From 5915116823232188403 Sun Jun 26 12:44:16 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -17821,7 +17821,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From -5207673695488266895
+From -5207673695488266895 Sun Jun 26 12:54:54 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -17883,7 +17883,7 @@ Kaplow Klips & Baffle:	http://nira-rocketry.org/LeadingEdge/Phantom4000.pdf
         Benjamin Franklin Historical Review of Pennsylvania. 1759
 
 
-From 6478839566806149226
+From 6478839566806149226 Sun Jun 26 12:57:04 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -17921,7 +17921,7 @@ Kaplow Klips & Baffle:	http://nira-rocketry.org/LeadingEdge/Phantom4000.pdf
         Benjamin Franklin Historical Review of Pennsylvania. 1759
 
 
-From -5080018659128169347
+From -5080018659128169347 Sun Jun 26 13:23:18 2005
 X-Google-Thread: 1164f8,5c9a98851929fbe2
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -18031,7 +18031,7 @@ Thanks and Regards!
 
 
 
-From 3616176522037591278
+From 3616176522037591278 Sun Jun 26 15:13:40 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -18066,7 +18066,7 @@ Though I've tried, I've fallen... / I have sunk so low
 I have messed up / Better I should know
 
 
-From 7303769160119716452
+From 7303769160119716452 Sun Jun 26 15:14:33 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -18103,7 +18103,7 @@ Though I've tried, I've fallen... / I have sunk so low
 I have messed up / Better I should know
 
 
-From 5847603573181610392
+From 5847603573181610392 Sun Jun 26 15:54:44 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -18150,7 +18150,7 @@ Yes, the historical background of the other.
 
 
 
-From 106901407139683588
+From 106901407139683588 Sun Jun 26 16:05:44 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -18195,7 +18195,7 @@ With it's alternate "Speak 'friend' and enter."
 
 
 
-From -6673388907180714969
+From -6673388907180714969 Sun Jun 26 16:39:08 2005
 X-Google-Thread: 1164f8,5c9a98851929fbe2
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -18262,7 +18262,7 @@ Coming soon:
 Unofficial OpenVMS Marketing Home Page
 
 
-From -8886195298988565733
+From -8886195298988565733 Sun Jun 26 16:50:56 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -18311,7 +18311,7 @@ David P.
 
 
 
-From 6683999915362811529
+From 6683999915362811529 Sun Jun 26 17:09:53 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -18395,7 +18395,7 @@ show HP that you can have similar controls which will meet with VMS
 management approval.
 
 
-From 2990325309560751476
+From 2990325309560751476 Sun Jun 26 19:22:38 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -18445,7 +18445,7 @@ news@alderson.users.panix.com                       | \ / campaign against |
                          --Death, of the Endless    | / \ postings         |
 
 
-From -2352361905795476098
+From -2352361905795476098 Sun Jun 26 21:03:34 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -18503,7 +18503,7 @@ news:mddk6kgexdt.fsf@panix5.panix.com...
 
 
 
-From -4864521563462136662
+From -4864521563462136662 Sun Jun 26 21:15:04 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -18578,7 +18578,7 @@ I expect I just missed them.
 
 
 
-From 8509918404197699760
+From 8509918404197699760 Sun Jun 26 21:30:17 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -18630,7 +18630,7 @@ though.
 
 
 
-From -831733015023244447
+From -831733015023244447 Sun Jun 26 22:21:00 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -18694,7 +18694,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From 799095627409419426
+From 799095627409419426 Mon Jun 27 00:06:41 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -18756,7 +18756,7 @@ rpl
 > Subtract a hundred and four for e-mail.
 
 
-From -1982754187577474981
+From -1982754187577474981 Mon Jun 27 00:17:06 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -18812,7 +18812,7 @@ It's... difficult to type in them, though.
 
 
 
-From 5649531886505651329
+From 5649531886505651329 Mon Jun 27 00:59:04 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -18857,7 +18857,7 @@ Though I've tried, I've fallen... / I have sunk so low
 I have messed up / Better I should know
 
 
-From 4437957845513366617
+From 4437957845513366617 Mon Jun 27 01:06:27 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -18933,7 +18933,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From 5500445709442859916
+From 5500445709442859916 Mon Jun 27 05:39:53 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -19034,7 +19034,7 @@ straight to hell.
 TomC
 
 
-From 7029944913278308090
+From 7029944913278308090 Mon Jun 27 05:53:30 2005
 X-Google-Thread: 1164f8,5c9a98851929fbe2
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -19070,7 +19070,7 @@ And the CD caddies are not that easy to find on the Marketplace...
 D.
 
 
-From -2312197928641938766
+From -2312197928641938766 Sun Jun 26 23:47:41 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -19132,7 +19132,7 @@ Brian {Hamilton Kelly}                                     bhk@dsl.co.uk
                              Blaise Pascal, /Lettres Provinciales/, 1657
 
 
-From 957699736508312902
+From 957699736508312902 Mon Jun 27 07:47:16 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -19184,7 +19184,7 @@ And so on.
 scs
 
 
-From 875207891336414536
+From 875207891336414536 Mon Jun 27 08:14:13 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -19217,7 +19217,7 @@ Heritage, imagine that.
 scs
 
 
-From 8691458213356967046
+From 8691458213356967046 Mon Jun 27 08:16:28 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -19251,7 +19251,7 @@ Heritage, imagine that.
 scs
 
 
-From -8570259011263033888
+From -8570259011263033888 Mon Jun 27 09:32:36 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -19294,7 +19294,7 @@ Fortran compilers, and one of the programs I use is Advent.
 scs
 
 
-From -2723913386381150151
+From -2723913386381150151 Mon Jun 27 07:26:32 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -19352,7 +19352,7 @@ with molasses.
 Subtract a hundred and four for e-mail.
 
 
-From -1416315504413181523
+From -1416315504413181523 Mon Jun 27 07:38:22 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -19475,7 +19475,7 @@ hard/software products are made.
 Subtract a hundred and four for e-mail.
 
 
-From -479373975565000683
+From -479373975565000683 Mon Jun 27 07:39:38 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -19532,7 +19532,7 @@ And people think computers games are for kids.. Hah!
 Subtract a hundred and four for e-mail.
 
 
-From 1804065399690331098
+From 1804065399690331098 Mon Jun 27 10:00:11 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -19576,7 +19576,7 @@ Fortran compilers, and one of the programs I use is Advent.
 scs
 
 
-From 8665344709654500236
+From 8665344709654500236 Mon Jun 27 10:10:47 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -19629,7 +19629,7 @@ as C89, which took a while, but it seems to work fine.
 
 
 
-From 2579811038389595075
+From 2579811038389595075 Mon Jun 27 11:41:56 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -19679,7 +19679,7 @@ Regards,
 	-is
 
 
-From 8531762058065121379
+From 8531762058065121379 Mon Jun 27 11:43:35 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -19721,7 +19721,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From -5695998433263631928
+From -5695998433263631928 Mon Jun 27 11:47:36 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -19798,7 +19798,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From 6413164788328731719
+From 6413164788328731719 Mon Jun 27 11:54:38 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -19835,7 +19835,7 @@ and for both and a lot more:
 scs
 
 
-From 4842659881563206360
+From 4842659881563206360 Mon Jun 27 09:44:31 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -19895,7 +19895,7 @@ to figure out how to map its mazes.
 Subtract a hundred and four for e-mail.
 
 
-From -7740025015824587929
+From -7740025015824587929 Mon Jun 27 11:58:13 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -19988,7 +19988,7 @@ Middlesex University
 >Vanderbilt, PA  15486
 
 
-From -4981118695005535869
+From -4981118695005535869 Mon Jun 27 11:55:07 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -20066,7 +20066,7 @@ Middlesex University
 >Vanderbilt, PA  15486
 
 
-From 2551389214876338864
+From 2551389214876338864 Mon Jun 27 12:00:44 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -20103,7 +20103,7 @@ Liv Tyler quickly wears thin.
 scs
 
 
-From 1587897364066186103
+From 1587897364066186103 Mon Jun 27 04:19:21 2005
 X-Google-Thread: 1164f8,5c9a98851929fbe2
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -20149,7 +20149,7 @@ Raw, Cooked or Well-done, it's all half baked.
 EPIC, The Architecture of the future, always has been, always will be.
 
 
-From -5886263634117162212
+From -5886263634117162212 Mon Jun 27 13:30:38 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -20189,7 +20189,7 @@ and I do not see how others involved in these discussions can know
 them for all such products.
 
 
-From -3825363767136938666
+From -3825363767136938666 Mon Jun 27 13:50:26 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -20237,7 +20237,7 @@ Hobbyist CD. This authorisation implicitely means that rights/royalties
 for any attached technologies have been approved. 
 
 
-From HP's point of view, perhaps the Hobbyist programme *could* be seen
+>From HP's point of view, perhaps the Hobbyist programme *could* be seen
 as a single corporation with a right-to-copy for media. The Hobbyist
 programme *could* therefore distribute copies of all relevant media kits
 (those for which it is allowed to issue PAKs) inside its organisation
@@ -20246,7 +20246,7 @@ programme *could* therefore distribute copies of all relevant media kits
 The word *could*  could/should be replaced with "*should*" in the above paragraph.
 
 
-From 3846769713719263500
+From 3846769713719263500 Mon Jun 27 13:54:10 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -20350,7 +20350,7 @@ the be all and end all.
 
 
 
-From -4026254951195173563
+From -4026254951195173563 Mon Jun 27 13:55:42 2005
 X-Google-Thread: 1164f8,5c9a98851929fbe2
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -20403,7 +20403,7 @@ slow anyway on a PWS. ;-)
 
 
 
-From -6251259308868789128
+From -6251259308868789128 Mon Jun 27 11:54:29 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -20516,7 +20516,7 @@ to destroy anything and everything that was built and useful.
 Subtract a hundred and four for e-mail.
 
 
-From -7997083973625619578
+From -7997083973625619578 Mon Jun 27 14:05:03 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -20584,7 +20584,7 @@ Middlesex University
 
 
 
-From -57256042308696602
+From -57256042308696602 Mon Jun 27 14:27:36 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -20649,7 +20649,7 @@ their cars after use to the factory, instead of buying cheaper
 used ones, if they so wish.
 
 
-From -5771229780113561086
+From -5771229780113561086 Mon Jun 27 12:24:45 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -20726,7 +20726,7 @@ talking about.  Now you have a million lawyers invovled.
 Subtract a hundred and four for e-mail.
 
 
-From -730434380269996311
+From -730434380269996311 Fri Jun 24 12:02:55 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -20780,7 +20780,7 @@ fear).
 
 
 
-From -6522100361554914423
+From -6522100361554914423 Fri Jun 24 10:17:57 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -20827,7 +20827,7 @@ and 2. works well.
 Subtract a hundred and four for e-mail.
 
 
-From 6699420649877890102
+From 6699420649877890102 Fri Jun 24 12:34:00 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -20883,7 +20883,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From -1429146809531887103
+From -1429146809531887103 Fri Jun 24 12:39:15 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -20951,7 +20951,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From 7035748559477998360
+From 7035748559477998360 Fri Jun 24 12:41:23 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -20999,7 +20999,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From 667240893169605446
+From 667240893169605446 Fri Jun 24 13:53:37 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -21051,7 +21051,7 @@ Jeff
 
 
 
-From 7395188398504624499
+From 7395188398504624499 Fri Jun 24 13:56:55 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -21129,7 +21129,7 @@ Sorry I asked.
 T
 
 
-From 1381637094758868485
+From 1381637094758868485 Fri Jun 24 14:05:35 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -21215,7 +21215,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From 4004950306392117502
+From 4004950306392117502 Fri Jun 24 14:43:20 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -21293,7 +21293,7 @@ Middlesex University
 >Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From -8124588485861584329
+From -8124588485861584329 Fri Jun 24 14:57:32 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -21339,7 +21339,7 @@ On 23 Jun 2005 10:23:33 -0700, tomarsin2015@comcast.net
   PL/I 3.8 at kednos.com may be freely downloaded
 
 
-From -4913718413248522712
+From -4913718413248522712 Fri Jun 24 15:54:05 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -21374,7 +21374,7 @@ $ write sys$output ("Please wait...")
 D.
 
 
-From -5445779750645228193
+From -5445779750645228193 Fri Jun 24 15:57:53 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -21425,7 +21425,7 @@ No, I would wait for HP to contact him. But I would most certaintly stop
 advertising it though.
 
 
-From -7434880422835357754
+From -7434880422835357754 Fri Jun 24 16:02:51 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -21475,7 +21475,7 @@ on the back burner for years, and perhaps it is time to push it forwards
 and get it done.
 
 
-From 7163725993357315480
+From 7163725993357315480 Fri Jun 24 16:07:58 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -21527,7 +21527,7 @@ intellectual property of HP and HP says it can't be publicly
 such a way that it woudln't hurt HP revenus.
 
 
-From 4293239040894281213
+From 4293239040894281213 Fri Jun 24 16:32:11 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -21596,7 +21596,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From -1075604971089685669
+From -1075604971089685669 Fri Jun 24 16:39:56 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -21644,7 +21644,7 @@ The "normal" discreet way would have been to tell people some
 "look what I've got at home, send me an eMail if want to know more".
 
 
-From -8595801741413184191
+From -8595801741413184191 Fri Jun 24 16:46:12 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -21695,7 +21695,7 @@ months to download the latest versions of anything on the distribution.
 
 
 
-From -2598798743601350329
+From -2598798743601350329 Fri Jun 24 16:49:50 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -21767,7 +21767,7 @@ And you're worried that HP would think this donloading of a few VMS
 specific files that need a licence to be of any use is a huge problem ??????
 
 
-From 1203947842491652064
+From 1203947842491652064 Fri Jun 24 16:53:00 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -21846,7 +21846,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From -3080529447410535837
+From -3080529447410535837 Fri Jun 24 16:53:22 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -21891,7 +21891,7 @@ loss of revenu for HP (no matter how small), it then becomes harder to
 justify allowing this.
 
 
-From 1961790361559567773
+From 1961790361559567773 Fri Jun 24 16:57:20 2005
 X-Google-Thread: 1164f8,4357066530e30114
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -21936,7 +21936,7 @@ have that?
 I wondered about that myself.
 
 
-From 2930021944242179857
+From 2930021944242179857 Fri Jun 24 17:20:35 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -22002,7 +22002,7 @@ All the rest have thirty one except for Gypsy Rose Lee
 and every one knew what she had" - Mel Blanc
 
 
-From 1782671716731251706
+From 1782671716731251706 Fri Jun 24 17:23:31 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -22054,7 +22054,7 @@ Sheesh.  Kids. :-)
 
 
 
-From 9178895750563165159
+From 9178895750563165159 Fri Jun 24 17:36:14 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -22116,7 +22116,7 @@ pretty much dead.
 
 
 
-From -7864056608243372190
+From -7864056608243372190 Fri Jun 24 17:42:09 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -22169,7 +22169,7 @@ on-line software distribution in a controlled ffashion, then it is to
 the advantage of hobbyists.
 
 
-From 4037081514867469391
+From 4037081514867469391 Fri Jun 24 18:15:58 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -22232,7 +22232,7 @@ since these people hardly endanger their business, and being
 generous can OTOH be good advertising.
 
 
-From -6523987973621707122
+From -6523987973621707122 Fri Jun 24 18:26:36 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -22319,7 +22319,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From 6824140131501297200
+From 6824140131501297200 Fri Jun 24 18:34:24 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -22368,7 +22368,7 @@ the C compiler be distributed as part of base VMS systyems without
 additional licence fees.
 
 
-From -2572773684290367274
+From -2572773684290367274 Fri Jun 24 18:44:13 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -22405,7 +22405,7 @@ given the fact that commercial Unices don't include it anymore too.
 Maybe a well-configured gcc would do, like in Solaris.
 
 
-From -3313015895911109652
+From -3313015895911109652 Fri Jun 24 18:50:30 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -22451,7 +22451,7 @@ Now if I replicated the stuff and sold it for own account,
 that would be theft, of course. 
 
 
-From -7280551888458077789
+From -7280551888458077789 Fri Jun 24 19:16:25 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -22522,7 +22522,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From -1898100697528836781
+From -1898100697528836781 Fri Jun 24 19:40:31 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -22570,7 +22570,7 @@ You should be.  Part of the fun is figuring out this stuff for yourself.
 
 
 
-From 9211270360986619527
+From 9211270360986619527 Fri Jun 24 19:50:57 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -22618,7 +22618,7 @@ OpenVMS:     Eight out of ten hackers prefer *other* operating systems.
 http://www.openvms-rocks.com    Deathrow Public-Access OpenVMS Cluster.
 
 
-From -2915327204951576483
+From -2915327204951576483 Fri Jun 24 19:58:11 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -22673,7 +22673,7 @@ OpenVMS:     Eight out of ten hackers prefer *other* operating systems.
 http://www.openvms-rocks.com    Deathrow Public-Access OpenVMS Cluster.
 
 
-From 8073373977733167256
+From 8073373977733167256 Fri Jun 24 20:04:02 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -22719,7 +22719,7 @@ OpenVMS:     Eight out of ten hackers prefer *other* operating systems.
 http://www.openvms-rocks.com    Deathrow Public-Access OpenVMS Cluster.
 
 
-From -8776641218646052387
+From -8776641218646052387 Fri Jun 24 20:10:20 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -22790,7 +22790,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From 4156666460980941982
+From 4156666460980941982 Fri Jun 24 20:45:23 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -22845,7 +22845,7 @@ OpenVMS:     Eight out of ten hackers prefer *other* operating systems.
 http://www.openvms-rocks.com    Deathrow Public-Access OpenVMS Cluster.
 
 
-From -7684672451103349299
+From -7684672451103349299 Fri Jun 24 20:46:19 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -22907,7 +22907,7 @@ suppliers of kits don't advertise what they have. they only respond to
 individual requests.
 
 
-From -1791009667227732566
+From -1791009667227732566 Fri Jun 24 20:54:57 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -22960,7 +22960,7 @@ customer base to stop adding anything to their VMS infrastructure and
 build on Sun, Dell, IBM, or Lenovo systems.
 
 
-From 5938521408891710629
+From 5938521408891710629 Fri Jun 24 20:59:39 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -23011,7 +23011,7 @@ mishandling of VMS, forcing HP to start to assert onwership over VMS
 with very public advertising etc etc.
 
 
-From -7847809005966151729
+From -7847809005966151729 Fri Jun 24 21:21:28 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -23043,7 +23043,7 @@ In article <d9h668$7td$1@news.mdx.ac.uk>, david20@alpha2.mdx.ac.uk writes:
 
 
 
-From 1558703658442804506
+From 1558703658442804506 Fri Jun 24 21:23:42 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -23079,7 +23079,7 @@ In article <d9hk9t$b7$1@lnx107.hrz.tu-darmstadt.de>, m.kraemer@gsi.de (Michael K
 
 
 
-From 8998391862069110203
+From 8998391862069110203 Fri Jun 24 21:26:59 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -23115,7 +23115,7 @@ In article <d9hklm$gh$1@lnx107.hrz.tu-darmstadt.de>, m.kraemer@gsi.de (Michael K
 
 
 
-From 4735662503281832459
+From 4735662503281832459 Fri Jun 24 21:42:37 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -23154,7 +23154,7 @@ programmers used a wirewrap pen.....
 
 
 
-From 3926714144158785277
+From 3926714144158785277 Fri Jun 24 22:01:34 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -23217,7 +23217,7 @@ http://www.newsfeeds.com The #1 Newsgroup Service in the World! 120,000+ Newsgro
 ----= East and West-Coast Server Farms - Total Privacy via Encryption =----
 
 
-From 7263127972601013899
+From 7263127972601013899 Fri Jun 24 23:31:32 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -23254,7 +23254,7 @@ All the rest have thirty one except for Gypsy Rose Lee
 and every one knew what she had" - Mel Blanc
 
 
-From -121882892540441083
+From -121882892540441083 Sat Jun 25 02:12:21 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -23324,7 +23324,7 @@ Coming soon:
 Unofficial OpenVMS Marketing Home Page
 
 
-From -6519673237707947876
+From -6519673237707947876 Sat Jun 25 02:40:42 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -23362,7 +23362,7 @@ Oh, please do explain.
 
 
 
-From -729284714591370371
+From -729284714591370371 Sat Jun 25 03:27:17 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -23421,7 +23421,7 @@ floor of them looking for something to do.
 
 
 
-From -2960843413715616486
+From -2960843413715616486 Sat Jun 25 05:30:32 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -23487,7 +23487,7 @@ DFE Ultralights, Inc.              E-Mail: davef@tsoft-inc.com
 Vanderbilt, PA  15486
 
 
-From 2580180837817344212
+From 2580180837817344212 Mon Jun 20 17:18:59 2005
 X-Google-Thread: 1164f8,32a502acadfc9a56
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -23517,7 +23517,7 @@ hjb
 
 
 
-From -447536749497629487
+From -447536749497629487 Mon Jun 20 17:26:49 2005
 X-Google-Thread: 1164f8,338c7401a6d8b358
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -23562,7 +23562,7 @@ enter console mode when the system boots...
 D.
 
 
-From -7603821329699908695
+From -7603821329699908695 Mon Jun 20 17:28:22 2005
 X-Google-Thread: 1164f8,c78d20edc08d35f1,start
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII
@@ -23621,7 +23621,7 @@ T�l. : +33(0)6 7983 6418 ~ www.didiermorandi.com
 
 
 
-From 7775280832025323434
+From 7775280832025323434 Mon Jun 20 17:11:11 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -23675,7 +23675,7 @@ who:   kenneth dot h dot fairfield
 where: intel dot com
 
 
-From 7358503848502978456
+From 7358503848502978456 Mon Jun 20 17:44:43 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -23732,7 +23732,7 @@ Any one have a version that works on EBCDIC machines....
 
 
 
-From 8941319551639983493
+From 8941319551639983493 Mon Jun 20 17:57:35 2005
 X-Google-Thread: 1164f8,c78d20edc08d35f1
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -23772,7 +23772,7 @@ Kaplow Klips & Baffle:	http://nira-rocketry.org/LeadingEdge/Phantom4000.pdf
 ... One nation under surveillance, divisive, with liberty and justice for none.
 
 
-From 7312170408214815075
+From 7312170408214815075 Mon Jun 20 18:02:57 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -23819,7 +23819,7 @@ Kaplow Klips & Baffle:	http://nira-rocketry.org/LeadingEdge/Phantom4000.pdf
 ... One nation under surveillance, divisive, with liberty and justice for none.
 
 
-From -227141648212397795
+From -227141648212397795 Mon Jun 20 18:34:33 2005
 X-Google-Thread: 1164f8,305f0fb65cf3f20e
 X-Google-Thread: f7344,305f0fb65cf3f20e
 X-Google-Attributes: gid1164f8,gidf7344,public
@@ -23861,7 +23861,7 @@ it knows of boards newer than it.
 There are always cheap VMS-compatible scsi cards on Ebay.
 
 
-From -1263893654286632856
+From -1263893654286632856 Mon Jun 20 19:37:42 2005
 X-Google-Thread: 1164f8,c78d20edc08d35f1
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -23901,7 +23901,7 @@ Another question?
 D.
 
 
-From 7529418941185297136
+From 7529418941185297136 Mon Jun 20 14:46:24 2005
 X-Google-Thread: 1164f8,305f0fb65cf3f20e
 X-Google-Thread: f7344,305f0fb65cf3f20e
 X-Google-Attributes: gid1164f8,gidf7344,public
@@ -23943,7 +23943,7 @@ Thomas Jahns
 D. E. Knuth, The TeXbook, Addison-Wesley 1984, 1986, 1996, p. 9
 
 
-From -4154927796386320411
+From -4154927796386320411 Tue Jun 21 01:52:01 2005
 X-Google-Thread: 1164f8,c78d20edc08d35f1
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -23978,7 +23978,7 @@ Though I've tried, I've fallen... / I have sunk so low
 I have messed up / Better I should know
 
 
-From -1316251112983689598
+From -1316251112983689598 Tue Jun 21 06:38:22 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -24033,7 +24033,7 @@ was indeed 1961.
 +----------------------------------------------------------------+
 
 
-From 4082489509559725602
+From 4082489509559725602 Tue Jun 21 06:41:54 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -24094,7 +24094,7 @@ It was also called MORTRAN from SLAC (the Stanford Linear Accelerator...)
 +----------------------------------------------------------------+
 
 
-From -2739961365561826972
+From -2739961365561826972 Tue Jun 21 05:26:50 2005
 X-Google-Thread: 1164f8,c78d20edc08d35f1
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -24140,7 +24140,7 @@ it by ythemselves without having to purchase a (expensive) system first.
 D.
 
 
-From 6502633605531254392
+From 6502633605531254392 Tue Jun 21 12:01:46 2005
 X-Google-Thread: 1164f8,c78d20edc08d35f1
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -24185,7 +24185,7 @@ Though I've tried, I've fallen... / I have sunk so low
 I have messed up / Better I should know
 
 
-From -8168196641758202439
+From -8168196641758202439 Tue Jun 21 12:08:44 2005
 X-Google-Thread: 1164f8,c78d20edc08d35f1
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -24234,7 +24234,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From -1827734070318153486
+From -1827734070318153486 Tue Jun 21 14:01:12 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -24282,7 +24282,7 @@ Bruce B. Reynolds, Trailing Edge Technologies, Glenside PA
 
 
 
-From -8588227990709612068
+From -8588227990709612068 Tue Jun 21 12:19:27 2005
 X-Google-Thread: 1164f8,c78d20edc08d35f1
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -24351,7 +24351,7 @@ no idea how I'd advise any customer who does serious computing.
 Subtract a hundred and four for e-mail.
 
 
-From -7274550814699645795
+From -7274550814699645795 Tue Jun 21 14:52:40 2005
 X-Google-Thread: 1164f8,c78d20edc08d35f1
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -24417,7 +24417,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From 6085260623247814243
+From 6085260623247814243 Tue Jun 21 16:47:35 2005
 X-Google-Thread: 1164f8,c78d20edc08d35f1
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -24451,7 +24451,7 @@ Course. VMS on Itanium is here for a moment, I tell you.
 D.
 
 
-From -1270589686635721745
+From -1270589686635721745 Tue Jun 21 18:38:18 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -24489,7 +24489,7 @@ Brian {Hamilton Kelly}                                     bhk@dsl.co.uk
                              Blaise Pascal, /Lettres Provinciales/, 1657
 
 
-From 676228423483866236
+From 676228423483866236 Wed Jun 22 00:52:21 2005
 X-Google-Thread: 1164f8,c78d20edc08d35f1
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -24530,7 +24530,7 @@ or
 
 
 
-From 8177739655977928599
+From 8177739655977928599 Wed Jun 22 03:22:53 2005
 X-Google-Thread: 1164f8,4357066530e30114,start
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -24581,7 +24581,7 @@ bdn103@nospam.hotmail.com
 
 
 
-From 8164005716630023431
+From 8164005716630023431 Wed Jun 22 06:17:58 2005
 X-Google-Thread: 1164f8,4357066530e30114
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -24645,7 +24645,7 @@ You should also get a text like "CPU 1 fan failure" on the OCP.
 _veli
 
 
-From 594305471878568950
+From 594305471878568950 Wed Jun 22 07:04:31 2005
 X-Google-Thread: 1164f8,c78d20edc08d35f1
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -24698,7 +24698,7 @@ better years after years... Well I hope so.
 D.
 
 
-From 1855038937906686027
+From 1855038937906686027 Wed Jun 22 08:58:33 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -24732,7 +24732,7 @@ English) used by non-native speakers in academia.
 scs
 
 
-From 6074430272663538821
+From 6074430272663538821 Wed Jun 22 15:40:08 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -24777,7 +24777,7 @@ the neck" when describing how to (ahem) make a closed G.
 
 
 
-From -7698689864965959521
+From -7698689864965959521 Wed Jun 22 08:50:16 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -24828,7 +24828,7 @@ Law of Probable Dispersal:
 distributed.
 
 
-From -526756420014154009
+From -526756420014154009 Wed Jun 22 12:50:46 2005
 X-Google-Thread: 1164f8,c78d20edc08d35f1
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -24910,7 +24910,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From 4444486432275001021
+From 4444486432275001021 Wed Jun 22 07:40:59 2005
 X-Google-Thread: 1164f8,c78d20edc08d35f1
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -24986,7 +24986,7 @@ that is how the work is going.
 Subtract a hundred and four for e-mail.
 
 
-From 1747264992137215198
+From 1747264992137215198 Wed Jun 22 09:32:08 2005
 X-Google-Thread: 1164f8,c78d20edc08d35f1
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -25049,7 +25049,7 @@ work.
 Subtract a hundred and four for e-mail.
 
 
-From -574844850493680074
+From -574844850493680074 Wed Jun 22 13:01:07 2005
 X-Google-Thread: 1164f8,ce30035a7a83c87d,start
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -25089,7 +25089,7 @@ Hans Vlems
 
 
 
-From -2070054592688719690
+From -2070054592688719690 Wed Jun 22 12:15:55 2005
 X-Google-Thread: 1164f8,c78d20edc08d35f1
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -25123,7 +25123,7 @@ Though I've tried, I've fallen... / I have sunk so low
 I have messed up / Better I should know
 
 
-From 2307604003993180947
+From 2307604003993180947 Wed Jun 22 14:25:33 2005
 X-Google-Thread: 1164f8,ce30035a7a83c87d
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -25173,7 +25173,7 @@ On Wed, 22 Jun 2005, hvlems@freenet.de wrote:
 >
 
 
-From -1521000288918205622
+From -1521000288918205622 Wed Jun 22 11:00:41 2005
 X-Google-Thread: 1164f8,c78d20edc08d35f1
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -25230,7 +25230,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From 2000594295218948924
+From 2000594295218948924 Thu Jun 23 13:50:22 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -25292,7 +25292,7 @@ T
 
 
 
-From 3111901601021415354
+From 3111901601021415354 Thu Jun 23 17:23:33 2005
 X-Google-Thread: f7344,a953085f2533e4af,start
 X-Google-Thread: 1164f8,a953085f2533e4af,start
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -25338,7 +25338,7 @@ phillip
 
 
 
-From 2049429877934080388
+From 2049429877934080388 Thu Jun 23 20:09:34 2005
 X-Google-Thread: 1164f8,ce30035a7a83c87d
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -25406,7 +25406,7 @@ if
 
 
 
-From 5223797358824452836
+From 5223797358824452836 Thu Jun 23 22:12:27 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -25449,7 +25449,7 @@ OpenVMS:     Eight out of ten hackers prefer *other* operating systems.
 http://www.openvms-rocks.com    Deathrow Public-Access OpenVMS Cluster.
 
 
-From 6057920634589656656
+From 6057920634589656656 Fri Jun 24 01:55:22 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -25508,7 +25508,7 @@ HP could really come down on you hard, and seize your equipment or worse.
 
 
 
-From 7955556841415683610
+From 7955556841415683610 Fri Jun 24 02:11:56 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -25599,7 +25599,7 @@ Coming soon:
 Unofficial OpenVMS Marketing Home Page
 
 
-From 6241626476907504310
+From 6241626476907504310 Fri Jun 24 03:27:40 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -25672,7 +25672,7 @@ news:1119547413.927899.39870@z14g2000cwz.googlegroups.com...
 
 
 
-From 5575524538344027722
+From 5575524538344027722 Fri Jun 24 03:58:01 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -25723,7 +25723,7 @@ HP: give us distribution for hobbyists, or we reveal the proof that
 you're porting VMS to the 8086 :-) :-) :-) :-) :-) :-) :-) :-)
 
 
-From -7550961457168747039
+From -7550961457168747039 Fri Jun 24 05:02:30 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -25785,7 +25785,7 @@ DFE Ultralights, Inc.              E-Mail: davef@tsoft-inc.com
 Vanderbilt, PA  15486
 
 
-From 6436092008212092282
+From 6436092008212092282 Fri Jun 24 05:07:07 2005
 X-Google-Thread: 1164f8,827da0d9113a13d7
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -25874,7 +25874,7 @@ Patrick Jankowiak
   - reply to  r e c y c l e r AT s w b e l l DOT n e t
 
 
-From -8379227837954039965
+From -8379227837954039965 Fri Jun 24 05:17:22 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -25950,7 +25950,7 @@ Patrick Jankowiak
   - reply to  r e c y c l e r AT s w b e l l DOT n e t
 
 
-From 289458652568737519
+From 289458652568737519 Fri Jun 24 05:24:45 2005
 X-Google-Thread: 1164f8,4357066530e30114
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -25991,7 +25991,7 @@ Patrick Jankowiak
   - reply to  r e c y c l e r AT s w b e l l DOT n e t
 
 
-From 1886280657235175701
+From 1886280657235175701 Fri Jun 24 08:01:57 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -26034,7 +26034,7 @@ they want to take the equipment I even hold the door open for them.
 
 
 
-From -7239351467584729686
+From -7239351467584729686 Fri Jun 24 08:26:50 2005
 X-Google-Thread: f7344,a953085f2533e4af
 X-Google-Thread: 1164f8,a953085f2533e4af
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -26087,7 +26087,7 @@ Didier MORANDI - Expert informaticien - VMS / SAP
 T�l. : +33(0)6 7983 6418 ~ www.didiermorandi.com
 
 
-From 7741978679963319541
+From 7741978679963319541 Fri Jun 24 11:57:01 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -26124,7 +26124,7 @@ Though I've tried, I've fallen... / I have sunk so low
 I have messed up / Better I should know
 
 
-From -4527276787302989881
+From -4527276787302989881 Tue Jun 14 17:59:04 2005
 X-Google-Thread: 1164f8,338c7401a6d8b358
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -26191,7 +26191,7 @@ dd wrote:
 
 
 
-From 6008613955203693377
+From 6008613955203693377 Tue Jun 14 17:23:40 2005
 X-Google-Thread: 1164f8,bbb1768a77b8475
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -26242,7 +26242,7 @@ Andy
 
 
 
-From 6052343023615438660
+From 6052343023615438660 Tue Jun 14 23:17:32 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -26315,7 +26315,7 @@ for object, exec and data files.
 
 
 
-From 2870676827768534571
+From 2870676827768534571 Tue Jun 14 23:37:24 2005
 X-Google-Thread: 1164f8,bbb1768a77b8475
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -26372,7 +26372,7 @@ Tom
 
 
 
-From 4944341104316871946
+From 4944341104316871946 Wed Jun 15 11:21:51 2005
 X-Google-Thread: 1164f8,c178ef3c5e892a67
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -26443,7 +26443,7 @@ Andy
 
 
 
-From 808717455377957399
+From 808717455377957399 Wed Jun 15 14:49:53 2005
 X-Google-Thread: f7344,c178ef3c5e892a67
 X-Google-Thread: 1164f8,c178ef3c5e892a67
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -26482,7 +26482,7 @@ On 14 Jun 2005 13:33:13 -0400, adykes@panix.com (Al Dykes) wrote:
 Yeah - it had a pretty good form of WYSIWYG long before others.
 
 
-From -4880866438081374620
+From -4880866438081374620 Wed Jun 15 15:20:48 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -26533,7 +26533,7 @@ dunric@yahoo.com wrote:
 
 
 
-From 5584932658462307712
+From 5584932658462307712 Wed Jun 15 23:55:38 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -26585,7 +26585,7 @@ Brian {Hamilton Kelly}                                     bhk@dsl.co.uk
                              Blaise Pascal, /Lettres Provinciales/, 1657
 
 
-From -7121418553874211847
+From -7121418553874211847 Thu Jun 16 08:16:25 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -26627,7 +26627,7 @@ Randy Howard (2reply remove FOOBAR)
    I just care about success." --Steve Jobs
 
 
-From -6699964318295322343
+From -6699964318295322343 Thu Jun 16 09:50:11 2005
 X-Google-Thread: f7344,c178ef3c5e892a67
 X-Google-Thread: 1164f8,c178ef3c5e892a67
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -26665,7 +26665,7 @@ Nigel Barker
 Live from the sunny Cote d'Azur
 
 
-From 7943472113139881967
+From 7943472113139881967 Thu Jun 16 17:58:27 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -26711,7 +26711,7 @@ Kaplow Klips & Baffle:	http://nira-rocketry.org/LeadingEdge/Phantom4000.pdf
 	Homeland Security Administration: The Gestapo of the 21st Century
 
 
-From 1429265319651784962
+From 1429265319651784962 Thu Jun 16 22:21:23 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -26760,7 +26760,7 @@ See http://www.decodesystems.com/heathkit-pcc-jul77.html for H-8 and H-11.
 
 
 
-From 4425545590938305921
+From 4425545590938305921 Thu Jun 16 22:41:58 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -26807,7 +26807,7 @@ news@alderson.users.panix.com                       | \ / campaign against |
                          --Death, of the Endless    | / \ postings         |
 
 
-From 8580696040729782299
+From 8580696040729782299 Fri Jun 17 17:16:21 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -26857,7 +26857,7 @@ I support drug testing. I believe every public official should be given a
 shot of sodium pentathol and ask "Which laws have you broken this week?".
 
 
-From 7634560402036472057
+From 7634560402036472057 Fri Jun 17 17:43:44 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -26924,7 +26924,7 @@ for a while.
 
 
 
-From 7583764613750443513
+From 7583764613750443513 Fri Jun 17 20:06:56 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -26975,7 +26975,7 @@ hobbyists.
 
 
 
-From -2918450821035628233
+From -2918450821035628233 Fri Jun 17 20:10:22 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -27027,7 +27027,7 @@ saying FORTRAN because that's how it's written all through the listing.
 
 
 
-From 937904396673063748
+From 937904396673063748 Thu Jun 16 23:42:00 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -27156,7 +27156,7 @@ Brian {Hamilton Kelly}                                     bhk@dsl.co.uk
                              Blaise Pascal, /Lettres Provinciales/, 1657
 
 
-From 1791895546477977428
+From 1791895546477977428 Fri Jun 17 23:53:08 2005
 X-Google-Thread: 1164f8,32a502acadfc9a56,start
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -27186,7 +27186,7 @@ Henk Borsje
 
 
 
-From -6059293529696514337
+From -6059293529696514337 Sat Jun 18 01:05:35 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -27246,7 +27246,7 @@ Kaplow Klips & Baffle:	http://nira-rocketry.org/LeadingEdge/Phantom4000.pdf
         society. --Stephen R. Covey
 
 
-From -8672216013345803631
+From -8672216013345803631 Sat Jun 18 02:48:30 2005
 X-Google-Thread: 1164f8,32a502acadfc9a56
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -27307,7 +27307,7 @@ Coming soon:
 Unofficial OpenVMS Marketing Home Page
 
 
-From 6560532866472801659
+From 6560532866472801659 Sat Jun 18 04:30:39 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -27362,7 +27362,7 @@ No.  They'd be afraid of liability issues, at the very least.
 
 
 
-From 4808307358857010693
+From 4808307358857010693 Sat Jun 18 00:07:10 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -27403,7 +27403,7 @@ Brian {Hamilton Kelly}                                     bhk@dsl.co.uk
                              Blaise Pascal, /Lettres Provinciales/, 1657
 
 
-From -7097555230441341157
+From -7097555230441341157 Sat Jun 18 13:12:42 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -27495,7 +27495,7 @@ longer programming in the language when Fortran 90 came out.
 
 
 
-From 4970347444924839442
+From 4970347444924839442 Sat Jun 18 17:47:30 2005
 X-Google-Thread: 1164f8,32a502acadfc9a56
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -27564,7 +27564,7 @@ news:42B38B7E.5F7C0685@comcast.net...
 
 
 
-From -426315452590565569
+From -426315452590565569 Sat Jun 18 19:47:04 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -27622,7 +27622,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From 996796556171982101
+From 996796556171982101 Sat Jun 18 19:57:04 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -27670,7 +27670,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From -2451959939240521160
+From -2451959939240521160 Sat Jun 18 22:01:01 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -27710,7 +27710,7 @@ without the BASIC part.
 
 
 
-From 4646741897633803548
+From 4646741897633803548 Sun Jun 19 04:51:52 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -27858,7 +27858,7 @@ news@alderson.users.panix.com                       | \ / campaign against |
                          --Death, of the Endless    | / \ postings         |
 
 
-From -7682328241014488175
+From -7682328241014488175 Sun Jun 19 06:41:58 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -27901,7 +27901,7 @@ else besides MIT?
 librik@panix.com
 
 
-From -6207496235013406915
+From -6207496235013406915 Sun Jun 19 08:13:01 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -27962,7 +27962,7 @@ And my fingers have forgotten...the last line doesn't feel right.
 Subtract a hundred and four for e-mail.
 
 
-From 5869052339322731281
+From 5869052339322731281 Sun Jun 19 11:09:37 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -28021,7 +28021,7 @@ Brian {Hamilton Kelly}                                     bhk@dsl.co.uk
                              Blaise Pascal, /Lettres Provinciales/, 1657
 
 
-From -1952480055838516053
+From -1952480055838516053 Sun Jun 19 12:36:05 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -28077,7 +28077,7 @@ on a VAX 11/785 running UNIX.
 
 
 
-From 6342021557283800854
+From 6342021557283800854 Sun Jun 19 12:54:00 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -28154,7 +28154,7 @@ ____________
 
 
 
-From 3281120861085623004
+From 3281120861085623004 Sun Jun 19 14:15:32 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -28205,7 +28205,7 @@ David P.
 
 
 
-From 2025972527955802435
+From 2025972527955802435 Sun Jun 19 18:41:28 2005
 X-Google-Thread: 1164f8,827da0d9113a13d7,start
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -28280,7 +28280,7 @@ Patrick Jankowiak
   - reply to  r e c y c l e r AT s w b e l l DOT n e t
 
 
-From 7560230916592476298
+From 7560230916592476298 Sun Jun 19 21:01:24 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -28336,7 +28336,7 @@ As complexity rises, precise statements lose meaning,
 and meaningful statements lose precision. -- Lotfi Zadeh 
 
 
-From 1304288152066911027
+From 1304288152066911027 Sun Jun 19 23:40:55 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -28394,7 +28394,7 @@ Thank you.
 
 
 
-From -3409027598066798244
+From -3409027598066798244 Mon Jun 20 02:59:07 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -28467,7 +28467,7 @@ in all capitals.
 +----------------------------------------------------------------+
 
 
-From -732934351336692106
+From -732934351336692106 Mon Jun 20 02:19:32 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -28549,7 +28549,7 @@ mentions, just never in contemporary work.
 
 
 
-From -5282314496901987335
+From -5282314496901987335 Mon Jun 20 02:25:43 2005
 X-Google-Thread: 1164f8,827da0d9113a13d7
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -28619,7 +28619,7 @@ On Sun, 19 Jun 2005 18:41:28 GMT, Opcom <eccm@swbell.net> wrote:
 
 
 
-From -1042978517964397073
+From -1042978517964397073 Mon Jun 20 03:09:17 2005
 X-Google-Thread: ffc31,f6ce63cedf97d283
 X-Google-Thread: fdd80,f6ce63cedf97d283
 X-Google-Thread: 1164f8,f6ce63cedf97d283
@@ -28691,7 +28691,7 @@ Kirk Russell            <kirk@ba23.org>            http://www.ba23.org/
 Bridlewood Software Testers Guild                  Ottawa Ontario Canada
 
 
-From -8969243614641020351
+From -8969243614641020351 Mon Jun 20 09:29:31 2005
 X-Google-Thread: 1164f8,32a502acadfc9a56
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -28745,7 +28745,7 @@ So was my granny; she died anyway.
 scs
 
 
-From 1651938260992447910
+From 1651938260992447910 Mon Jun 20 09:39:57 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -28785,7 +28785,7 @@ Randy Howard (2reply remove FOOBAR)
    I just care about success." --Steve Jobs
 
 
-From -933400233634696011
+From -933400233634696011 Mon Jun 20 10:06:34 2005
 X-Google-Thread: 1164f8,32a502acadfc9a56
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -28821,7 +28821,7 @@ phillip
 
 
 
-From 5305014556598912338
+From 5305014556598912338 Mon Jun 20 10:15:38 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -28869,7 +28869,7 @@ the first letter capitalized)."
 scs
 
 
-From 4263029997277715530
+From 4263029997277715530 Mon Jun 20 10:22:38 2005
 X-Google-Thread: 1164f8,305f0fb65cf3f20e,start
 X-Google-Thread: f7344,305f0fb65cf3f20e,start
 X-Google-Attributes: gid1164f8,gidf7344,public
@@ -28905,7 +28905,7 @@ phillip
 
 
 
-From -2377278161756204788
+From -2377278161756204788 Mon Jun 20 12:09:08 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -28953,7 +28953,7 @@ Though I've tried, I've fallen... / I have sunk so low
 I have messed up / Better I should know
 
 
-From -2661689228444654385
+From -2661689228444654385 Mon Jun 20 12:23:41 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -29003,7 +29003,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From -5954304354454645874
+From -5954304354454645874 Mon Jun 20 11:09:25 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -29067,7 +29067,7 @@ and others.
 Subtract a hundred and four for e-mail.
 
 
-From 7214279163202817996
+From 7214279163202817996 Sat Jun 11 20:10:07 2005
 X-Google-Thread: 1164f8,4b30ae1c06cd60a0
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -29113,7 +29113,7 @@ Kaplow Klips & Baffle:	http://nira-rocketry.org/LeadingEdge/Phantom4000.pdf
 	Homeland Security Administration: The Gestapo of the 21st Century
 
 
-From 2042701543703324228
+From 2042701543703324228 Sat Jun 11 23:28:01 2005
 X-Google-Thread: 1164f8,4b30ae1c06cd60a0
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -29149,7 +29149,7 @@ in a (31-day month) = 750 KWH * 1.05 cents = $7.87 a month. Big deal.
 
 
 
-From 5543873706678488363
+From 5543873706678488363 Sun Jun 12 05:46:24 2005
 X-Google-Thread: 1164f8,4b30ae1c06cd60a0
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -29240,7 +29240,7 @@ http://www.newsfeeds.com The #1 Newsgroup Service in the World! 120,000+ Newsgro
 ----= East and West-Coast Server Farms - Total Privacy via Encryption =----
 
 
-From 5489687006657995205
+From 5489687006657995205 Sun Jun 12 10:21:34 2005
 X-Google-Thread: fd705,1509cff7a94aa953,start
 X-Google-Thread: 1164f8,1509cff7a94aa953,start
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -29278,7 +29278,7 @@ Paul
 
 
 
-From -9081459999297369769
+From -9081459999297369769 Sun Jun 12 11:56:22 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -29328,7 +29328,7 @@ The "History of Adventure" section may help.
 
 
 
-From 2081820300644734864
+From 2081820300644734864 Sun Jun 12 13:00:45 2005
 X-Google-Thread: 1164f8,823f408fc7a1b2b8,start
 X-Google-Thread: f7344,823f408fc7a1b2b8,start
 X-Google-Attributes: gid1164f8,gidf7344,public
@@ -29354,7 +29354,7 @@ this is?  (I don't have it yet, so I can't test out anything.)
 
 
 
-From -1310888329288982762
+From -1310888329288982762 Sun Jun 12 14:19:21 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -29395,7 +29395,7 @@ Though I've tried, I've fallen... / I have sunk so low
 I have messed up / Better I should know
 
 
-From -310010672542359734
+From -310010672542359734 Sun Jun 12 14:27:49 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -29459,7 +29459,7 @@ Faculty of Computer Science                     dfevans@bbcr.uwaterloo.ca
 Dalhousie University, Halifax, Canada  http://bbcr.uwaterloo.ca/~dfevans/
 
 
-From 8501657601368748378
+From 8501657601368748378 Sun Jun 12 19:00:59 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -29519,7 +29519,7 @@ news@alderson.users.panix.com                       | \ / campaign against |
                          --Death, of the Endless    | / \ postings         |
 
 
-From 278385373345350146
+From 278385373345350146 Sun Jun 12 22:23:20 2005
 X-Google-Thread: 1164f8,4b30ae1c06cd60a0
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -29571,7 +29571,7 @@ WVNET
 >> work around.
 
 
-From 7374030273968152795
+From 7374030273968152795 Mon Jun 13 00:01:11 2005
 X-Google-Thread: 1164f8,4b30ae1c06cd60a0
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -29614,7 +29614,7 @@ Chuck
 
 
 
-From 8022801865804931260
+From 8022801865804931260 Mon Jun 13 00:59:59 2005
 X-Google-Thread: 1164f8,4b30ae1c06cd60a0
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -29658,7 +29658,7 @@ George Cook
 WVNET
 
 
-From -8643078200533950609
+From -8643078200533950609 Mon Jun 13 01:41:46 2005
 X-Google-Thread: 1164f8,bbb1768a77b8475
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -29700,7 +29700,7 @@ of the LEDs?  Do you hear any Beep codes?
 
 
 
-From -7390876805411306458
+From -7390876805411306458 Mon Jun 13 03:16:40 2005
 X-Google-Thread: 1164f8,4b30ae1c06cd60a0
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -29738,7 +29738,7 @@ Chuck
 
 
 
-From 1499352388665514935
+From 1499352388665514935 Mon Jun 13 08:01:59 2005
 X-Google-Thread: 1164f8,823f408fc7a1b2b8
 X-Google-Thread: f7344,823f408fc7a1b2b8
 X-Google-Attributes: gid1164f8,gidf7344,public
@@ -29779,7 +29779,7 @@ bus, if they are 68pins connectors, its a wide bus. I guess.
 Alex.
 
 
-From -3204472407141406352
+From -3204472407141406352 Sun Jun 12 21:18:43 2005
 X-Google-Thread: 1164f8,4b30ae1c06cd60a0
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -29829,7 +29829,7 @@ Raw, Cooked or Well-done, it's all half baked.
 EPIC, The Architecture of the future, always has been, always will be.
 
 
-From 8323473244781896129
+From 8323473244781896129 Mon Jun 13 09:25:21 2005
 X-Google-Thread: 1164f8,216727d18cd7bb49
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -29867,7 +29867,7 @@ Wolfgang
  --------------------------------------------------------------------
 
 
-From 6238742218459281916
+From 6238742218459281916 Mon Jun 13 09:49:48 2005
 X-Google-Thread: 1164f8,823f408fc7a1b2b8
 X-Google-Thread: f7344,823f408fc7a1b2b8
 X-Google-Attributes: gid1164f8,gidf7344,public
@@ -29921,7 +29921,7 @@ The Ultrascsi style BA356 aka DS-BA356-xx (blue box) have typically
 _veli
 
 
-From -6247598164770735275
+From -6247598164770735275 Mon Jun 13 12:39:12 2005
 X-Google-Thread: 1164f8,4b30ae1c06cd60a0
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -29957,7 +29957,7 @@ between 350 and 400 watts.
 Hans.
 
 
-From -209649321042907683
+From -209649321042907683 Mon Jun 13 13:57:01 2005
 X-Google-Thread: 1164f8,338c7401a6d8b358,start
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -29989,7 +29989,7 @@ TIA,
 Duy
 
 
-From 505678340162414845
+From 505678340162414845 Mon Jun 13 15:05:37 2005
 X-Google-Thread: 1164f8,4b30ae1c06cd60a0
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -30040,7 +30040,7 @@ I've yet to see an early Alpha box drag anything over 500w total.
 The CO
 
 
-From 2373234427486609242
+From 2373234427486609242 Mon Jun 13 18:10:37 2005
 X-Google-Thread: 1164f8,4b30ae1c06cd60a0
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -30083,7 +30083,7 @@ the consumption is a lot less, about 200 W apiece, much less with modern
 scs
 
 
-From -6036687305633367526
+From -6036687305633367526 Mon Jun 13 18:19:07 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -30116,7 +30116,7 @@ about 392 Kib.
 scs
 
 
-From 3263067097009766637
+From 3263067097009766637 Mon Jun 13 18:32:09 2005
 X-Google-Thread: f7344,c178ef3c5e892a67
 X-Google-Thread: 1164f8,c178ef3c5e892a67
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -30164,7 +30164,7 @@ I still have a button from a tradeshow:
 
 
 
-From 1393867041197584070
+From 1393867041197584070 Mon Jun 13 18:38:56 2005
 X-Google-Thread: 1164f8,50ff119c4734bc9f
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -30199,7 +30199,7 @@ motherboard connectors and keep all the wiring straight since DEC and the
 PC power supply use different color codes for the wires.
 
 
-From -4548331514435853506
+From -4548331514435853506 Mon Jun 13 18:50:22 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -30265,7 +30265,7 @@ binary executable file is 162k
 Anne & Lynn Wheeler | http://www.garlic.com/~lynn/
 
 
-From 2022515793414844269
+From 2022515793414844269 Mon Jun 13 20:13:32 2005
 X-Google-Thread: 1164f8,823f408fc7a1b2b8
 X-Google-Thread: f7344,823f408fc7a1b2b8
 X-Google-Attributes: gid1164f8,gidf7344,public
@@ -30300,7 +30300,7 @@ The connectors on my BA350 and BA356 are all narrow.
 
 
 
-From 7313823703339367338
+From 7313823703339367338 Mon Jun 13 20:00:39 2005
 X-Google-Thread: 1164f8,823f408fc7a1b2b8
 X-Google-Thread: f7344,823f408fc7a1b2b8
 X-Google-Attributes: gid1164f8,gidf7344,public
@@ -30355,7 +30355,7 @@ Raw, Cooked or Well-done, it's all half baked.
 EPIC, The Architecture of the future, always has been, always will be.
 
 
-From -1659796764731561022
+From -1659796764731561022 Mon Jun 13 20:27:36 2005
 X-Google-Thread: 1164f8,4b30ae1c06cd60a0
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -30397,7 +30397,7 @@ George Cook
 WVNET
 
 
-From 6827393527385319485
+From 6827393527385319485 Mon Jun 13 21:06:10 2005
 X-Google-Thread: f7344,c178ef3c5e892a67
 X-Google-Thread: 1164f8,c178ef3c5e892a67
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -30461,7 +30461,7 @@ http://www.newsfeeds.com The #1 Newsgroup Service in the World! 120,000+ Newsgro
 ----= East and West-Coast Server Farms - Total Privacy via Encryption =----
 
 
-From -2197271251752494756
+From -2197271251752494756 Mon Jun 13 20:59:13 2005
 X-Google-Thread: 1164f8,338c7401a6d8b358
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -30511,7 +30511,7 @@ dd schrieb:
 > Duy
 
 
-From -7899987224885107047
+From -7899987224885107047 Mon Jun 13 20:58:27 2005
 X-Google-Thread: 1164f8,338c7401a6d8b358
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -30560,7 +30560,7 @@ dd schrieb:
 > Duy
 
 
-From 5600994853531233397
+From 5600994853531233397 Mon Jun 13 20:58:17 2005
 X-Google-Thread: 1164f8,338c7401a6d8b358
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -30609,7 +30609,7 @@ dd schrieb:
 > Duy
 
 
-From 7994206512368321033
+From 7994206512368321033 Mon Jun 13 21:01:47 2005
 X-Google-Thread: 1164f8,338c7401a6d8b358
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -30652,7 +30652,7 @@ dd schrieb:
 > Duy
 
 
-From 4826252089774964449
+From 4826252089774964449 Mon Jun 13 23:53:46 2005
 X-Google-Thread: 1164f8,338c7401a6d8b358
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -30701,7 +30701,7 @@ dd wrote:
 
 
 
-From -1006720903211609453
+From -1006720903211609453 Tue Jun 14 03:50:18 2005
 X-Google-Thread: 1164f8,338c7401a6d8b358
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -30750,7 +30750,7 @@ set console graphics
 Adam
 
 
-From -1006703288178888895
+From -1006703288178888895 Tue Jun 14 04:04:14 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -30792,7 +30792,7 @@ Paul
 
 
 
-From -8747656696685974789
+From -8747656696685974789 Tue Jun 14 06:28:41 2005
 X-Google-Thread: 1164f8,823f408fc7a1b2b8
 X-Google-Thread: f7344,823f408fc7a1b2b8
 X-Google-Attributes: gid1164f8,gidf7344,public
@@ -30830,7 +30830,7 @@ Hans
 
 
 
-From -1716978917196817963
+From -1716978917196817963 Tue Jun 14 06:53:20 2005
 X-Google-Thread: 1164f8,823f408fc7a1b2b8
 X-Google-Thread: f7344,823f408fc7a1b2b8
 X-Google-Attributes: gid1164f8,gidf7344,public
@@ -30885,7 +30885,7 @@ it out (-MH) or the lower 8 bits (-MG)
 _veli
 
 
-From -1614857993145623660
+From -1614857993145623660 Tue Jun 14 10:25:48 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -30909,13 +30909,13 @@ In comp.sys.dec dunric@yahoo.com wrote:
 >around 1979.
 
 Nowadays there's quite a bit of comprehensive information available online.
-From memory, "Dungeon" was split in three parts: Zork 1, 2, and 3.
+>From memory, "Dungeon" was split in three parts: Zork 1, 2, and 3.
 Parts were shuffeled around, others were removed and some were added.
 
 scs
 
 
-From 7560038205324855658
+From 7560038205324855658 Tue Jun 14 10:31:08 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -30935,7 +30935,7 @@ Xref: g2news1.google.com alt.folklore.computers:36230 comp.sys.dec:1722
 
 In comp.sys.dec S.C.Sprong <scsprong@gmail.com> wrote:
 >Nowadays there's quite a bit of comprehensive information available online.
->From memory,
+>>From memory,
 
 Before I get accused of old-fartitude before my time, I mean: from memory
 I acquired by playing the games in various guises, reading source code and
@@ -30945,7 +30945,7 @@ phew,
 scs
 
 
-From 2183048769783278773
+From 2183048769783278773 Tue Jun 14 12:08:56 2005
 X-Google-Thread: 1164f8,338c7401a6d8b358
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -30977,7 +30977,7 @@ Well, you don't have to physically remove it, just unplug either power or
 scsi cable.
 
 
-From -1909253032746249149
+From -1909253032746249149 Tue Jun 14 14:51:25 2005
 X-Google-Thread: 1164f8,338c7401a6d8b358
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -31030,7 +31030,7 @@ Tom Crabtree wrote:
 > 
 
 
-From -5146240561554552910
+From -5146240561554552910 Tue Jun 14 15:58:02 2005
 X-Google-Thread: 1164f8,7de8fe612b225254,start
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII
@@ -31171,7 +31171,7 @@ seen in light , because postal employees do some cheat some times....ok
 6. wajdi a.aziz- SAUDI ARABIA P.O.Box 18456 Jeddah 21415
 
 
-From 6378833348708714188
+From 6378833348708714188 Tue Jun 14 17:23:31 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -31217,7 +31217,7 @@ Kaplow Klips & Baffle:	http://nira-rocketry.org/LeadingEdge/Phantom4000.pdf
         liberty. -- Thomas Jefferson
 
 
-From 5859045818155010671
+From 5859045818155010671 Tue Jun 14 17:26:45 2005
 X-Google-Thread: f7344,c178ef3c5e892a67
 X-Google-Thread: 1164f8,c178ef3c5e892a67
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -31263,7 +31263,7 @@ Kaplow Klips & Baffle:	http://nira-rocketry.org/LeadingEdge/Phantom4000.pdf
         liberty. -- Thomas Jefferson
 
 
-From -1913757102687017192
+From -1913757102687017192 Tue Jun 14 17:33:13 2005
 X-Google-Thread: f7344,c178ef3c5e892a67
 X-Google-Thread: 1164f8,c178ef3c5e892a67
 X-Google-Attributes: gidf7344,gid1164f8,public
@@ -31322,7 +31322,7 @@ a d y k e s @ p a n i x . c o m
 Don't blame me. I voted for Gore.
 
 
-From -7676744656332027766
+From -7676744656332027766 Tue Jun 14 17:37:22 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -31380,7 +31380,7 @@ Kaplow Klips & Baffle:	http://nira-rocketry.org/LeadingEdge/Phantom4000.pdf
         liberty. -- Thomas Jefferson
 
 
-From -7187134496233467456
+From -7187134496233467456 Tue Jun 14 17:48:18 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -31436,7 +31436,7 @@ http://www.newsfeeds.com The #1 Newsgroup Service in the World! 120,000+ Newsgro
 ----= East and West-Coast Server Farms - Total Privacy via Encryption =----
 
 
-From -8164167858360042938
+From -8164167858360042938 Tue Jun 14 17:58:58 2005
 X-Google-Thread: fd705,1509cff7a94aa953
 X-Google-Thread: 1164f8,1509cff7a94aa953
 X-Google-Attributes: gidfd705,gid1164f8,public
@@ -31522,7 +31522,7 @@ David P.
 
 
 
-From 8606435714269377991
+From 8606435714269377991 Thu Jun  2 01:42:00 2005
 X-Google-Thread: fdb0e,8d48f4d0237dde20,start
 X-Google-Thread: fdd80,8d48f4d0237dde20,start
 X-Google-Thread: 10d0a0,8d48f4d0237dde20,start
@@ -31559,7 +31559,7 @@ news@alderson.users.panix.com                       | \ / campaign against |
                          --Death, of the Endless    | / \ postings         |
 
 
-From 7245020589147939455
+From 7245020589147939455 Thu Jun  2 12:38:28 2005
 X-Google-Thread: fdb0e,8d48f4d0237dde20
 X-Google-Thread: fdd80,8d48f4d0237dde20
 X-Google-Thread: 10d0a0,8d48f4d0237dde20
@@ -31610,7 +31610,7 @@ Tim.
 
 
 
-From 8475600792972377094
+From 8475600792972377094 Thu Jun  2 16:00:26 2005
 X-Google-Thread: 1164f8,50ff119c4734bc9f,start
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -31648,7 +31648,7 @@ Andy
 
 
 
-From -1053476005498876843
+From -1053476005498876843 Thu Jun  2 16:21:26 2005
 X-Google-Thread: 1164f8,50ff119c4734bc9f
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -31705,7 +31705,7 @@ http://www.newsfeeds.com The #1 Newsgroup Service in the World! 120,000+ Newsgro
 ----= East and West-Coast Server Farms - Total Privacy via Encryption =----
 
 
-From -5164568020638744739
+From -5164568020638744739 Thu Jun  2 18:12:20 2005
 X-Google-Thread: 1164f8,701670325861ad7,start
 X-Google-Thread: f7344,701670325861ad7,start
 X-Google-Attributes: gid1164f8,gidf7344,public
@@ -31749,7 +31749,7 @@ phillip
 
 
 
-From -1299668100565136442
+From -1299668100565136442 Thu Jun  2 18:37:34 2005
 X-Google-Thread: 1164f8,701670325861ad7
 X-Google-Thread: f7344,701670325861ad7
 X-Google-Attributes: gid1164f8,gidf7344,public
@@ -31826,7 +31826,7 @@ djesys@comcast.net
 
 
 
-From -2329687072433930227
+From -2329687072433930227 Thu Jun  2 18:53:47 2005
 X-Google-Thread: 1164f8,59f4db40bb085f2e,start
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -31882,7 +31882,7 @@ No Microsoft products were used in the preparation or
 transmission of this message 
 
 
-From 5440169026883438088
+From 5440169026883438088 Thu Jun  2 18:22:00 2005
 X-Google-Thread: 1164f8,50ff119c4734bc9f
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -31957,7 +31957,7 @@ Andy
 
 
 
-From 9018607016555296792
+From 9018607016555296792 Thu Jun  2 19:33:46 2005
 X-Google-Thread: 1164f8,701670325861ad7
 X-Google-Thread: f7344,701670325861ad7
 X-Google-Attributes: gid1164f8,gidf7344,public
@@ -32002,7 +32002,7 @@ User Action:  Wait for another process to be deleted, or increase the
 $
 
 
-From 8250661336504047875
+From 8250661336504047875 Fri Jun  3 03:56:08 2005
 X-Google-Thread: 1164f8,701670325861ad7
 X-Google-Thread: f7344,701670325861ad7
 X-Google-Attributes: gid1164f8,gidf7344,public
@@ -32037,7 +32037,7 @@ phillip
 
 
 
-From 3869818564831186336
+From 3869818564831186336 Fri Jun  3 11:07:58 2005
 X-Google-Thread: 1164f8,f8366cf96f1c4e9b,start
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -32074,7 +32074,7 @@ Andy
 
 
 
-From -6332555371088993291
+From -6332555371088993291 Fri Jun  3 17:43:36 2005
 X-Google-Thread: 1164f8,f8366cf96f1c4e9b
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -32114,7 +32114,7 @@ could stick in your OS install CD and see...)
 The above may not (yet) represent the opinions of my employer.
 
 
-From 4948137670623945827
+From 4948137670623945827 Fri Jun  3 18:38:35 2005
 X-Google-Thread: 1164f8,f8366cf96f1c4e9b
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -32165,7 +32165,7 @@ yet so I don't know it it's the drive or the PWS.
 
 
 
-From 7208541491111015569
+From 7208541491111015569 Fri Jun  3 20:36:18 2005
 X-Google-Thread: 1164f8,f8366cf96f1c4e9b
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -32214,7 +32214,7 @@ George Cook
 WVNET
 
 
-From 7969913385374893805
+From 7969913385374893805 Fri Jun  3 21:17:43 2005
 X-Google-Thread: 1164f8,50ff119c4734bc9f
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -32287,7 +32287,7 @@ Alex
 
 
 
-From -143301115782444678
+From -143301115782444678 Sat Jun  4 02:21:58 2005
 X-Google-Thread: 1164f8,f8366cf96f1c4e9b
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -32337,7 +32337,7 @@ On 3 Jun 2005 11:38:35 -0700, "johnhreinhardt@yahoo.com"
 
 
 
-From -4705091949887225812
+From -4705091949887225812 Sat Jun  4 03:58:25 2005
 X-Google-Thread: 1164f8,610cea4ecd7df953,start
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII
@@ -32378,7 +32378,7 @@ Larry Hicks
 
 
 
-From 4228756973673132291
+From 4228756973673132291 Mon Jun  6 10:29:17 2005
 X-Google-Thread: 1164f8,f8366cf96f1c4e9b
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -32437,7 +32437,7 @@ Andy
 
 
 
-From -2189448698299216583
+From -2189448698299216583 Mon Jun  6 10:25:40 2005
 X-Google-Thread: 1164f8,f8366cf96f1c4e9b
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -32489,7 +32489,7 @@ Andy
 
 
 
-From -8705057439962702703
+From -8705057439962702703 Mon Jun  6 10:34:00 2005
 X-Google-Thread: 1164f8,50ff119c4734bc9f
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -32575,7 +32575,7 @@ Andy
 
 
 
-From 7558048336077728774
+From 7558048336077728774 Mon Jun  6 10:31:07 2005
 X-Google-Thread: 1164f8,f8366cf96f1c4e9b
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -32639,7 +32639,7 @@ Andy
 
 
 
-From 178422500761026749
+From 178422500761026749 Mon Jun  6 16:15:05 2005
 X-Google-Thread: 1164f8,f8366cf96f1c4e9b
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -32702,7 +32702,7 @@ George Cook
 WVNET
 
 
-From -7772810067719462137
+From -7772810067719462137 Wed Jun  8 07:17:58 2005
 X-Google-Thread: 1164f8,216727d18cd7bb49,start
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -32733,7 +32733,7 @@ Thanks
 Geoff in OZ
 
 
-From -7604884015404678990
+From -7604884015404678990 Wed Jun  8 10:57:05 2005
 X-Google-Thread: 1164f8,216727d18cd7bb49
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -32773,7 +32773,7 @@ http://www.ath.cena.fr/~pmoreau/              http://membres.lycos.fr/pmoreau/
 ===============================================================================
 
 
-From 2417529579659111029
+From 2417529579659111029 Wed Jun  8 15:52:11 2005
 X-Google-Thread: 1164f8,216727d18cd7bb49
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -32818,7 +32818,7 @@ Cheers
 Geoff in South Oz
 
 
-From 1561165053402892117
+From 1561165053402892117 Wed Jun  8 22:30:08 2005
 X-Google-Thread: 1164f8,216727d18cd7bb49
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -32859,7 +32859,7 @@ narrow interfaces, since the internal SCSI is narrow.
         Stu
 
 
-From 7970431934537245093
+From 7970431934537245093 Wed Jun  8 22:28:41 2005
 X-Google-Thread: 1164f8,f8366cf96f1c4e9b
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -32899,7 +32899,7 @@ But, not to replace an RRD46, which is a SCSI CDROM drive.
         Stu
 
 
-From -7073936994051511799
+From -7073936994051511799 Wed Jun  8 22:31:22 2005
 X-Google-Thread: 1164f8,50ff119c4734bc9f
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -32946,7 +32946,7 @@ powering a monitor.  The 180W power supply does not have the outlet.
         Stu
 
 
-From 8100820553019801480
+From 8100820553019801480 Thu Jun  9 14:33:15 2005
 X-Google-Thread: 1164f8,216727d18cd7bb49
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -32978,7 +32978,7 @@ there was no 100baseT ethernet upgrade for that bus.)
 The above may not (yet) represent the opinions of my employer.
 
 
-From -7713768896028001389
+From -7713768896028001389 Thu Jun  9 16:29:04 2005
 X-Google-Thread: 1164f8,22e264870bf6882b,start
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -33013,7 +33013,7 @@ phillip
 
 
 
-From 7155863514495908198
+From 7155863514495908198 Thu Jun  9 18:40:52 2005
 X-Google-Thread: 1164f8,22e264870bf6882b
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -33068,7 +33068,7 @@ connectors and any markings, such as bios/firmware dates/versions.
 Geoff in Oz
 
 
-From -2303004512245536747
+From -2303004512245536747 Thu Jun  9 23:09:08 2005
 X-Google-Thread: 1164f8,22e264870bf6882b
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -33108,7 +33108,7 @@ http://home.comcast.net/~tomarsin2015/MVC-870S.JPG
 
 
 
-From 7315572265530496764
+From 7315572265530496764 Fri Jun 10 01:19:39 2005
 X-Google-Thread: 1164f8,22e264870bf6882b
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -33144,7 +33144,7 @@ Kaplow Klips & Baffle:	http://nira-rocketry.org/LeadingEdge/Phantom4000.pdf
         consistent with the Constitution.
 
 
-From -9220600512511888469
+From -9220600512511888469 Fri Jun 10 15:24:45 2005
 X-Google-Thread: 1164f8,216727d18cd7bb49
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -33192,7 +33192,7 @@ Andy
 
 
 
-From 6017024497041521388
+From 6017024497041521388 Fri Jun 10 15:36:49 2005
 X-Google-Thread: 1164f8,bbb1768a77b8475,start
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -33227,7 +33227,7 @@ Andy
 
 
 
-From -7205489906685121101
+From -7205489906685121101 Fri Jun 10 15:20:18 2005
 X-Google-Thread: 1164f8,f8366cf96f1c4e9b
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -33274,7 +33274,7 @@ Andy
 
 
 
-From 6818933180124371171
+From 6818933180124371171 Fri Jun 10 18:57:54 2005
 X-Google-Thread: 1164f8,5447d8ff2cda0595,start
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII
@@ -33320,7 +33320,7 @@ Thanks
 
 
 
-From -8430477992272391324
+From -8430477992272391324 Fri Jun 10 23:16:48 2005
 X-Google-Thread: 1164f8,4b30ae1c06cd60a0,start
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -33358,7 +33358,7 @@ Chuck
 
 
 
-From 8133126609348962141
+From 8133126609348962141 Fri Jun 10 23:28:38 2005
 X-Google-Thread: 1164f8,4b30ae1c06cd60a0
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -33423,7 +33423,7 @@ who:   kenneth dot h dot fairfield
 where: intel dot com
 
 
-From 5038028205627432821
+From 5038028205627432821 Sat Jun 11 02:27:00 2005
 X-Google-Thread: 1164f8,4b30ae1c06cd60a0
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -33510,7 +33510,7 @@ Ken Fairfield wrote:
 
 
 
-From 8525763206309310853
+From 8525763206309310853 Sat Jun 11 02:39:15 2005
 X-Google-Thread: 1164f8,4b30ae1c06cd60a0
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -33545,7 +33545,7 @@ enclosure will help that (mine is just the chassis). It's also a heat
 generator. I'd suggest keeping it in some room other than your bedroom. :-)
 
 
-From -7180310295960439467
+From -7180310295960439467 Sat Jun 11 02:50:38 2005
 X-Google-Thread: 1164f8,4b30ae1c06cd60a0
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -33588,7 +33588,7 @@ Chuck
 
 
 
-From 1917671124214977887
+From 1917671124214977887 Sat Jun 11 07:40:13 2005
 X-Google-Thread: 1164f8,4b30ae1c06cd60a0
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -33660,7 +33660,7 @@ George Cook
 WVNET
 
 
-From 3161514339808937952
+From 3161514339808937952 Sat Jun 11 14:27:27 2005
 X-Google-Thread: 1164f8,4b30ae1c06cd60a0
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -33707,7 +33707,7 @@ Chuck of the NorthWest
 
 
 
-From 8191240392233776894
+From 8191240392233776894 Sat Jun 11 14:57:45 2005
 X-Google-Thread: 1164f8,4b30ae1c06cd60a0
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -33755,7 +33755,7 @@ Remove all x from address to reply via email
 
 
 
-From 4408349158390009589
+From 4408349158390009589 Sat Jun 11 15:09:14 2005
 X-Google-Thread: 1164f8,4b30ae1c06cd60a0
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -33806,7 +33806,7 @@ Chuck-the-Computing-Challenged
 
 
 
-From 4719315412298728021
+From 4719315412298728021 Sat Jun 11 19:05:29 2005
 X-Google-Thread: 1164f8,4b30ae1c06cd60a0
 X-Google-Attributes: gid1164f8,public
 X-Google-Language: ENGLISH,ASCII

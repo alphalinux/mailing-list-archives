@@ -1,4 +1,4 @@
-From 5912782615231087044
+From 5912782615231087044 Thu Nov 25 17:38:25 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,e5cbbfd051ebdaf0
 X-Google-Attributes: gidf678f,public
@@ -24,7 +24,7 @@ reimplementation) DCE specifications someday? Rumor has it that
 until today such papers just don't exist.
 
 
-From 874482906979270001
+From 874482906979270001 Fri Nov 26 10:19:52 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f8c9b,e0ef3f045a216544
 X-Google-Attributes: gidf8c9b,public
@@ -62,7 +62,7 @@ spring sunshine?   :-)
 
 
 
-From -5185427046060795375
+From -5185427046060795375 Fri Nov 26 15:37:57 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,51199ce44904d1e0,start
 X-Google-Attributes: gidf678f,public
@@ -90,7 +90,7 @@ running DEC's OSF-1 V1.3.
 Thanks.
 
 
-From 6491799160452684788
+From 6491799160452684788 Mon Nov 29 09:00:36 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,81dde30938ed3efb,start
 X-Google-Attributes: gidf678f,public
@@ -112,7 +112,7 @@ Lines: 4
       @    .COM
 
 
-From 3461030005481478257
+From 3461030005481478257 Mon Nov 29 12:31:41 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,11bff4dbbc5b0a64,start
 X-Google-Attributes: gidf678f,public
@@ -146,7 +146,7 @@ Hi All,
 	e:mail ndevnani@mic.dundee.ac.uk
 
 
-From 2009079701049822605
+From 2009079701049822605 Mon Nov 29 13:13:36 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,204a7a780a02cb37,start
 X-Google-Attributes: gidf678f,public
@@ -171,7 +171,7 @@ Claus Tondering, Lyngby, Denmark
 E-mail: ct@login.dkuug.dk
 
 
-From -1777012088383497646
+From -1777012088383497646 Mon Nov 29 17:27:18 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,b83419799dc13652
 X-Google-Attributes: gidf678f,public
@@ -201,7 +201,7 @@ In article <1993Nov22.142401.6993@decuk.uvo.dec.com> (John Corne) writes:
 >|>this resolved?).
 >|>
 
-From the client side, as noted in previous articles, you can set a limit on the
+>From the client side, as noted in previous articles, you can set a limit on the
 period of time that cached information is considered valid via the two calls:
 
     rpc_ns_mgmt_handle_set_exp_age - sets the time limit for retaining cached
@@ -231,7 +231,7 @@ the resolve_binding and is_server_listening calls.
 
 
 
-From 3018142637027595253
+From 3018142637027595253 Tue Nov 30 13:36:43 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,204a7a780a02cb37
 X-Google-Attributes: gidf678f,public
@@ -254,7 +254,7 @@ It looks as if you are rather expected to buy
 DME source code than get any specifications.
 
 
-From 8913616034508265218
+From 8913616034508265218 Tue Nov 30 14:08:24 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,e5cbbfd051ebdaf0
 X-Google-Attributes: gidf678f,public
@@ -286,7 +286,7 @@ Our priority is on delivering the best possible source code that we can.
 	/r$
 
 
-From -6424255189391465149
+From -6424255189391465149 Tue Nov 30 14:38:15 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,204a7a780a02cb37
 X-Google-Attributes: gidf678f,public
@@ -375,7 +375,7 @@ application programming interface (API) for
 interoperable distributed management applications. 
 
 
-From -1372451635402643691
+From -1372451635402643691 Tue Nov 30 15:38:48 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,e5cbbfd051ebdaf0
 X-Google-Attributes: gidf678f,public
@@ -439,7 +439,7 @@ Michael J. Grier                           Digital Equipment Corporation
 Stow, Mass, USA                            Mailstop OGO1-1/E16
 
 
-From 5170606120381653989
+From 5170606120381653989 Tue Nov 30 19:47:49 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,e5cbbfd051ebdaf0
 X-Google-Attributes: gidf678f,public
@@ -500,7 +500,7 @@ bugs in our OSF/1 pthreads library.
      but you're free to disagree, you poor deluded creature
 
 
-From -7772495418555645042
+From -7772495418555645042 Wed Nov 10 19:55:36 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fc89c,a28966d3a1ccc881
 X-Google-Attributes: gidfc89c,public
@@ -539,7 +539,7 @@ Transarc sales person at 412-338-4400 if you are interested.
 
 
 
-From -8189221947601154110
+From -8189221947601154110 Thu Nov 11 11:35:53 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fc89c,a28966d3a1ccc881
 X-Google-Attributes: gidfc89c,public
@@ -587,7 +587,7 @@ Proceed with caution.
      but you're free to disagree, you poor deluded creature
 
 
-From 8174953624037592700
+From 8174953624037592700 Thu Nov 11 19:47:24 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fc89c,a28966d3a1ccc881
 X-Google-Attributes: gidfc89c,public
@@ -645,7 +645,7 @@ interesting to see how the OSF and DCE vendors eventually handle this.
 
 
 
-From -306972113301227432
+From -306972113301227432 Thu Nov 11 14:07:23 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,f76a772fc15eaec,start
 X-Google-Attributes: gidf678f,public
@@ -2162,7 +2162,7 @@ Kidder, Peabody                 CIS UserID: 72233,2671
 New York, NY  10005             Fax    (212) 510-4015
 
 
-From 1833728269940655520
+From 1833728269940655520 Tue Nov  9 14:53:43 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,6c0a89557e8735c1
 X-Google-Attributes: gidf678f,public
@@ -2220,7 +2220,7 @@ Mauney Computer Consulting	 (919) 828-8053
 "She wrote a long letter, on a short piece of paper."
 
 
-From 2265515224217686652
+From 2265515224217686652 Tue Nov  9 14:42:31 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,43e9ae15968c5c75
 X-Google-Attributes: gidf678f,public
@@ -2300,7 +2300,7 @@ Mauney Computer Consulting	 (919) 828-8053
 "She wrote a long letter, on a short piece of paper."
 
 
-From -7047778581569718708
+From -7047778581569718708 Fri Nov 12 19:05:32 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 100159,37f818c736073d3,start
 X-Google-Attributes: gid100159,public
@@ -2395,7 +2395,7 @@ Foundation under Infrastructure Grant No.  CDA-8722788.
 phelps@cs.Berkeley.EDU
 
 
-From 880533959134301489
+From 880533959134301489 Fri Nov 12 21:30:26 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,4d4eb07842a04579,start
 X-Google-Attributes: gidf678f,public
@@ -2414,7 +2414,7 @@ Lines: 1
 Test...
 
 
-From -8075710587790744881
+From -8075710587790744881 Mon Nov 15 12:08:58 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,18f61599bef7d6e3,start
 X-Google-Attributes: gidf678f,public
@@ -2447,7 +2447,7 @@ Fax:   043 662 84 15 81 11
 
 
 
-From 8108712965512966041
+From 8108712965512966041 Mon Nov 15 15:25:00 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,c722c9b2a5512da2,start
 X-Google-Attributes: gidf678f,public
@@ -2486,7 +2486,7 @@ ________________________________________________________________________________
 
 
 
-From -3029195039236080713
+From -3029195039236080713 Mon Nov 15 15:32:54 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111308,4c4a4e093246e31c,start
 X-Google-Attributes: gid111308,public
@@ -2523,7 +2523,7 @@ dmcco@ctp.com
 (617) 374-8334 
 
 
-From -3175465500444317874
+From -3175465500444317874 Mon Nov 15 16:43:19 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f8c9b,e0ef3f045a216544,start
 X-Google-Attributes: gidf8c9b,public
@@ -2609,7 +2609,7 @@ Nntp-Posting-Host: oak-gw.njit.edu
 ----------------------------------- end ----------------------------------
 
 
-From 6734958574489583019
+From 6734958574489583019 Mon Nov 15 18:03:33 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,18f61599bef7d6e3
 X-Google-Attributes: gidf678f,public
@@ -2635,7 +2635,7 @@ important to remember that *OSF sells source code.*
 	/r$
 
 
-From -8622100474571784963
+From -8622100474571784963 Mon Nov 15 20:12:18 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,64a6a3f2484d1738,start
 X-Google-Attributes: gidf678f,public
@@ -2657,7 +2657,7 @@ Thanks for any info
 -Sushi
 
 
-From -6380900929110462136
+From -6380900929110462136 Tue Nov 16 10:14:54 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 115614,a8651e33864ad51,start
 X-Google-Attributes: gid115614,public
@@ -2693,7 +2693,7 @@ them I would be very grateful.
 Regards Jaqui
 
 
-From 6716766278291976361
+From 6716766278291976361 Tue Nov 16 15:49:02 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,ec291ec2cf812a9f,start
 X-Google-Attributes: gidf678f,public
@@ -2719,7 +2719,7 @@ I'd appreciate any info! Please e-mail to "glee@mink.att.com".
 
 
 
-From 5273516243698606467
+From 5273516243698606467 Wed Nov 17 14:14:16 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,89f0af208eadbe67,start
 X-Google-Attributes: gidf678f,public
@@ -2797,7 +2797,7 @@ that is different from what the (now largely dveloper?) community needs.
 				Hal
 
 
-From 7655391052469673089
+From 7655391052469673089 Wed Nov 17 15:18:05 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,b83419799dc13652,start
 X-Google-Attributes: gidf678f,public
@@ -2838,7 +2838,7 @@ Regards,
 	("Questions are a burden to others; answers a prison for oneself")
 
 
-From 99689588765158024
+From 99689588765158024 Wed Nov 17 15:19:51 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,cf87d12396a9c71f,start
 X-Google-Attributes: gidf678f,public
@@ -2866,7 +2866,7 @@ Regards,
 	("Questions are a burden to others; answers a prison for oneself")
 
 
-From -62510523967974065
+From -62510523967974065 Wed Nov 17 16:28:09 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,64a6a3f2484d1738
 X-Google-Attributes: gidf678f,public
@@ -2944,7 +2944,7 @@ been addressed.
 Questions about OSF maillists can be addressed to postmaster@osf.org.
 
 
-From 1690157298766856085
+From 1690157298766856085 Wed Nov 17 16:39:12 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,cf87d12396a9c71f
 X-Google-Attributes: gidf678f,public
@@ -2968,7 +2968,7 @@ This is useful, e.g., when running secd under a debugger.
 	/r$
 
 
-From -571368283949551509
+From -571368283949551509 Wed Nov 17 16:42:58 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,b83419799dc13652
 X-Google-Attributes: gidf678f,public
@@ -3015,7 +3015,7 @@ the whole thing again with the expiration age set to 0.
 Greg Brail ------------------ Citibank -------------------- gjb@fig.citib.com
 
 
-From 862703600646377533
+From 862703600646377533 Wed Nov 17 17:06:02 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,cdd118f6e8e52f42,start
 X-Google-Attributes: gidfee84,public
@@ -3061,7 +3061,7 @@ Zhihui
 zhuang@eecs.umich.edu
 
 
-From 1358827310397665330
+From 1358827310397665330 Wed Nov 17 18:51:55 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,cf87d12396a9c71f
 X-Google-Attributes: gidf678f,public
@@ -3099,7 +3099,7 @@ updates..
 					- Bill
 
 
-From 7210879567142918193
+From 7210879567142918193 Wed Nov 17 17:46:50 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,ad9abce084a63982,start
 X-Google-Attributes: gidf678f,public
@@ -3151,7 +3151,7 @@ Mike Matthews, Mike_Matthews@sgate.com (NeXTmail accepted)
 ------
 
 
-From -7007812663270426861
+From -7007812663270426861 Thu Nov 18 11:32:31 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,62c892dfc543c4dc,start
 X-Google-Attributes: gidf678f,public
@@ -3202,7 +3202,7 @@ Send US Mail submissions to:  Kathleen E. Digan
 
 
 
-From 8955603561684532276
+From 8955603561684532276 Thu Nov 18 17:24:51 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,e5cbbfd051ebdaf0,start
 X-Google-Attributes: gidf678f,public
@@ -3236,7 +3236,7 @@ Adrian Wong		|   MSIN K1-90, Molecular Science Research Center
 rg240@fermi.pnl.gov	|   Richland, WA  99352
 
 
-From -6434878244917272087
+From -6434878244917272087 Thu Nov 18 19:29:30 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,e5cbbfd051ebdaf0
 X-Google-Attributes: gidf678f,public
@@ -3294,7 +3294,7 @@ also provide in source, ASCII and Postcript format on the DCE Release tapes.
 
 
 
-From -6504575987475826616
+From -6504575987475826616 Thu Nov 18 18:42:28 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,e5cbbfd051ebdaf0
 X-Google-Attributes: gidf678f,public
@@ -3349,7 +3349,7 @@ OSF, and individually from Prentice-Hall.
 The DECthreads manual should give equivalent information.
 
 
-From 1355794536420222610
+From 1355794536420222610 Thu Nov 18 18:49:27 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,642b07bdd449c114,start
 X-Google-Attributes: gidf678f,public
@@ -3380,7 +3380,7 @@ Mauney Computer Consulting	 (919) 828-8053
      just to get some of that good old soba down."          3 mustaphas 3
 
 
-From 6592563038820076935
+From 6592563038820076935 Wed Nov 17 19:34:01 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,cf87d12396a9c71f
 X-Google-Attributes: gidf678f,public
@@ -3427,7 +3427,7 @@ David Crone (dcrone@datlog.co.uk) wrote:
 -------------------------------------------------------------------------------
 
 
-From 2114793415082892213
+From 2114793415082892213 Fri Nov 19 04:57:28 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fc89c,a28966d3a1ccc881
 X-Google-Attributes: gidfc89c,public
@@ -3466,7 +3466,7 @@ Sterling Software (Australia) Pty. Ltd.,
 VOICE: +61-2-975 4777			FAX: +61-2-975 2921
 
 
-From -5150370615717881810
+From -5150370615717881810 Thu Nov 18 20:09:10 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,e5cbbfd051ebdaf0
 X-Google-Attributes: gidf678f,public
@@ -3514,7 +3514,7 @@ what the approval status is on the real-time extensions.
 --------------------------------------------------------------------------
 
 
-From 770967120495971788
+From 770967120495971788 Fri Nov 19 16:30:20 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,cf87d12396a9c71f
 X-Google-Attributes: gidf678f,public
@@ -3553,7 +3553,7 @@ Naturally, the output format and quantity of messages you get with
 
 
 
-From 4973715995207333028
+From 4973715995207333028 Fri Nov 19 16:16:57 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,a28966d3a1ccc881
 X-Google-Attributes: gidf678f,public
@@ -3587,7 +3587,7 @@ Vendor @ IBM             |   I don't now, nor ever will speak for
 larry@austin.ibm.com     |   or represent the opinions of IBM!!   
 
 
-From -2693892185224356023
+From -2693892185224356023 Fri Nov 19 22:51:42 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111308,c4987586798e6125,start
 X-Google-Attributes: gid111308,public
@@ -3623,7 +3623,7 @@ dmcco@ctp.com
 (617) 374-8334 
 
 
-From 5958758424806667547
+From 5958758424806667547 Sat Nov 20 04:47:26 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,18f61599bef7d6e3
 X-Google-Attributes: gidf678f,public
@@ -3653,7 +3653,7 @@ enough to do within a single company!!!" M. Ryland,Microsoft on OMG
 
 
 
-From -1871991390205387051
+From -1871991390205387051 Sun Nov 21 04:13:50 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,e5cbbfd051ebdaf0
 X-Google-Attributes: gidf678f,public
@@ -3703,7 +3703,7 @@ see what happens then.
 	/r$
 
 
-From -1939822453920331640
+From -1939822453920331640 Sun Nov 21 13:34:54 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,c4987586798e6125
 X-Google-Attributes: gidf678f,public
@@ -3759,7 +3759,7 @@ Dave
 
 
 
-From 2249977965638226473
+From 2249977965638226473 Sun Nov 21 19:57:59 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,70dc6ea97349ba5f,start
 X-Google-Attributes: gidf678f,public
@@ -3996,7 +3996,7 @@ mani@ingres.com
 
 
 
-From -304933649855202948
+From -304933649855202948 Mon Nov 22 03:33:12 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,ec291ec2cf812a9f
 X-Google-Attributes: gidf678f,public
@@ -4048,7 +4048,7 @@ Cupertino, CA  95014-9810		// USA
 
 
 
-From 2598641754172291854
+From 2598641754172291854 Mon Nov 22 16:51:41 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,c4987586798e6125
 X-Google-Attributes: gidf678f,public
@@ -4103,7 +4103,7 @@ come up with a better solution in the future.
 Greg Brail ------------------ Citibank -------------------- gjb@fig.citib.com
 
 
-From 7138881697679402153
+From 7138881697679402153 Mon Nov 22 18:22:33 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,7f96492f411cc295
 X-Google-Attributes: gidfee84,public
@@ -4134,7 +4134,7 @@ In article <CG4LHo.HGv@mv.mv.com> Marc@Synergytics.Com writes:
 >costs could be justified (the license fees alone are high, due to the
 >System V license requirement).
 >
->From a university perspective, maybe you could convince the OSF to
+>>From a university perspective, maybe you could convince the OSF to
 >provide a binary distribution of the OS to be used as you propose. The
 >license fees on that should be tollerable, and the OSF could use this
 >type of offering as a good PR stunt...
@@ -4161,7 +4161,7 @@ to make similar changes to under ULTRIX.
 The cost of 5k was OSF, not DEC. DEC had a nominal fee on top of OSF fee.
 
 Maybe if there was some middle ground for an academic institution like us.
-From what I remember my boss saying of the conversation with the OSF person,
+>From what I remember my boss saying of the conversation with the OSF person,
 the 5k was an academic fee. Unfortunately, our institution has to put that
 in the budget for next year. 
 
@@ -4173,7 +4173,7 @@ Cheers,
 Douglas
 
 
-From 4986225714497267365
+From 4986225714497267365 Sat Nov 20 03:51:38 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,5f5b3a7eba3e2695,start
 X-Google-Attributes: gidf678f,public
@@ -4278,7 +4278,7 @@ Mail submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 7421470945913445162
+From 7421470945913445162 Tue Nov 23 12:09:51 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,e5cbbfd051ebdaf0
 X-Google-Attributes: gidf678f,public
@@ -4313,7 +4313,7 @@ this backdoor?  It sure looks like it.
 Casper
 
 
-From 1150553813759475198
+From 1150553813759475198 Tue Nov 23 17:00:41 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,e5cbbfd051ebdaf0
 X-Google-Attributes: gidf678f,public
@@ -4341,7 +4341,7 @@ DCE, and we are not claiming it as anything other then that.
 	/r$
 
 
-From 4015541839011481171
+From 4015541839011481171 Wed Nov 24 07:55:11 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,a28966d3a1ccc881
 X-Google-Attributes: gidf678f,public
@@ -4393,7 +4393,7 @@ Penzingerstr. 76                        |
 A-1141 Wien, Austria/Europe             | E-mail   : rainer@elin.co.at
 
 
-From 3171705270269126411
+From 3171705270269126411 Wed Nov 24 22:53:40 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,18f61599bef7d6e3
 X-Google-Attributes: gidf678f,public
@@ -4435,7 +4435,7 @@ Regards,
 Matt.
 
 
-From 7472935550700014811
+From 7472935550700014811 Mon Nov 22 14:24:01 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,b83419799dc13652
 X-Google-Attributes: gidf678f,public
@@ -4489,7 +4489,7 @@ in real time or later via the skulk).
 Jc
 
 
-From 5219480969733472649
+From 5219480969733472649 Thu Nov 25 17:29:22 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111308,ec291ec2cf812a9f
 X-Google-Attributes: gid111308,public
@@ -4544,7 +4544,7 @@ D-70550 Stuttgart 80                          FAX:     ++49 711 6787626
 Germany                               rabenseifner@rus.uni-stuttgart.de
 
 
-From -8334750897794011661
+From -8334750897794011661 Tue Nov  2 16:30:38 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,7f96492f411cc295,start
 X-Google-Attributes: gidfee84,public
@@ -4586,7 +4586,7 @@ needed to compile on alpha until X11R6 is released next year.
 /Dave
 
 
-From -2218758654491436233
+From -2218758654491436233 Tue Nov  2 21:15:05 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,63e5aea52fee3f54,start
 X-Google-Attributes: gidf678f,public
@@ -4612,7 +4612,7 @@ thanks,
 Dwayne Fontenot
 
 
-From 4513521737289741719
+From 4513521737289741719 Wed Nov  3 11:35:43 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,7f96492f411cc295
 X-Google-Attributes: gidf678f,public
@@ -4669,7 +4669,7 @@ pb@idca.tds.philips.nl                 (0 0)
 # PHONE:[+31][0]55 43 ext 4218,fax 9133  7300AE Apeldoorn, The Netherlands.
 
 
-From 4791958160258298511
+From 4791958160258298511 Wed Nov  3 13:28:09 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,7f96492f411cc295
 X-Google-Attributes: gidf678f,public
@@ -4720,7 +4720,7 @@ X|
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 
-From -3249449770113542932
+From -3249449770113542932 Wed Nov  3 14:35:02 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,7f96492f411cc295
 X-Google-Attributes: gidfee84,public
@@ -4752,7 +4752,7 @@ I've never understood what 'open' means in 'OSF' ;-)
 
 
 
-From -4688467149764782726
+From -4688467149764782726 Tue Nov  2 20:25:47 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,43e9ae15968c5c75,start
 X-Google-Attributes: gidf678f,public
@@ -4821,7 +4821,7 @@ crary@bear.com
          (I speak for myself and in this case for Bear Stearns)
 
 
-From -7301042394562720460
+From -7301042394562720460 Wed Nov  3 19:11:14 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,43e9ae15968c5c75
 X-Google-Attributes: gidf678f,public
@@ -4877,7 +4877,7 @@ One would expect a corporation to have a more civil tongue.
 
 
 
-From 2058553065368107311
+From 2058553065368107311 Thu Nov  4 03:46:07 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,7f96492f411cc295
 X-Google-Attributes: gidfee84,public
@@ -4925,7 +4925,7 @@ I think it means open your wallet to us and we'll let you peek at the code...
 ===========Disclaimer :- Remember. You heard it here first.===========
 
 
-From -8403624870438301757
+From -8403624870438301757 Thu Nov  4 06:28:48 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,6c0a89557e8735c1,start
 X-Google-Attributes: gidf678f,public
@@ -4977,7 +4977,7 @@ thanks,
 Dwayne Fontenot
 
 
-From 7463502734865857424
+From 7463502734865857424 Thu Nov  4 10:38:04 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,6c0a89557e8735c1
 X-Google-Attributes: gidf678f,public
@@ -5081,7 +5081,7 @@ effort it will take :-) :-)
 
 
 
-From -2762722248936746955
+From -2762722248936746955 Thu Nov  4 13:09:21 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,7f96492f411cc295
 X-Google-Attributes: gidf678f,public
@@ -5143,7 +5143,7 @@ X|
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 
-From 7622256059194966242
+From 7622256059194966242 Thu Nov  4 15:58:27 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,63e5aea52fee3f54
 X-Google-Attributes: gidf678f,public
@@ -5191,7 +5191,7 @@ For information on how to write DCE RPC programs:
     338 6887 in the US or +1 707 829 0515 for international orders.
 
 
-From -7392724848904664712
+From -7392724848904664712 Thu Nov  4 16:05:19 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,6c0a89557e8735c1
 X-Google-Attributes: gidf678f,public
@@ -5240,7 +5240,7 @@ plans to release DCE 1.1 in the third quarter of next year.
 	/r$
 
 
-From -4363555101073049799
+From -4363555101073049799 Thu Nov  4 15:46:42 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,2a94b04e3e480a98,start
 X-Google-Attributes: gidf678f,public
@@ -5292,7 +5292,7 @@ Thanks,
 + These are my views, not B&A's	|	  - Ovid(43 B.C - 17 A.D)    +
 
 
-From -5405486311842217771
+From -5405486311842217771 Fri Nov  5 00:17:20 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,f122e22f629e6195,start
 X-Google-Attributes: gidf678f,public
@@ -5316,7 +5316,7 @@ Pullman, WA. 99164-1220         AT&T:	  509 335-0433
 				fax:      509 335-0540
 
 
-From 5043375087840329289
+From 5043375087840329289 Fri Nov  5 07:55:23 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,6050bfb3df73ab7e,start
 X-Google-Attributes: gidf678f,public
@@ -5360,7 +5360,7 @@ BTW: not in the list, but other well-known semantics for RPC are
                                    - Kris Kristofferson & Janis Joplin -
 
 
-From -5042228151085405544
+From -5042228151085405544 Fri Nov  5 13:31:04 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,6050bfb3df73ab7e
 X-Google-Attributes: gidf678f,public
@@ -5418,7 +5418,7 @@ A reliable queuing mechanism is the best you'll get.
 
 
 
-From 2501532828001350778
+From 2501532828001350778 Fri Nov  5 13:28:29 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,6050bfb3df73ab7e
 X-Google-Attributes: gidf678f,public
@@ -5464,7 +5464,7 @@ these.
 -Arthur
 
 
-From -8173932609752064719
+From -8173932609752064719 Fri Nov  5 14:17:36 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,7f96492f411cc295
 X-Google-Attributes: gidfee84,public
@@ -5507,7 +5507,7 @@ developers, if not, then what's the all fuss about DCE, etc, etc...
 
 
 
-From -4792098971458778989
+From -4792098971458778989 Thu Nov  4 17:04:43 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,43e9ae15968c5c75
 X-Google-Attributes: gidf678f,public
@@ -5621,7 +5621,7 @@ In <2b8voi$d8@paperboy.osf.org> rsalz@osf.org writes:
 	crary@bear.com
 
 
-From -4397675305380051291
+From -4397675305380051291 Fri Nov  5 19:30:04 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,43e9ae15968c5c75
 X-Google-Attributes: gidf678f,public
@@ -5736,7 +5736,7 @@ Telephone:	(205) 461-4569
 
 
 
-From 1504835074575709685
+From 1504835074575709685 Fri Nov  5 19:46:58 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,cf27c2eefc02f04a,start
 X-Google-Attributes: gidf678f,public
@@ -5782,7 +5782,7 @@ has been busy adding Posix compliance, though.  Does anybody with AFS
 experience care to comment about this?
 
 
-From 3119382006759221205
+From 3119382006759221205 Sun Nov  7 14:27:23 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,7f96492f411cc295
 X-Google-Attributes: gidf678f,public
@@ -5819,7 +5819,7 @@ E-Mail and NetNews. Unless this volume increases ALOT, I doubt that the
 costs could be justified (the license fees alone are high, due to the
 System V license requirement).
 
-From a university perspective, maybe you could convince the OSF to
+>From a university perspective, maybe you could convince the OSF to
 provide a binary distribution of the OS to be used as you propose. The
 license fees on that should be tollerable, and the OSF could use this
 type of offering as a good PR stunt...
@@ -5838,7 +5838,7 @@ X|
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 
-From 1505601671889476255
+From 1505601671889476255 Sun Nov  7 15:32:23 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,cf27c2eefc02f04a
 X-Google-Attributes: gidf678f,public
@@ -5886,7 +5886,7 @@ Project Vincent
 Iowa State University Computation Center  +  Ames, IA  50011  +  515/294-9551
 
 
-From -1593638320502369854
+From -1593638320502369854 Tue Nov  9 22:25:00 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,20d50510bef50591,start
 X-Google-Attributes: gidf678f,public
@@ -5929,7 +5929,7 @@ Anyone know where that command would be?
       the reference to the obsolete feature.
 
 
-From -7526188318449227091
+From -7526188318449227091 Wed Nov 10 13:24:51 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f8c9b,a0a09e4cf066ba0a,start
 X-Google-Attributes: gidf8c9b,public
@@ -5972,7 +5972,7 @@ Thanks,
 Wayne
 
 
-From 951549087415809082
+From 951549087415809082 Wed Nov 10 13:39:04 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,a28966d3a1ccc881,start
 X-Google-Attributes: gidf678f,public

@@ -1,4 +1,4 @@
-From 3004812727195179615
+From 3004812727195179615 Sun Dec 28 02:28:47 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,22a56892db6848bf
 X-Google-Attributes: gid111c93,public
@@ -70,7 +70,7 @@ Linux Kernel v2.4.23 Configuration
   x Documentation/modules.txt. The module will be called ataraid.o
 
 
-From -5256016315802534330
+From -5256016315802534330 Sun Dec 28 09:47:15 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,22a56892db6848bf
 X-Google-Attributes: gid111c93,public
@@ -116,7 +116,7 @@ M�ns Rullg�rd
 mru@kth.se
 
 
-From 5516056750869202951
+From 5516056750869202951 Sun Dec 28 18:39:23 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,22a56892db6848bf
 X-Google-Attributes: gid111c93,public
@@ -163,7 +163,7 @@ about I should return those parallel ATA drives and get the new 250GB SATA
 Maxtors. (I guess I should use the Highpoint "Rocket RAID 1540" for that.)
 
 
-From 4725404774111388465
+From 4725404774111388465 Sun Dec 28 20:21:53 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,22a56892db6848bf
 X-Google-Attributes: gid111c93,public
@@ -203,7 +203,7 @@ M�ns Rullg�rd
 mru@kth.se
 
 
-From 5169913416918290585
+From 5169913416918290585 Sun Dec 28 20:44:22 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,66424b08de78d2e9,start
 X-Google-Attributes: gid111c93,public
@@ -242,7 +242,7 @@ option. Antec is even cheaper than Enermax.
 
 
 
-From 964923958183089184
+From 964923958183089184 Mon Dec 29 15:30:45 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,22a56892db6848bf
 X-Google-Attributes: gid111c93,public
@@ -305,7 +305,7 @@ http://groups.google.com/groups?q=spamtree+promise+group:comp.os.linux.alpha&hl=
 Good luck and let us know if this works!
 
 
-From 1762409257222540978
+From 1762409257222540978 Tue Dec 30 17:52:51 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,9dc428ab2edea75f,start
 X-Google-Attributes: gid111c93,public
@@ -344,7 +344,7 @@ out here before I dump it on Ebay - any offers ?
 
 
 
-From 6653120653413800104
+From 6653120653413800104 Wed Dec 31 03:36:12 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,9dc428ab2edea75f
 X-Google-Attributes: gid111c93,public
@@ -396,7 +396,7 @@ Unofficial Affordable OpenVMS Home Page:
 http://www.djesys.com/vms/soho/
 
 
-From -109883190698324489
+From -109883190698324489 Wed Dec 31 11:05:15 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,9dc428ab2edea75f
 X-Google-Attributes: gid111c93,public
@@ -454,7 +454,7 @@ so figure 42 with a box and packaging.
 
 
 
-From -5165883156962611347
+From -5165883156962611347 Sat Dec 13 09:59:18 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,568fb26a876ed8ae
 X-Google-Attributes: gid111c93,public
@@ -497,7 +497,7 @@ errors so far.  Which makes me suspect the flaw is in the second
 bank.
 
 
-From 2754158935051501675
+From 2754158935051501675 Sat Dec 13 11:18:42 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,568fb26a876ed8ae
 X-Google-Attributes: gid111c93,public
@@ -550,7 +550,7 @@ M�ns Rullg�rd
 mru@kth.se
 
 
-From -2094768095106488560
+From -2094768095106488560 Sat Dec 13 11:20:28 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,568fb26a876ed8ae
 X-Google-Attributes: gid111c93,public
@@ -599,7 +599,7 @@ M�ns Rullg�rd
 mru@kth.se
 
 
-From 2978351022780691699
+From 2978351022780691699 Sat Dec 13 18:42:17 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,568fb26a876ed8ae
 X-Google-Attributes: gid111c93,public
@@ -636,7 +636,7 @@ mru@kth.se (M�ns Rullg�rd) writes:
 No effect. :-(
 
 
-From 5376826304291092983
+From 5376826304291092983 Sat Dec 13 19:33:35 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,568fb26a876ed8ae
 X-Google-Attributes: gid111c93,public
@@ -675,7 +675,7 @@ M�ns Rullg�rd
 mru@kth.se
 
 
-From -3334799375227451315
+From -3334799375227451315 Sat Dec 13 19:14:45 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,568fb26a876ed8ae
 X-Google-Attributes: gid111c93,public
@@ -734,7 +734,7 @@ If I specify mem=256M to Linux, can I regardless access the
 second bank via /dev/mem?
 
 
-From 761822077810395638
+From 761822077810395638 Sat Dec 13 20:03:55 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,568fb26a876ed8ae
 X-Google-Attributes: gid111c93,public
@@ -807,7 +807,7 @@ M�ns Rullg�rd
 mru@kth.se
 
 
-From -7355337130947170738
+From -7355337130947170738 Mon Dec 15 17:59:33 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,7d7a223b2f791b1d,start
 X-Google-Attributes: gid111c93,public
@@ -837,7 +837,7 @@ cheers,
 marc
 
 
-From -454467172655659475
+From -454467172655659475 Mon Dec 15 22:04:36 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,7d7a223b2f791b1d
 X-Google-Attributes: gid111c93,public
@@ -878,7 +878,7 @@ The 168 pin simms will not fit the slots.....
 
 
 
-From -6134097610426966052
+From -6134097610426966052 Mon Dec 15 22:14:21 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,7d7a223b2f791b1d
 X-Google-Attributes: gid111c93,public
@@ -918,7 +918,7 @@ M�ns Rullg�rd
 mru@kth.se
 
 
-From -2133848910508041591
+From -2133848910508041591 Mon Dec 15 22:51:35 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,7d7a223b2f791b1d
 X-Google-Attributes: gid111c93,public
@@ -956,7 +956,7 @@ _H
 
 
 
-From 9076599959035380814
+From 9076599959035380814 Mon Dec 15 22:57:41 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,7fb0b511fc870147,start
 X-Google-Attributes: gid111c93,public
@@ -992,7 +992,7 @@ thanks and regards, markus
 
 
 
-From 4425432701102942320
+From 4425432701102942320 Tue Dec 16 07:20:42 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,7fb0b511fc870147
 X-Google-Attributes: gid111c93,public
@@ -1029,7 +1029,7 @@ try http://www2.driverguide.com/uploads/uploads10/11405.html
 Phil
 
 
-From 5842303066286635622
+From 5842303066286635622 Tue Dec 16 09:34:09 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,7d7a223b2f791b1d
 X-Google-Attributes: gid111c93,public
@@ -1090,7 +1090,7 @@ Version: 6.0.551 / Virus Database: 343 - Release Date: 12/11/2003
 
 
 
-From -2500841682328450447
+From -2500841682328450447 Tue Dec 16 10:51:22 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,d600360a4ec284f6,start
 X-Google-Attributes: gid111c93,public
@@ -1132,7 +1132,7 @@ Matt
 
 
 
-From 2285581417497760203
+From 2285581417497760203 Tue Dec 16 17:23:23 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,f0bc8784f09dadd0
 X-Google-Attributes: gid111c93,public
@@ -1189,7 +1189,7 @@ jn
 > >Pro, AccelSTAR II, etc.) will work too
 
 
-From 662037713598699114
+From 662037713598699114 Tue Dec 16 17:42:28 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,f0bc8784f09dadd0
 X-Google-Attributes: gid111c93,public
@@ -1227,7 +1227,7 @@ M�ns Rullg�rd
 mru@kth.se
 
 
-From -3279528579561280600
+From -3279528579561280600 Wed Dec 17 06:27:18 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,2e3a8c761680f2b1
 X-Google-Attributes: gid111c93,public
@@ -1267,7 +1267,7 @@ Xref: archiver1.google.com comp.os.linux.alpha:307
 ARE YOU A CHILD ABUSING BASTARD?
 
 
-From 5904664951327929910
+From 5904664951327929910 Wed Dec 17 13:49:55 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,2e3a8c761680f2b1
 X-Google-Attributes: gid111c93,public
@@ -1301,7 +1301,7 @@ Are you a crack smoker?
 
 
 
-From 6500246113636948742
+From 6500246113636948742 Wed Dec 17 14:15:29 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,f0bc8784f09dadd0
 X-Google-Attributes: gid111c93,public
@@ -1344,7 +1344,7 @@ M�ns Rullg�rd wrote:
 Same for Tru64, VMS(?).
 
 
-From -2667889180742964858
+From -2667889180742964858 Wed Dec 17 23:01:20 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,b3efa4ff04402d15,start
 X-Google-Attributes: gid111c93,public
@@ -1375,7 +1375,7 @@ have this. Anyone know when will it become available for Alpha Linux.
 Also, is it the same driver as ix86 uses? Just wondering....
 
 
-From -3654942472803441106
+From -3654942472803441106 Wed Dec 17 23:30:02 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,b3efa4ff04402d15
 X-Google-Attributes: gid111c93,public
@@ -1416,7 +1416,7 @@ M�ns Rullg�rd
 mru@kth.se
 
 
-From -401334914763560755
+From -401334914763560755 Thu Dec 18 05:23:40 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,54067003c5fa40a5
 X-Google-Attributes: gid111c93,public
@@ -1487,7 +1487,7 @@ M�ns Rullg�rd wrote:
 
 
 
-From -7853902865728998766
+From -7853902865728998766 Thu Dec 18 09:07:41 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,54067003c5fa40a5
 X-Google-Attributes: gid111c93,public
@@ -1530,7 +1530,7 @@ M�ns Rullg�rd
 mru@kth.se
 
 
-From 5728157993513069547
+From 5728157993513069547 Thu Dec 18 13:55:31 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,7dca9469e08debe1,start
 X-Google-Attributes: gid111c93,public
@@ -1572,7 +1572,7 @@ MAB
 
 
 
-From -5274196957720670733
+From -5274196957720670733 Thu Dec 18 22:18:24 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,7dca9469e08debe1
 X-Google-Attributes: gid111c93,public
@@ -1614,7 +1614,7 @@ Just guessing, and have you updated db, apt-get update ?
 
 
 
-From -3084872067969453582
+From -3084872067969453582 Thu Dec 18 22:51:05 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,b3efa4ff04402d15
 X-Google-Attributes: gid111c93,public
@@ -1661,7 +1661,7 @@ http://groups.google.com/groups?hl=en&lr=&ie=UTF-8&oe=UTF-8&threadm=xlt65khcm32.
 
 
 
-From -9150694499875598845
+From -9150694499875598845 Fri Dec 19 05:23:09 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,54067003c5fa40a5
 X-Google-Attributes: gid111c93,public
@@ -1701,7 +1701,7 @@ M�ns Rullg�rd wrote:
 
 
 
-From -4841363561244429564
+From -4841363561244429564 Sat Dec 20 00:08:52 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,f0bc8784f09dadd0
 X-Google-Attributes: gid111c93,public
@@ -1747,7 +1747,7 @@ Bob Marcan <bob@interstudio.homeunix.net> wrote in message news:<wxZDb.82$%x4.75
 > Same for Tru64, VMS(?).
 
 
-From -1867706558161686590
+From -1867706558161686590 Sat Dec 20 07:25:43 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,fdfb26696f6c329b,start
 X-Google-Attributes: gid111c93,public
@@ -1780,7 +1780,7 @@ Thanks a lot
 Lucas
 
 
-From -1310360205169079041
+From -1310360205169079041 Sat Dec 20 19:40:59 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,fdfb26696f6c329b
 X-Google-Attributes: gid111c93,public
@@ -1824,7 +1824,7 @@ http://clubmask.sourceforge.net/
    Michal
 
 
-From -2243659798651879542
+From -2243659798651879542 Sat Dec 20 23:20:36 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,c36fc39bc4e7057c,start
 X-Google-Attributes: gid111c93,public
@@ -1872,7 +1872,7 @@ data:  +49 711 286 40 57/9
 +-----------------------------------------------------------------------------+
 
 
-From 9011687340569216359
+From 9011687340569216359 Sat Dec 20 23:50:52 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,c36fc39bc4e7057c
 X-Google-Attributes: gid111c93,public
@@ -1915,7 +1915,7 @@ M�ns Rullg�rd
 mru@kth.se
 
 
-From 149125158638209720
+From 149125158638209720 Sun Dec 21 05:20:14 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,2e3a8c761680f2b1
 X-Google-Attributes: gid111c93,public
@@ -1951,7 +1951,7 @@ Xref: archiver1.google.com comp.os.linux.alpha:323
 yes, and also heroin and speed
 
 
-From -5624244386513964374
+From -5624244386513964374 Mon Dec 22 03:30:33 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,5ba279a3d1ca043d,start
 X-Google-Attributes: gid111c93,public
@@ -1986,7 +1986,7 @@ different drives.
 Thanks a lot!
 
 
-From 7946749605344572638
+From 7946749605344572638 Mon Dec 22 10:13:30 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,86bef7d6aa8a2ea6,start
 X-Google-Attributes: gid111c93,public
@@ -2028,7 +2028,7 @@ thanks,
 Roger
 
 
-From -8014613383930334342
+From -8014613383930334342 Mon Dec 22 16:57:11 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,d600360a4ec284f6
 X-Google-Attributes: gid111c93,public
@@ -2061,7 +2061,7 @@ still crash after the GDM login screen?
 Posted via Mailgate.ORG Server - http://www.Mailgate.ORG
 
 
-From -3357393177584261863
+From -3357393177584261863 Mon Dec 22 23:40:39 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,32aaea60aeb8667f,start
 X-Google-Attributes: gid111c93,public
@@ -2118,7 +2118,7 @@ Matt
 
 
 
-From -8795568533620237295
+From -8795568533620237295 Tue Dec 23 00:06:26 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,32aaea60aeb8667f
 X-Google-Attributes: gid111c93,public
@@ -2186,7 +2186,7 @@ Adam
 
 
 
-From 9157243834062034141
+From 9157243834062034141 Tue Dec 23 09:26:48 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,54067003c5fa40a5
 X-Google-Attributes: gid111c93,public
@@ -2235,7 +2235,7 @@ know of any or even examples using it ?
 
 
 
-From 3003356079963424123
+From 3003356079963424123 Wed Dec 24 13:59:33 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,32aaea60aeb8667f
 X-Google-Attributes: gid111c93,public
@@ -2319,7 +2319,7 @@ Matt
 
 
 
-From -3052279217078685592
+From -3052279217078685592 Wed Dec 24 14:02:49 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,aa3ca544c10cd1a,start
 X-Google-Attributes: gid111c93,public
@@ -2360,7 +2360,7 @@ Bye
 gl :)
 
 
-From 1330313214880704954
+From 1330313214880704954 Wed Dec 24 18:31:41 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,22a56892db6848bf,start
 X-Google-Attributes: gid111c93,public
@@ -2425,7 +2425,7 @@ Perhaps I should try a bleeding edge kernel? Or, is it sufficent, do you
 guess, to add hdparm commands to my rc.local?
 
 
-From 7159745250056654874
+From 7159745250056654874 Wed Dec 24 23:43:03 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,45d4c5d088d1f7a0,start
 X-Google-Attributes: gid111c93,public
@@ -2458,7 +2458,7 @@ machines?
 Gonzalo Pirobutirro
 
 
-From -2741642616812530662
+From -2741642616812530662 Thu Dec 25 02:49:43 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,2469bac56c638845,start
 X-Google-Attributes: gid111c93,public
@@ -2488,7 +2488,7 @@ a copy?
 
 
 
-From 8112576268424268524
+From 8112576268424268524 Thu Dec 25 18:19:48 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,45d4c5d088d1f7a0
 X-Google-Attributes: gid111c93,public
@@ -2529,7 +2529,7 @@ M�ns Rullg�rd
 mru@kth.se
 
 
-From -1890707653725918748
+From -1890707653725918748 Fri Dec 26 11:21:29 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,9a02c83d27fa4ba3,start
 X-Google-Attributes: gid111c93,public
@@ -2577,7 +2577,7 @@ Hi,
 Deepak
 
 
-From -4454885281043489556
+From -4454885281043489556 Fri Dec 26 16:22:00 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,22a56892db6848bf
 X-Google-Attributes: gid111c93,public
@@ -2644,7 +2644,7 @@ Good luck.
 
 
 
-From 6042384858172211236
+From 6042384858172211236 Sat Dec 27 08:43:14 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,9a02c83d27fa4ba3
 X-Google-Attributes: gid111c93,public
@@ -2715,7 +2715,7 @@ fine. But
 
 
 
-From 2665212543069474084
+From 2665212543069474084 Sat Dec 27 22:32:43 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,22a56892db6848bf
 X-Google-Attributes: gid111c93,public
@@ -2759,7 +2759,7 @@ adapter that might work (with Debian)? (BTW, just for fun, I compiled
 2.6.0, but boot failed.)
 
 
-From -309628930210907401
+From -309628930210907401 Tue Dec  2 18:26:40 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,d371e4ac68511d15,start
 X-Google-Attributes: gid111c93,public
@@ -2808,7 +2808,7 @@ make as they wiz by"
 
 
 
-From -189761408193331489
+From -189761408193331489 Tue Dec  2 20:58:11 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,f69873225cd30d71,start
 X-Google-Attributes: gid111c93,public
@@ -2834,7 +2834,7 @@ old NT 4 server that I would like to put Linux on.   Please drop me a
 link tht will let me down load some flavor ! :)
 
 
-From 1229643292363222101
+From 1229643292363222101 Tue Dec  2 21:10:49 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,f69873225cd30d71
 X-Google-Attributes: gid111c93,public
@@ -2873,7 +2873,7 @@ spamtrap42@verizon.net
 (Yes, that is one of my email addresses.)
 
 
-From 1472993820295970352
+From 1472993820295970352 Tue Dec  2 21:29:24 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,f69873225cd30d71
 X-Google-Attributes: gid111c93,public
@@ -2909,7 +2909,7 @@ M�ns Rullg�rd
 mru@kth.se
 
 
-From -2893336079090215378
+From -2893336079090215378 Wed Dec  3 02:07:47 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 102b32,f7cbbbe652ff4a09,start
 X-Google-Attributes: gid102b32,public
@@ -2940,7 +2940,7 @@ cardbus pccards in their pcmcia slots?
 
 
 
-From -6798819290023289978
+From -6798819290023289978 Wed Dec  3 04:08:22 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,f7cbbbe652ff4a09
 X-Google-Attributes: gid111c93,public
@@ -2983,7 +2983,7 @@ Good luck.
 
 
 
-From -677468543295226017
+From -677468543295226017 Wed Dec  3 15:24:37 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,7ec6cfb1d69148b0,start
 X-Google-Attributes: gid111c93,public
@@ -3021,7 +3021,7 @@ Thanks.
 Posted via Mailgate.ORG Server - http://www.Mailgate.ORG
 
 
-From -1473234617686972329
+From -1473234617686972329 Wed Dec  3 15:30:09 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,7ec6cfb1d69148b0
 X-Google-Attributes: gid111c93,public
@@ -3057,7 +3057,7 @@ M�ns Rullg�rd
 mru@kth.se
 
 
-From -310037336401329320
+From -310037336401329320 Wed Dec  3 19:52:58 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,7ec6cfb1d69148b0
 X-Google-Attributes: gid111c93,public
@@ -3096,7 +3096,7 @@ seems to have no problem with the 164SX motherboard
 Posted via Mailgate.ORG Server - http://www.Mailgate.ORG
 
 
-From 1382722659888928247
+From 1382722659888928247 Wed Dec  3 20:01:12 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,7ec6cfb1d69148b0
 X-Google-Attributes: gid111c93,public
@@ -3138,7 +3138,7 @@ M�ns Rullg�rd
 mru@kth.se
 
 
-From 2783116812410632780
+From 2783116812410632780 Wed Dec  3 22:03:49 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,7c2d1fa096b67cc8
 X-Google-Attributes: gid111c93,public
@@ -3201,7 +3201,7 @@ doesn't start, I must return to Windows NT :-(
  Thank, Andrea.
 
 
-From -2780457015952661693
+From -2780457015952661693 Wed Dec  3 22:19:37 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,6151523b5d32b6f1
 X-Google-Attributes: gid111c93,public
@@ -3309,7 +3309,7 @@ jn
 > >
 
 
-From -407637808213187105
+From -407637808213187105 Wed Dec  3 22:59:30 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,7ec6cfb1d69148b0
 X-Google-Attributes: gid111c93,public
@@ -3347,7 +3347,7 @@ not DIMM memory modules. Isn't this the case?
 Posted via Mailgate.ORG Server - http://www.Mailgate.ORG
 
 
-From 7001829337028510135
+From 7001829337028510135 Wed Dec  3 22:59:55 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,7c2d1fa096b67cc8
 X-Google-Attributes: gid111c93,public
@@ -3425,7 +3425,7 @@ Conny
 
 
 
-From 1463619784358148048
+From 1463619784358148048 Wed Dec  3 23:08:01 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,7ec6cfb1d69148b0
 X-Google-Attributes: gid111c93,public
@@ -3468,7 +3468,7 @@ M�ns Rullg�rd
 mru@kth.se
 
 
-From 8983134833642749011
+From 8983134833642749011 Thu Dec  4 13:24:20 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,953b6d0a416f925,start
 X-Google-Attributes: gid111c93,public
@@ -3507,7 +3507,7 @@ Arthur Lu
 
 
 
-From 3451887966482766708
+From 3451887966482766708 Thu Dec  4 13:46:51 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,953b6d0a416f925
 X-Google-Attributes: gid111c93,public
@@ -3545,7 +3545,7 @@ M�ns Rullg�rd
 mru@kth.se
 
 
-From -4199745708732596982
+From -4199745708732596982 Thu Dec  4 14:29:20 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,953b6d0a416f925
 X-Google-Attributes: gid111c93,public
@@ -3601,7 +3601,7 @@ ftp://ftp.compaq.com/pub/products/linuxdevtools/latest/jdk-1.3.1-1-linux-alpha.r
 
 
 
-From -3541676464172186905
+From -3541676464172186905 Thu Dec  4 14:42:04 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,953b6d0a416f925
 X-Google-Attributes: gid111c93,public
@@ -3640,7 +3640,7 @@ M�ns Rullg�rd
 mru@kth.se
 
 
-From -5652042663857728790
+From -5652042663857728790 Thu Dec  4 21:15:07 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,7c2d1fa096b67cc8
 X-Google-Attributes: gid111c93,public
@@ -3762,7 +3762,7 @@ lun 0 Test Unit Ready 00 00 00 00 00
 Andrea.
 
 
-From -6866921946180186810
+From -6866921946180186810 Thu Dec  4 22:45:35 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,7c2d1fa096b67cc8
 X-Google-Attributes: gid111c93,public
@@ -3893,7 +3893,7 @@ You can also try to have the cd-rom and the disk on the same controller.
 
 
 
-From 6318845253437532302
+From 6318845253437532302 Fri Dec  5 17:56:17 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1164f8,1354ed72817392fc,start
 X-Google-Attributes: gid1164f8,public
@@ -3926,7 +3926,7 @@ It seems to have been taken off the (now-famous) server at
 ftp://dutlbcz.lr.tudelft.nl/alphant/Incoming/.
 
 
-From -7466539294245202704
+From -7466539294245202704 Fri Dec  5 18:14:25 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,1354ed72817392fc
 X-Google-Attributes: gid111c93,public
@@ -3959,7 +3959,7 @@ M�ns Rullg�rd
 mru@kth.se
 
 
-From 9223295295624220711
+From 9223295295624220711 Fri Dec  5 23:41:40 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,7c2d1fa096b67cc8
 X-Google-Attributes: gid111c93,public
@@ -4035,7 +4035,7 @@ it, the problem persists :-(
 Andrea.
 
 
-From 3310216394079276156
+From 3310216394079276156 Sat Dec  6 01:15:38 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,7c2d1fa096b67cc8
 X-Google-Attributes: gid111c93,public
@@ -4121,7 +4121,7 @@ see.
 
 
 
-From -7823452517672193561
+From -7823452517672193561 Sat Dec  6 01:44:54 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,7c2d1fa096b67cc8
 X-Google-Attributes: gid111c93,public
@@ -4171,7 +4171,7 @@ M�ns Rullg�rd
 mru@kth.se
 
 
-From -660942653570639335
+From -660942653570639335 Sat Dec  6 02:41:25 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,7c2d1fa096b67cc8
 X-Google-Attributes: gid111c93,public
@@ -4219,7 +4219,7 @@ available on that site but if not now then "soon".
    Michal
 
 
-From -1790611491826656965
+From -1790611491826656965 Sat Dec  6 11:41:53 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,ab293162a03b1de,start
 X-Google-Attributes: gid111c93,public
@@ -4252,7 +4252,7 @@ regards, markus
 
 
 
-From -5966467024887472779
+From -5966467024887472779 Sun Dec  7 03:38:06 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,34cfef6421dec8ad,start
 X-Google-Attributes: gid111c93,public
@@ -4294,7 +4294,7 @@ enough resources for proper operation.
   rotta" /  EFnet: pahartik at #Atari and #LionKing
 
 
-From -328425442805289537
+From -328425442805289537 Sun Dec  7 13:38:59 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,f37c521f1dfdd1d1,start
 X-Google-Attributes: gid111c93,public
@@ -4341,7 +4341,7 @@ VMS on it for years (except with a SCSI hard drive).
 Mike
 
 
-From -1421893118276134189
+From -1421893118276134189 Sun Dec  7 13:53:06 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,f37c521f1dfdd1d1
 X-Google-Attributes: gid111c93,public
@@ -4387,7 +4387,7 @@ M�ns Rullg�rd
 mru@kth.se
 
 
-From -2763251198448485700
+From -2763251198448485700 Sun Dec  7 14:19:42 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,7ec6cfb1d69148b0
 X-Google-Attributes: gid111c93,public
@@ -4424,7 +4424,7 @@ SCSI controllers with Windows NT 4.0 Server.
 Posted via Mailgate.ORG Server - http://www.Mailgate.ORG
 
 
-From 9152706883231544244
+From 9152706883231544244 Sun Dec  7 14:23:57 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,54067003c5fa40a5,start
 X-Google-Attributes: gid111c93,public
@@ -4462,7 +4462,7 @@ Thanks.
 Posted via Mailgate.ORG Server - http://www.Mailgate.ORG
 
 
-From -660537006758557078
+From -660537006758557078 Sun Dec  7 14:44:44 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,54067003c5fa40a5
 X-Google-Attributes: gid111c93,public
@@ -4507,7 +4507,7 @@ an 164LX even without MVI.
 	Falk
 
 
-From -4212424762500087161
+From -4212424762500087161 Sun Dec  7 15:01:59 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,54067003c5fa40a5
 X-Google-Attributes: gid111c93,public
@@ -4562,7 +4562,7 @@ M�ns Rullg�rd
 mru@kth.se
 
 
-From -4337415993123517430
+From -4337415993123517430 Sun Dec  7 20:43:03 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,f0bc8784f09dadd0
 X-Google-Attributes: gid111c93,public
@@ -4653,7 +4653,7 @@ peter.watkinson1<nospam>@ntlworld.com
 remove <nospam> to reply :-)
 
 
-From -48648999512116167
+From -48648999512116167 Mon Dec  8 13:15:30 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,f37c521f1dfdd1d1
 X-Google-Attributes: gid111c93,public
@@ -4719,7 +4719,7 @@ slab cache growing more rapidly that you would normally expect?
 
 
 
-From 8156030920051675352
+From 8156030920051675352 Mon Dec  8 17:48:29 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,f37c521f1dfdd1d1
 X-Google-Attributes: gid111c93,public
@@ -4769,7 +4769,7 @@ Thanks for responding.
 Mike
 
 
-From -5808070390892775789
+From -5808070390892775789 Mon Dec  8 18:39:52 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,f37c521f1dfdd1d1
 X-Google-Attributes: gid111c93,public
@@ -4816,7 +4816,7 @@ M�ns Rullg�rd
 mru@kth.se
 
 
-From -7029434954884270535
+From -7029434954884270535 Mon Dec  8 19:15:22 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,f69873225cd30d71
 X-Google-Attributes: gid111c93,public
@@ -4877,7 +4877,7 @@ jn
 >
 
 
-From -2791958538878306899
+From -2791958538878306899 Mon Dec  8 19:21:14 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,f69873225cd30d71
 X-Google-Attributes: gid111c93,public
@@ -4912,7 +4912,7 @@ M�ns Rullg�rd
 mru@kth.se
 
 
-From 5571718106336339454
+From 5571718106336339454 Mon Dec  8 23:03:02 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10669a,f37c521f1dfdd1d1
 X-Google-Attributes: gid10669a,public
@@ -4971,7 +4971,7 @@ w m r wrote:
 
 
 
-From -5345247990661266339
+From -5345247990661266339 Tue Dec  9 06:36:31 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,2e3a8c761680f2b1,start
 X-Google-Attributes: gid111c93,public
@@ -5044,7 +5044,7 @@ Thanx
 jn
 
 
-From 1225551770667591511
+From 1225551770667591511 Tue Dec  9 20:42:21 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,2e3a8c761680f2b1
 X-Google-Attributes: gid111c93,public
@@ -5083,7 +5083,7 @@ Bye!
 gl :)
 
 
-From 1428501274448206310
+From 1428501274448206310 Tue Dec  9 23:55:39 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,2e3a8c761680f2b1
 X-Google-Attributes: gid111c93,public
@@ -5201,7 +5201,7 @@ thursday@allidaho.com (jon_norstog) wrote in message news:<f9b3265.0312082236.1a
 >
 
 
-From -2671031400207629761
+From -2671031400207629761 Wed Dec 10 18:38:26 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,2e3a8c761680f2b1
 X-Google-Attributes: gid111c93,public
@@ -5270,7 +5270,7 @@ jn
 > XP1000.
 
 
-From 3061124963421291027
+From 3061124963421291027 Thu Dec 11 20:56:26 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,f37c521f1dfdd1d1
 X-Google-Attributes: gid111c93,public
@@ -5319,7 +5319,7 @@ Also hangs with a SCSI hard disk (Segate 4Gig).  My CD is SCSI also.
 Mike
 
 
-From -2787337901774781985
+From -2787337901774781985 Fri Dec 12 01:59:04 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,f37c521f1dfdd1d1
 X-Google-Attributes: gid111c93,public
@@ -5375,7 +5375,7 @@ M�ns Rullg�rd
 mru@kth.se
 
 
-From -165393422717604321
+From -165393422717604321 Fri Dec 12 12:02:22 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,2e3a8c761680f2b1
 X-Google-Attributes: gid111c93,public
@@ -5428,7 +5428,7 @@ Matt
 
 
 
-From -8818736068161312669
+From -8818736068161312669 Sat Dec 13 08:45:42 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,568fb26a876ed8ae,start
 X-Google-Attributes: gid111c93,public
@@ -5487,7 +5487,7 @@ Are there any NVRAM variables that could cause ECC errors?
 I am using Debian GNU/Linux, kernel-image-2.4.21-5-generic.
 
 
-From -2084060051861061883
+From -2084060051861061883 Sun Nov 30 23:05:57 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,b19c5fb5203a25f1,start
 X-Google-Attributes: gid111c93,public
@@ -5547,7 +5547,7 @@ data:  +49 711 286 40 57/9
 +-----------------------------------------------------------------------------+
 
 
-From -5342507657441468760
+From -5342507657441468760 Mon Dec  1 01:31:27 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,4290e63d38c761e,start
 X-Google-Attributes: gid111c93,public
@@ -5579,7 +5579,7 @@ Cheers,
 Doc
 
 
-From -8355561394607799382
+From -8355561394607799382 Mon Dec  1 08:40:44 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,4290e63d38c761e
 X-Google-Attributes: gid111c93,public
@@ -5614,7 +5614,7 @@ M�ns Rullg�rd
 mru@kth.se
 
 
-From -7071722309441436767
+From -7071722309441436767 Mon Dec  1 08:20:42 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,c85e37e55c72dd54
 X-Google-Attributes: gid111c93,public
@@ -5654,7 +5654,7 @@ remember correctly is those for tru64 or with linux.
 
 
 
-From 6641150247497581485
+From 6641150247497581485 Mon Dec  1 09:38:11 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,c973da59c904e6cd
 X-Google-Attributes: gid111c93,public
@@ -5697,7 +5697,7 @@ Like many mirrors, no Alpha isos for old releases.
 Posted via Mailgate.ORG Server - http://www.Mailgate.ORG
 
 
-From -4171795055838429864
+From -4171795055838429864 Mon Dec  1 13:31:44 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,11992247584eaa3,start
 X-Google-Attributes: gid111c93,public
@@ -5738,7 +5738,7 @@ pictures and details by email ..
 
 
 
-From -1806404533927478693
+From -1806404533927478693 Mon Dec  1 13:39:26 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,11992247584eaa3
 X-Google-Attributes: gid111c93,public
@@ -5771,7 +5771,7 @@ M�ns Rullg�rd
 mru@kth.se
 
 
-From -5368528774875431264
+From -5368528774875431264 Mon Dec  1 15:19:25 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,7c2d1fa096b67cc8
 X-Google-Attributes: gid111c93,public
@@ -5813,7 +5813,7 @@ problem :-(
 Andrea.
 
 
-From -3895230089333323758
+From -3895230089333323758 Mon Dec  1 15:27:29 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,7c2d1fa096b67cc8
 X-Google-Attributes: gid111c93,public
@@ -5857,7 +5857,7 @@ M�ns Rullg�rd
 mru@kth.se
 
 
-From -451299090857099021
+From -451299090857099021 Mon Dec  1 18:55:19 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,4290e63d38c761e
 X-Google-Attributes: gid111c93,public
@@ -5899,7 +5899,7 @@ SRM nor have I been able to interrupt the boot process to get into SRM
 or any console for that matter :-(
 
 
-From 7053237497033876582
+From 7053237497033876582 Mon Dec  1 19:13:46 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,4290e63d38c761e
 X-Google-Attributes: gid111c93,public
@@ -5944,7 +5944,7 @@ M�ns Rullg�rd
 mru@kth.se
 
 
-From -7720477762979116889
+From -7720477762979116889 Mon Dec  1 20:20:52 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,7c2d1fa096b67cc8
 X-Google-Attributes: gid111c93,public
@@ -5994,7 +5994,7 @@ better :-(
 Thank, Andrea.
 
 
-From -8677263133087490393
+From -8677263133087490393 Mon Dec  1 21:37:53 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,4290e63d38c761e
 X-Google-Attributes: gid111c93,public
@@ -6043,7 +6043,7 @@ Thanks M�ns.  I was holding ctrl-c and it was getting me nowhere.
 I'll practice my form on this next boot :-)
 
 
-From -734655616300285694
+From -734655616300285694 Mon Dec  1 21:53:52 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,4290e63d38c761e
 X-Google-Attributes: gid111c93,public
@@ -6099,7 +6099,7 @@ M�ns Rullg�rd
 mru@kth.se
 
 
-From 4687576439795510965
+From 4687576439795510965 Mon Dec  1 23:36:38 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,4290e63d38c761e
 X-Google-Attributes: gid111c93,public
@@ -6157,7 +6157,7 @@ to have written:
 Much thanks!
 
 
-From -3087120880392210716
+From -3087120880392210716 Tue Dec  2 10:46:20 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,c6a7b8df653954da,start
 X-Google-Attributes: gid111c93,public
@@ -6197,7 +6197,7 @@ Thanks.
 Posted via Mailgate.ORG Server - http://www.Mailgate.ORG
 
 
-From 3010589776245011522
+From 3010589776245011522 Tue Dec  2 10:51:46 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,c6a7b8df653954da
 X-Google-Attributes: gid111c93,public
@@ -6239,7 +6239,7 @@ M�ns Rullg�rd
 mru@kth.se
 
 
-From -4123092235444117665
+From -4123092235444117665 Tue Dec  2 13:39:37 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,4290e63d38c761e
 X-Google-Attributes: gid111c93,public
@@ -6276,7 +6276,7 @@ Brunel University.     Ivan.Reid@brunel.ac.uk             Room 40-1-B12, CERN
         KotPT -- "for stupidity above and beyond the call of duty".
 
 
-From 2562016470257890029
+From 2562016470257890029 Tue Dec  2 16:43:09 2003
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 111c93,c6a7b8df653954da
 X-Google-Attributes: gid111c93,public
@@ -6314,7 +6314,7 @@ are the same than for Alpha.
 Posted via Mailgate.ORG Server - http://www.Mailgate.ORG
 
 
-From -5923520574954241832
+From -5923520574954241832 Tue Dec  2 17:00:08 2003
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 111c93,c6a7b8df653954da
 X-Google-Attributes: gid111c93,public

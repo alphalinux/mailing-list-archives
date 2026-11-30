@@ -1,4 +1,4 @@
-From 1291679801059061996
+From 1291679801059061996 Thu Oct 17 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,e0b1b21f56977f48,start
 X-Google-Attributes: gid10d4db,public
@@ -186,7 +186,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -6015355944164168286
+From -6015355944164168286 Thu Oct 17 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,b9b20f6727b2877,start
 X-Google-Attributes: gid10d4db,public
@@ -251,7 +251,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -3189886546045185559
+From -3189886546045185559 Thu Oct 17 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,dfec8e475ed03185,start
 X-Google-Attributes: gid10d4db,public
@@ -323,7 +323,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 5856440732598779123
+From 5856440732598779123 Thu Oct 17 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,39dbb00412d18927,start
 X-Google-Attributes: gid10d4db,public
@@ -476,7 +476,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -7679720239656200360
+From -7679720239656200360 Thu Oct 17 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,715463a168d1f487,start
 X-Google-Attributes: gid10d4db,public
@@ -549,7 +549,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 8009498384296609844
+From 8009498384296609844 Thu Oct 17 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,acc7834be8c2dd6f,start
 X-Google-Attributes: gid10d4db,public
@@ -628,7 +628,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -3661847799668228504
+From -3661847799668228504 Thu Oct 17 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,8deacbe18d95737b,start
 X-Google-Attributes: gid10d4db,public
@@ -688,7 +688,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 978335721484359565
+From 978335721484359565 Fri Oct 18 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,1e462856e6ca6042,start
 X-Google-Attributes: gid10d4db,public
@@ -783,9 +783,9 @@ but WITHOUT ANY WARRANTY; without even the implied warranty of
 MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
 General Public License for more details.
 For more information, set CHECKEROPTS to `--help'
->From Checker (pid:00633): `./example' is running (Sat Oct 12 14:52:40 1996)
+>>From Checker (pid:00633): `./example' is running (Sat Oct 12 14:52:40 1996)
 
->From Checker (pid:00633): (ruh) read uninitialized byte(s) in a block.
+>>From Checker (pid:00633): (ruh) read uninitialized byte(s) in a block.
 When Reading 1 byte(s) at address 0x08063271, inside the heap (sbrk).
 1 bytes into a block (start: 0x8063270, length: 20, mdesc: 0x0).
 The block was allocated from:
@@ -795,7 +795,7 @@ The block was allocated from:
 Stack frames are:
 	pc=0x0804820e in main() at ../example.c:12
 	pc=0x0804810c in _start() at :0
->From Checker (pid:00633): (bvh) block bounds violation in the heap.
+>>From Checker (pid:00633): (bvh) block bounds violation in the heap.
 When Reading 1 byte(s) at address 0x0806326e, inside the heap (sbrk).
 2 bytes before a block (start: 0x8063270, length: 20, mdesc: 0x0).
 The block was allocated from:
@@ -805,7 +805,7 @@ The block was allocated from:
 Stack frames are:
 	pc=0x08048231 in main() at ../example.c:13
 	pc=0x0804810c in _start() at :0
->From Checker (pid:00633): (bvh) block bounds violation in the heap.
+>>From Checker (pid:00633): (bvh) block bounds violation in the heap.
 When Writing 1 byte(s) at address 0x08063289, inside the heap (sbrk).
 5 bytes after a block (start: 0x8063270, length: 20, mdesc: 0x0).
 The block was allocated from:
@@ -815,14 +815,14 @@ The block was allocated from:
 Stack frames are:
 	pc=0x08048254 in main() at ../example.c:14
 	pc=0x0804810c in _start() at :0
->From Checker (pid:00633): (nza) null zone addressed.
+>>From Checker (pid:00633): (nza) null zone addressed.
 When Writing 1 byte(s) at address 0x00000000, inside the NULL zone.
 You probably deferenced a null pointer.
 THIS SHOULD CAUSE A SEGMENTATION FAULT.
 Stack frames are:
 	pc=0x08048269 in main() at ../example.c:15
 	pc=0x0804810c in _start() at :0
->From Checker (pid:00633): (sig) signal.
+>>From Checker (pid:00633): (sig) signal.
 Receive signal 11 (SEGV): (default action: terminate core ).
 Segmentation fault
 
@@ -880,7 +880,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 6545317998368641292
+From 6545317998368641292 Fri Oct 18 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,2b193ef81b979f7a,start
 X-Google-Attributes: gid10d4db,public
@@ -1012,7 +1012,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -6995397300092443612
+From -6995397300092443612 Fri Oct 18 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,1aa4076c7867f68,start
 X-Google-Attributes: gid10d4db,public
@@ -1128,7 +1128,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -9169066286616681430
+From -9169066286616681430 Fri Oct 18 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,650589c27fc14f64,start
 X-Google-Attributes: gid10d4db,public
@@ -1231,7 +1231,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -1860308416966404735
+From -1860308416966404735 Fri Oct 18 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,69935460607eaa19,start
 X-Google-Attributes: gid10d4db,public
@@ -1372,7 +1372,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -469746819580968335
+From -469746819580968335 Fri Oct 18 00:00:00 1996
 X-Google-Language: GERMAN,ASCII-7-bit
 X-Google-Thread: 10d4db,9ccff00f25cd583,start
 X-Google-Attributes: gid10d4db,public
@@ -1647,7 +1647,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 5250791069319259327
+From 5250791069319259327 Fri Oct 18 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,a72056304b917ee4,start
 X-Google-Attributes: gid10d4db,public
@@ -1721,7 +1721,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 5826143805016193806
+From 5826143805016193806 Fri Oct 18 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,9f1aa63acb4bf93f,start
 X-Google-Attributes: gid10d4db,public
@@ -1804,7 +1804,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -6564942745906425053
+From -6564942745906425053 Fri Oct 18 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,522140a43fc354d1,start
 X-Google-Attributes: gid10d4db,public
@@ -1825,7 +1825,7 @@ Announing: Vim-4.5
 Author:    Bram Moolenaar
 
 
->From the README:
+>>From the README:
 ================
 Vim is an almost compatible version of the UNIX editor vi.  Only the "Q"
 command is missing.  Many new features have been added: multi level undo,
@@ -1908,7 +1908,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 7328420329710224757
+From 7328420329710224757 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,62402803daafbc59,start
 X-Google-Attributes: gid10d4db,public
@@ -1997,7 +1997,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -9068562967269653769
+From -9068562967269653769 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,7092e0c31c4af595,start
 X-Google-Attributes: gid10d4db,public
@@ -2072,7 +2072,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -6859512744841195692
+From -6859512744841195692 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,976f13fbf7374f94,start
 X-Google-Attributes: gid10d4db,public
@@ -2134,7 +2134,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -5344615710725623241
+From -5344615710725623241 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,bdb9e73f57cf530d,start
 X-Google-Attributes: gid10d4db,public
@@ -2213,7 +2213,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 102448106778965861
+From 102448106778965861 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,18b63e4e2df73f98,start
 X-Google-Attributes: gid10d4db,public
@@ -2311,7 +2311,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -7244767481624811595
+From -7244767481624811595 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,dfee42445cb55cbc,start
 X-Google-Attributes: gid10d4db,public
@@ -2363,7 +2363,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 3482021003807859004
+From 3482021003807859004 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,1e4427f2392a0f0,start
 X-Google-Attributes: gid10d4db,public
@@ -2514,7 +2514,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -138223986464377332
+From -138223986464377332 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,8f158c3671133c97,start
 X-Google-Attributes: gid10d4db,public
@@ -2579,7 +2579,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 1099198566386130081
+From 1099198566386130081 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,42a4dfd1c6ffd30e,start
 X-Google-Attributes: gid10d4db,public
@@ -2703,7 +2703,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -8141068331223620278
+From -8141068331223620278 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,c6e919d4ec268877,start
 X-Google-Attributes: gid10d4db,public
@@ -2826,7 +2826,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -1207528403722406414
+From -1207528403722406414 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,2df13f5c7309359b,start
 X-Google-Attributes: gid10d4db,public
@@ -2880,7 +2880,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 2922158713302837462
+From 2922158713302837462 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,9f68fd8aa78f91cc,start
 X-Google-Attributes: gid10d4db,public
@@ -2945,7 +2945,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 1416708735539340729
+From 1416708735539340729 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,e9ba6b6e25cdcabe,start
 X-Google-Attributes: gid10d4db,public
@@ -2999,7 +2999,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -2520093400162076759
+From -2520093400162076759 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,9bb4d6da72998fe1,start
 X-Google-Attributes: gid10d4db,public
@@ -3128,7 +3128,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 4435877223495391870
+From 4435877223495391870 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,55ac25ebad57973f,start
 X-Google-Attributes: gid10d4db,public
@@ -3222,7 +3222,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -5838843438215389849
+From -5838843438215389849 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,9d0cd489008a22df,start
 X-Google-Attributes: gid10d4db,public
@@ -3278,7 +3278,7 @@ to be stable and usable for real work.  LyX is not yet "done", though;
 many features need still to be added.  Please consider joining the
 development effort if you feel you can help.
 
->From the *.lsm file:
+>>From the *.lsm file:
 
 Title:		LyX          
 Version:  	0.10.7 (public beta release)   
@@ -3339,7 +3339,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -2504097070963510303
+From -2504097070963510303 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,e22314ce70ffc8b1,start
 X-Google-Attributes: gid10d4db,public
@@ -3419,7 +3419,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 3266567731362143461
+From 3266567731362143461 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,76d33acd7cb4fd53,start
 X-Google-Attributes: gid10d4db,public
@@ -3465,7 +3465,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -2589124643037425784
+From -2589124643037425784 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,51d1c2ad2020e63e,start
 X-Google-Attributes: gid10d4db,public
@@ -3637,7 +3637,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -5256635903362955357
+From -5256635903362955357 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,96699bdf7781a29c,start
 X-Google-Attributes: gid10d4db,public
@@ -3735,7 +3735,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -5271657415178846318
+From -5271657415178846318 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,e44be74516371a72,start
 X-Google-Attributes: gid10d4db,public
@@ -3831,7 +3831,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 4543984953990055921
+From 4543984953990055921 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,54a1da924e523670,start
 X-Google-Attributes: gid10d4db,public
@@ -3948,7 +3948,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -7878503333709968846
+From -7878503333709968846 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,7f8d1466d68a2382,start
 X-Google-Attributes: gid10d4db,public
@@ -4022,7 +4022,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 1980995256592200608
+From 1980995256592200608 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,5d24b5910819e5b2,start
 X-Google-Attributes: gid10d4db,public
@@ -4118,7 +4118,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 6952074894076419531
+From 6952074894076419531 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,36679ab8724a5742,start
 X-Google-Attributes: gid10d4db,public
@@ -4225,7 +4225,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 7375612632886179273
+From 7375612632886179273 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,31eca459cce271e3,start
 X-Google-Attributes: gid10d4db,public
@@ -4314,7 +4314,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 8068712380762768478
+From 8068712380762768478 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,4235e7ffb7310e3c,start
 X-Google-Attributes: gid10d4db,public
@@ -4581,7 +4581,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 4100026729281034374
+From 4100026729281034374 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,23689ce6fe2b4aed,start
 X-Google-Attributes: gid10d4db,public
@@ -4646,7 +4646,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 341859208820306591
+From 341859208820306591 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,83bed2e1a788e5fd,start
 X-Google-Attributes: gid10d4db,public
@@ -4703,7 +4703,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 9020522698911862302
+From 9020522698911862302 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,333ec771fa129bc8,start
 X-Google-Attributes: gid10d4db,public
@@ -4764,7 +4764,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 4787780187874575865
+From 4787780187874575865 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,da1215d43a3a9b54,start
 X-Google-Attributes: gid10d4db,public
@@ -4840,7 +4840,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -6754053464955172951
+From -6754053464955172951 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,9f736a5df40959b1,start
 X-Google-Attributes: gid10d4db,public
@@ -4889,7 +4889,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -1886111462441975472
+From -1886111462441975472 Wed Oct 30 00:00:00 1996
 X-Google-Language: GERMAN,ASCII-7-bit
 X-Google-Thread: 10d4db,cda8a67106374f4f,start
 X-Google-Attributes: gid10d4db,public
@@ -4974,7 +4974,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 5219944559600252194
+From 5219944559600252194 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,d9e0904cfb9df558,start
 X-Google-Attributes: gid10d4db,public
@@ -5190,7 +5190,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -5877227659936571929
+From -5877227659936571929 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,e6eac930c9643212,start
 X-Google-Attributes: gid10d4db,public
@@ -5317,7 +5317,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 5094094310664598069
+From 5094094310664598069 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,8198933209bbc43a,start
 X-Google-Attributes: gid10d4db,public
@@ -5391,7 +5391,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -8795081663223009575
+From -8795081663223009575 Wed Oct 30 00:00:00 1996
 X-Google-Language: GERMAN,ASCII-7-bit
 X-Google-Thread: 10d4db,b7353ca6100e3329,start
 X-Google-Attributes: gid10d4db,public
@@ -5475,7 +5475,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -3534502849172455352
+From -3534502849172455352 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,4e5c4f44235fcda4,start
 X-Google-Attributes: gid10d4db,public
@@ -5555,7 +5555,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -5492492801580697398
+From -5492492801580697398 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,44da78a1fd6855eb,start
 X-Google-Attributes: gid10d4db,public
@@ -5755,7 +5755,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -3070422265492372941
+From -3070422265492372941 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,512d581509b18643,start
 X-Google-Attributes: gid10d4db,public
@@ -5979,7 +5979,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -5600235151031961116
+From -5600235151031961116 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,360da8fc3274d120,start
 X-Google-Attributes: gid10d4db,public
@@ -6058,7 +6058,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -785557217296949671
+From -785557217296949671 Wed Oct 30 00:00:00 1996
 X-Google-Language: GERMAN,ASCII-7-bit
 X-Google-Thread: 10d4db,a6dc005db8970bde,start
 X-Google-Attributes: gid10d4db,public
@@ -6136,7 +6136,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -5686882577573938210
+From -5686882577573938210 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,d7eeaf0ed92038c8,start
 X-Google-Attributes: gid10d4db,public
@@ -6192,7 +6192,7 @@ List of nice features:
 Where to find it:
 =================
 
->From my webpage:
+>>From my webpage:
   http://www.cd.chalmers.se/~hch/filerunner.html (screenshots here as well)
 or
   ftp://sunsite.unc.edu/pub/Linux/Incoming/FileRunner_2.1.tar.gz
@@ -6257,7 +6257,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 2383497457235059919
+From 2383497457235059919 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,d7c4b5a6ff2393d5,start
 X-Google-Attributes: gid10d4db,public
@@ -6337,7 +6337,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 4189301639642674283
+From 4189301639642674283 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,e237c0f55f13b1d7,start
 X-Google-Attributes: gid10d4db,public
@@ -6507,7 +6507,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 6271363993353031663
+From 6271363993353031663 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,2c6a4c9428af2579,start
 X-Google-Attributes: gid10d4db,public
@@ -6578,7 +6578,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 1266241735893153199
+From 1266241735893153199 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 10d4db,5f934b2f024f0c0b,start
 X-Google-Attributes: gid10d4db,public
@@ -6692,7 +6692,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -3976134596087281704
+From -3976134596087281704 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,66c80f6fc3d9a421,start
 X-Google-Attributes: gid10d4db,public
@@ -6834,7 +6834,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 2135836999252133208
+From 2135836999252133208 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,19511e0b927c4d00,start
 X-Google-Attributes: gid10d4db,public
@@ -6904,7 +6904,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -3585012282806541940
+From -3585012282806541940 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,af5c9aea04c0baae,start
 X-Google-Attributes: gid10d4db,public
@@ -6999,7 +6999,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -481666097109900710
+From -481666097109900710 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,52756a4352575e2f,start
 X-Google-Attributes: gid10d4db,public
@@ -7123,7 +7123,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 3469898017733393864
+From 3469898017733393864 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,698a1a9b1a86c01c,start
 X-Google-Attributes: gid10d4db,public
@@ -7330,7 +7330,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -3591698882175038179
+From -3591698882175038179 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,b423c96e14da3643,start
 X-Google-Attributes: gid10d4db,public
@@ -7430,7 +7430,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 3217939800219723695
+From 3217939800219723695 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,fa516c02aa59365d,start
 X-Google-Attributes: gid10d4db,public
@@ -7481,7 +7481,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 2406724513109491463
+From 2406724513109491463 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,dae187656f8eb872,start
 X-Google-Attributes: gid10d4db,public
@@ -7571,7 +7571,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -6388084419008263558
+From -6388084419008263558 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,a95bc79d89a31f02,start
 X-Google-Attributes: gid10d4db,public
@@ -7670,7 +7670,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -5800044113848605488
+From -5800044113848605488 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,173d2b8e1bb81713,start
 X-Google-Attributes: gid10d4db,public
@@ -7743,7 +7743,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 5123487637735124772
+From 5123487637735124772 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,70cafd36b102a22a,start
 X-Google-Attributes: gid10d4db,public
@@ -7835,7 +7835,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -2143860734129389293
+From -2143860734129389293 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,99c5ac8e42d56130,start
 X-Google-Attributes: gid10d4db,public
@@ -7922,7 +7922,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 6618038202374516501
+From 6618038202374516501 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,4883613dcfd7732b,start
 X-Google-Attributes: gid10d4db,public
@@ -8016,7 +8016,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -2817518275848798469
+From -2817518275848798469 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,684fddeb2cb89a5,start
 X-Google-Attributes: gid10d4db,public
@@ -8104,7 +8104,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -5844089390590931561
+From -5844089390590931561 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,7e1ad16677878175,start
 X-Google-Attributes: gid10d4db,public
@@ -8174,7 +8174,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 5580083836540749595
+From 5580083836540749595 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,fd04199b787ecd9f,start
 X-Google-Attributes: gid10d4db,public
@@ -8261,7 +8261,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 6978200464003041805
+From 6978200464003041805 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,149b9dff32112acc,start
 X-Google-Attributes: gid10d4db,public
@@ -8340,7 +8340,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -881862823705801252
+From -881862823705801252 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,eefbd527b73bc29b,start
 X-Google-Attributes: gid10d4db,public
@@ -8425,7 +8425,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -8488468379734590668
+From -8488468379734590668 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 10d4db,900fe690ecafdcfe,start
 X-Google-Attributes: gid10d4db,public
@@ -8485,7 +8485,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -8195466183909451930
+From -8195466183909451930 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,3fc7bb308f10cb2b,start
 X-Google-Attributes: gid10d4db,public
@@ -8559,7 +8559,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 5489191992117184730
+From 5489191992117184730 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 10d4db,e3f83db72f8e7b35,start
 X-Google-Attributes: gid10d4db,public
@@ -8647,7 +8647,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 6680037728371305303
+From 6680037728371305303 Wed Oct 30 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,7739c8a0be0edc2d,start
 X-Google-Attributes: gid10d4db,public
@@ -8739,7 +8739,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -5870413519338948219
+From -5870413519338948219 Thu Oct 31 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,64801e4132ead79f,start
 X-Google-Attributes: gid10d4db,public
@@ -9003,7 +9003,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -5706384519071069867
+From -5706384519071069867 Thu Oct 31 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,da6018004dac118f,start
 X-Google-Attributes: gid10d4db,public
@@ -9065,7 +9065,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 2435338256277393051
+From 2435338256277393051 Thu Oct 31 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,f3d5fb6c9d1877f2,start
 X-Google-Attributes: gid10d4db,public
@@ -9164,7 +9164,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 4811312921814864123
+From 4811312921814864123 Thu Oct 31 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,4d52f9fcff05c3dd,start
 X-Google-Attributes: gid10d4db,public
@@ -9227,7 +9227,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 6038437740261487274
+From 6038437740261487274 Thu Oct 31 00:00:00 1996
 X-Google-Language: GERMAN,ASCII-7-bit
 X-Google-Thread: 10d4db,c03564a5610af6c8,start
 X-Google-Attributes: gid10d4db,public
@@ -9315,7 +9315,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -5931805661283763738
+From -5931805661283763738 Thu Oct 31 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,a3c8037a911472d0,start
 X-Google-Attributes: gid10d4db,public
@@ -9425,7 +9425,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 8074923951438265559
+From 8074923951438265559 Thu Oct 31 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,fe5fa115a46e40e9,start
 X-Google-Attributes: gid10d4db,public
@@ -9512,7 +9512,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -6597615055151891267
+From -6597615055151891267 Thu Oct 31 00:00:00 1996
 X-Google-Language: UKRAINIAN,ASCII-7-bit
 X-Google-Thread: 10d4db,a6a4b1ea55671bfc,start
 X-Google-Attributes: gid10d4db,public
@@ -9700,7 +9700,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -7218580359137974750
+From -7218580359137974750 Wed Oct  9 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,29d3da2ecaf7ec9f,start
 X-Google-Attributes: gid10d4db,public
@@ -9764,7 +9764,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 5317637692895059281
+From 5317637692895059281 Wed Oct  9 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,a5624b1ea4bf80d,start
 X-Google-Attributes: gid10d4db,public
@@ -9836,7 +9836,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 6088152220456624662
+From 6088152220456624662 Wed Oct  9 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,3ae0ff144ab2d209,start
 X-Google-Attributes: gid10d4db,public
@@ -9953,7 +9953,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 1661478043955518864
+From 1661478043955518864 Wed Oct  9 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 10d4db,d0fe82d29270fcaf,start
 X-Google-Attributes: gid10d4db,public
@@ -10014,7 +10014,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -4120583226941691390
+From -4120583226941691390 Wed Oct  9 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,a8728a27704e89a1,start
 X-Google-Attributes: gid10d4db,public
@@ -10145,7 +10145,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -6279143461961176659
+From -6279143461961176659 Wed Oct  9 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,a005d7125e680dd4,start
 X-Google-Attributes: gid10d4db,public
@@ -10238,7 +10238,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -4034920361761009634
+From -4034920361761009634 Wed Oct  9 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,cb4e75cef4a3b673,start
 X-Google-Attributes: gid10d4db,public
@@ -10320,7 +10320,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -2716541334020548516
+From -2716541334020548516 Wed Oct  9 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,5c0b57668f5540c6,start
 X-Google-Attributes: gid10d4db,public
@@ -10376,7 +10376,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -2130414094007179055
+From -2130414094007179055 Wed Oct  9 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,311edb830585c044,start
 X-Google-Attributes: gid10d4db,public
@@ -10443,7 +10443,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 3458947507415008847
+From 3458947507415008847 Wed Oct  9 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,476f1b088bff6a9b,start
 X-Google-Attributes: gid10d4db,public
@@ -10609,7 +10609,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -565275131785701704
+From -565275131785701704 Wed Oct  9 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,34d219843c59076a,start
 X-Google-Attributes: gid10d4db,public
@@ -10661,7 +10661,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 1355414748366954303
+From 1355414748366954303 Wed Oct  9 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,9d7736b1dfed950b,start
 X-Google-Attributes: gid10d4db,public
@@ -10724,7 +10724,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -5973305368599662914
+From -5973305368599662914 Wed Oct  9 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 10d4db,b9f904d3dbf0b60a,start
 X-Google-Attributes: gid10d4db,public
@@ -10803,7 +10803,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -4420232871189189690
+From -4420232871189189690 Wed Oct  9 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,47a953e1449da4b9,start
 X-Google-Attributes: gid10d4db,public
@@ -10871,7 +10871,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -1265909203271593832
+From -1265909203271593832 Wed Oct  9 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,cb08e9935a4ec2bf,start
 X-Google-Attributes: gid10d4db,public
@@ -10923,7 +10923,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -1537854019330670831
+From -1537854019330670831 Wed Oct  9 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,40eb54ae5897117,start
 X-Google-Attributes: gid10d4db,public
@@ -11079,7 +11079,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 303902389472789852
+From 303902389472789852 Wed Oct  9 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,1f2af50421756841,start
 X-Google-Attributes: gid10d4db,public
@@ -11158,7 +11158,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 5594444249793294416
+From 5594444249793294416 Wed Oct  9 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,4c7876930e4d95de,start
 X-Google-Attributes: gid10d4db,public
@@ -11283,7 +11283,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 4615796174324198718
+From 4615796174324198718 Wed Oct  9 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,b1e17146d349eb4c,start
 X-Google-Attributes: gid10d4db,public
@@ -11437,7 +11437,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -8965674243737889718
+From -8965674243737889718 Fri Oct 11 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,202e6688dc38d743,start
 X-Google-Attributes: gid10d4db,public
@@ -11495,7 +11495,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 8361158300066073244
+From 8361158300066073244 Fri Oct 11 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,ef96dfcb879e57aa,start
 X-Google-Attributes: gid10d4db,public
@@ -11580,7 +11580,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 6829209196014739219
+From 6829209196014739219 Fri Oct 11 00:00:00 1996
 X-Google-Language: GERMAN,ASCII-7-bit
 X-Google-Thread: 10d4db,ddbd796c885858ff,start
 X-Google-Attributes: gid10d4db,public
@@ -11662,7 +11662,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -5712228704062323995
+From -5712228704062323995 Fri Oct 11 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,c0ef5ef129a5df50,start
 X-Google-Attributes: gid10d4db,public
@@ -11724,7 +11724,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -889729128251573186
+From -889729128251573186 Fri Oct 11 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,f77cec53a982a29e,start
 X-Google-Attributes: gid10d4db,public
@@ -11775,7 +11775,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 2791211259751396816
+From 2791211259751396816 Fri Oct 11 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,5e862559c09ebaa1,start
 X-Google-Attributes: gid10d4db,public
@@ -11834,7 +11834,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -1231673386524018302
+From -1231673386524018302 Fri Oct 11 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,38a8f3ae54fb278a,start
 X-Google-Attributes: gid10d4db,public
@@ -11932,7 +11932,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 2382763524265521053
+From 2382763524265521053 Fri Oct 11 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,8e6dab2b5b769b60,start
 X-Google-Attributes: gid10d4db,public
@@ -12022,7 +12022,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 2335354238908060473
+From 2335354238908060473 Fri Oct 11 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,a3485f554d8d514b,start
 X-Google-Attributes: gid10d4db,public
@@ -12121,7 +12121,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -6458386006319909365
+From -6458386006319909365 Fri Oct 11 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,abc883a5ed81b46d,start
 X-Google-Attributes: gid10d4db,public
@@ -12297,7 +12297,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 4643607332625665683
+From 4643607332625665683 Fri Oct 11 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,be81ac17180d9ebc,start
 X-Google-Attributes: gid10d4db,public
@@ -12364,7 +12364,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 4604475722712125492
+From 4604475722712125492 Fri Oct 11 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,ae224155f9d11f90,start
 X-Google-Attributes: gid10d4db,public
@@ -12542,7 +12542,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 2345647304744710280
+From 2345647304744710280 Fri Oct 11 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,f062a68c6a434de4,start
 X-Google-Attributes: gid10d4db,public
@@ -12628,7 +12628,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -8917236024485847944
+From -8917236024485847944 Sun Oct 13 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 1103af,39433469bd51798c,start
 X-Google-Attributes: gid1103af,public
@@ -13316,7 +13316,7 @@ mTYigoB4d4w=
 
 
 
-From 9162262902698882081
+From 9162262902698882081 Sun Oct 13 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 1103af,2de01386d7e20231,start
 X-Google-Attributes: gid1103af,public
@@ -14064,7 +14064,7 @@ ZXzRbb01Ny8=
 
 
 
-From -2981142732287876419
+From -2981142732287876419 Sun Oct 13 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,91707f72d05d61fd,start
 X-Google-Attributes: gid1103af,public
@@ -14410,7 +14410,7 @@ gKQKsGdmPsw=
 
 
 
-From 6136808274324390907
+From 6136808274324390907 Mon Oct 14 00:00:00 1996
 X-Google-Language: GERMAN,ASCII-7-bit
 X-Google-Thread: 10d4db,36f6265bf20a10c1,start
 X-Google-Attributes: gid10d4db,public
@@ -14503,7 +14503,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 7726311615945935685
+From 7726311615945935685 Mon Oct 14 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,5c48d6d555c6c8bd,start
 X-Google-Attributes: gid10d4db,public
@@ -14574,7 +14574,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 7834033825889765113
+From 7834033825889765113 Mon Oct 14 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,4e59c7debdddc4e1,start
 X-Google-Attributes: gid10d4db,public
@@ -14619,7 +14619,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 2567814564491712184
+From 2567814564491712184 Mon Oct 14 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,21b6470bcfeaa902,start
 X-Google-Attributes: gid10d4db,public
@@ -14718,7 +14718,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 1319084237690735954
+From 1319084237690735954 Mon Oct 14 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,d94fb277720e1710,start
 X-Google-Attributes: gid10d4db,public
@@ -14791,7 +14791,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -8476708286056271755
+From -8476708286056271755 Mon Oct 14 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,c47aa1c734d0a4a0,start
 X-Google-Attributes: gid10d4db,public
@@ -14888,7 +14888,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 5427837824930330437
+From 5427837824930330437 Thu Oct 17 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,388372079ae408ec,start
 X-Google-Attributes: gid10d4db,public
@@ -15004,7 +15004,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 5259190309714226583
+From 5259190309714226583 Thu Oct 17 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,31487687ca85abd4,start
 X-Google-Attributes: gid10d4db,public
@@ -15076,7 +15076,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 3079637944538044540
+From 3079637944538044540 Thu Oct 17 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,a7c9e18d31e5ed47,start
 X-Google-Attributes: gid10d4db,public
@@ -15134,7 +15134,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -5164356716446403588
+From -5164356716446403588 Thu Oct 17 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,44d9674c47690779,start
 X-Google-Attributes: gid10d4db,public
@@ -15180,7 +15180,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -7436775952884645906
+From -7436775952884645906 Thu Oct 17 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,b6d86d2abb054f6e,start
 X-Google-Attributes: gid10d4db,public
@@ -15297,7 +15297,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -7236406090490359900
+From -7236406090490359900 Thu Oct 17 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,354c6291c2fa5569,start
 X-Google-Attributes: gid10d4db,public
@@ -15377,7 +15377,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 3173475498009407946
+From 3173475498009407946 Thu Oct 17 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,938c740f034e7825,start
 X-Google-Attributes: gid10d4db,public
@@ -15424,7 +15424,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 3504594929884209328
+From 3504594929884209328 Thu Oct 17 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,a6904618577a8949,start
 X-Google-Attributes: gid10d4db,public
@@ -15478,7 +15478,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -2509697523810149382
+From -2509697523810149382 Thu Oct 17 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,4c9d11d3fe5c736d,start
 X-Google-Attributes: gid10d4db,public
@@ -15753,7 +15753,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 8963918451876840630
+From 8963918451876840630 Wed Oct  2 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,d94f9653e1ef20a6,start
 X-Google-Attributes: gid10d4db,public
@@ -15825,7 +15825,7 @@ A Brief Introduction to XTide
 COLUMNS
 
 Letters to the Editor
->From the Editor
+>>From the Editor
 Letter from the Publisher
 Stop the Presses 
 New Products
@@ -15909,7 +15909,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 8579457732262113404
+From 8579457732262113404 Wed Oct  2 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,c17ef375e922073c,start
 X-Google-Attributes: gid10d4db,public
@@ -15982,7 +15982,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 5107730780125916482
+From 5107730780125916482 Wed Oct  2 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,c2bd6cd4c81d957d,start
 X-Google-Attributes: gid10d4db,public
@@ -16027,7 +16027,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 752271268265865472
+From 752271268265865472 Fri Oct  4 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,7bf6b7f6f4e812a0,start
 X-Google-Attributes: gid10d4db,public
@@ -16197,7 +16197,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -7638427477317095451
+From -7638427477317095451 Fri Oct  4 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,3cf35b822f87ae33,start
 X-Google-Attributes: gid10d4db,public
@@ -16332,7 +16332,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -7365972579332887364
+From -7365972579332887364 Fri Oct  4 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,7b0836f8097d81c2,start
 X-Google-Attributes: gid10d4db,public
@@ -16382,7 +16382,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 9050048410337973323
+From 9050048410337973323 Fri Oct  4 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,630903a6a604fdd7,start
 X-Google-Attributes: gid10d4db,public
@@ -16559,7 +16559,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 6288740634622563340
+From 6288740634622563340 Fri Oct  4 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,f24a1bd920a13fbd,start
 X-Google-Attributes: gid10d4db,public
@@ -16628,7 +16628,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 8617552621988690835
+From 8617552621988690835 Fri Oct  4 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,3a7b6e2983e39c18,start
 X-Google-Attributes: gid10d4db,public
@@ -16696,7 +16696,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 6512674264799313936
+From 6512674264799313936 Fri Oct  4 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,ed618dc865655b04,start
 X-Google-Attributes: gid10d4db,public
@@ -16871,7 +16871,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -8820247748871065240
+From -8820247748871065240 Fri Oct  4 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,3912d5c7e9faa914,start
 X-Google-Attributes: gid10d4db,public
@@ -16922,7 +16922,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -5130568087394601722
+From -5130568087394601722 Fri Oct  4 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,5e117d8b19cde0e0,start
 X-Google-Attributes: gid10d4db,public
@@ -18968,7 +18968,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 3570067403555119207
+From 3570067403555119207 Fri Oct  4 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,1cc69a59a5df6c64,start
 X-Google-Attributes: gid10d4db,public
@@ -19348,7 +19348,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -4646846390051785399
+From -4646846390051785399 Fri Oct  4 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,107395a4e807ee29,start
 X-Google-Attributes: gid10d4db,public
@@ -19405,7 +19405,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -3212158246963325574
+From -3212158246963325574 Fri Oct  4 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,c405587ccd54b1e6,start
 X-Google-Attributes: gid10d4db,public
@@ -19465,7 +19465,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -8343236116119140123
+From -8343236116119140123 Fri Oct  4 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,81aee03d4b07a92,start
 X-Google-Attributes: gid10d4db,public
@@ -19528,7 +19528,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -7139772483691292749
+From -7139772483691292749 Fri Oct  4 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,2ea484014f558b30,start
 X-Google-Attributes: gid10d4db,public
@@ -19600,7 +19600,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -1823636603669559690
+From -1823636603669559690 Fri Oct  4 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,269020b1b8ccf5ba,start
 X-Google-Attributes: gid10d4db,public
@@ -19663,7 +19663,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 174741753524406075
+From 174741753524406075 Fri Oct  4 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,910d599982117431,start
 X-Google-Attributes: gid10d4db,public
@@ -19751,7 +19751,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -7220668920006832563
+From -7220668920006832563 Fri Oct  4 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,61f539229873634e,start
 X-Google-Attributes: gid10d4db,public
@@ -19824,7 +19824,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 8420434613843597406
+From 8420434613843597406 Fri Oct  4 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,8eca088cab1ea9cc,start
 X-Google-Attributes: gid10d4db,public
@@ -19935,7 +19935,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 8503812140812590335
+From 8503812140812590335 Fri Oct  4 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,86d2d8f4a4ca91,start
 X-Google-Attributes: gid10d4db,public
@@ -20042,7 +20042,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -1429355201137170376
+From -1429355201137170376 Mon Oct  7 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,da68e18a8893767c,start
 X-Google-Attributes: gid10d4db,public
@@ -20159,7 +20159,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 4734004450919357213
+From 4734004450919357213 Mon Oct  7 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,f0916784013ee0b9,start
 X-Google-Attributes: gid10d4db,public
@@ -20213,7 +20213,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 4593215169460548418
+From 4593215169460548418 Mon Oct  7 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,a2f4d443f45552a9,start
 X-Google-Attributes: gid10d4db,public
@@ -20317,7 +20317,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -7342369821093939028
+From -7342369821093939028 Mon Oct  7 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,de90a777cff36126,start
 X-Google-Attributes: gid10d4db,public
@@ -20415,7 +20415,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -5764995829723056718
+From -5764995829723056718 Mon Oct  7 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,80321398e5dbfd61,start
 X-Google-Attributes: gid10d4db,public
@@ -20573,7 +20573,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -4482236981538305610
+From -4482236981538305610 Mon Oct  7 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,8d36a5fe0fa682c0,start
 X-Google-Attributes: gid10d4db,public
@@ -20683,7 +20683,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -1271524362252810045
+From -1271524362252810045 Mon Oct  7 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,7a1642908b031555,start
 X-Google-Attributes: gid10d4db,public
@@ -20772,7 +20772,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -6024605382751664934
+From -6024605382751664934 Mon Oct  7 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,43432ad07159f1df,start
 X-Google-Attributes: gid10d4db,public
@@ -20913,7 +20913,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 7976038413302117446
+From 7976038413302117446 Mon Oct  7 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,b51826ef28fd48e6,start
 X-Google-Attributes: gid10d4db,public
@@ -21013,7 +21013,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 5031712383879269273
+From 5031712383879269273 Mon Oct  7 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,9b72825d2553d86a,start
 X-Google-Attributes: gid10d4db,public
@@ -21129,7 +21129,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 6648186502822760460
+From 6648186502822760460 Mon Oct  7 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,7627b45db8a100b1,start
 X-Google-Attributes: gid10d4db,public
@@ -21222,7 +21222,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -1050433703006402008
+From -1050433703006402008 Mon Oct  7 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,b5fe33c22cc3f67e,start
 X-Google-Attributes: gid10d4db,public
@@ -21339,7 +21339,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 3095090778971685064
+From 3095090778971685064 Mon Oct  7 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,5c5165201ef4b060,start
 X-Google-Attributes: gid10d4db,public
@@ -21411,7 +21411,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 3898429359442727835
+From 3898429359442727835 Tue Oct  8 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,2f9625f9056e82af,start
 X-Google-Attributes: gid10d4db,public
@@ -21574,7 +21574,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 7576575909379485615
+From 7576575909379485615 Tue Oct  8 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,fe6552fbca21ab23,start
 X-Google-Attributes: gid10d4db,public
@@ -21672,7 +21672,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -1645686652215918916
+From -1645686652215918916 Tue Oct  8 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,d9052fc6c6dcf0bd,start
 X-Google-Attributes: gid10d4db,public
@@ -21749,7 +21749,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -7208223934215654884
+From -7208223934215654884 Tue Oct  8 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,8c6c99ff72794b7d,start
 X-Google-Attributes: gid10d4db,public
@@ -21821,7 +21821,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 4586841818741568744
+From 4586841818741568744 Tue Oct  8 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,e699a488409f9f63,start
 X-Google-Attributes: gid10d4db,public
@@ -22058,7 +22058,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -446656606533206860
+From -446656606533206860 Tue Oct  8 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,fd906446e510912c,start
 X-Google-Attributes: gid10d4db,public
@@ -22194,7 +22194,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -2160767970193313235
+From -2160767970193313235 Tue Oct  8 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,f24d659a8598c87c,start
 X-Google-Attributes: gid10d4db,public
@@ -22272,7 +22272,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 7722174716210744222
+From 7722174716210744222 Tue Oct  8 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,db50c6635b27d48f,start
 X-Google-Attributes: gid10d4db,public
@@ -22320,7 +22320,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -7216377910849492830
+From -7216377910849492830 Tue Oct  8 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 10d4db,740cbc9ea1af3a46,start
 X-Google-Attributes: gid10d4db,public
@@ -22383,7 +22383,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 1681880670183958978
+From 1681880670183958978 Tue Oct  8 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,b844ad36812eab5c,start
 X-Google-Attributes: gid10d4db,public
@@ -22466,7 +22466,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 3111421154170605465
+From 3111421154170605465 Tue Oct  8 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,a8d1c2396bd17018,start
 X-Google-Attributes: gid10d4db,public
@@ -22523,7 +22523,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -8031554917680324371
+From -8031554917680324371 Tue Oct  8 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,d7ce8b2c69b2ec15,start
 X-Google-Attributes: gid10d4db,public
@@ -22590,7 +22590,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 5399479980208240427
+From 5399479980208240427 Tue Oct  8 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,746c0670df18b59e,start
 X-Google-Attributes: gid10d4db,public
@@ -22673,7 +22673,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 7023681242950727350
+From 7023681242950727350 Tue Oct  8 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,6688bd6dc6994d06,start
 X-Google-Attributes: gid10d4db,public
@@ -22757,7 +22757,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -5777347941555002696
+From -5777347941555002696 Wed Oct  9 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,7f7458a6b8cface7,start
 X-Google-Attributes: gid10d4db,public
@@ -22939,7 +22939,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -4775197161041144852
+From -4775197161041144852 Tue Oct  1 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,68c855ccc784e74a,start
 X-Google-Attributes: gid10d4db,public
@@ -23011,7 +23011,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 6320301547766815080
+From 6320301547766815080 Tue Oct  1 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,325660f3377f3ab1,start
 X-Google-Attributes: gid10d4db,public
@@ -23070,7 +23070,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 8636679495227791456
+From 8636679495227791456 Tue Oct  1 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,ac8f9cb456b3f0e9,start
 X-Google-Attributes: gid10d4db,public
@@ -23186,7 +23186,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -219071619445786259
+From -219071619445786259 Tue Oct  1 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,75f7a8972794f5d,start
 X-Google-Attributes: gid10d4db,public
@@ -23231,7 +23231,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 7043027049925264669
+From 7043027049925264669 Tue Oct  1 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,f244e53851f0497,start
 X-Google-Attributes: gid10d4db,public
@@ -23301,7 +23301,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -6359863900424718693
+From -6359863900424718693 Tue Oct  1 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,a495acf9b15d2cde,start
 X-Google-Attributes: gid10d4db,public
@@ -23408,7 +23408,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 7818206155626522215
+From 7818206155626522215 Tue Oct  1 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,f285095e2649fa2c,start
 X-Google-Attributes: gid10d4db,public
@@ -23487,7 +23487,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 8916699019589771653
+From 8916699019589771653 Tue Oct  1 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,1bb35dbbc9a6eac,start
 X-Google-Attributes: gid10d4db,public
@@ -23542,7 +23542,7 @@ List of nice features:
 Where to find it:
 =================
 
->From my webpage:
+>>From my webpage:
   http://www.cd.chalmers.se/~hch/filerunner.html (screenshots here as well)
 or
   ftp://sunsite.unc.edu/pub/Linux/Incoming/FileRunner_2.0.tar.gz
@@ -23607,7 +23607,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 2786499042991861299
+From 2786499042991861299 Tue Oct  1 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,fe892708967e5d36,start
 X-Google-Attributes: gid10d4db,public
@@ -23671,7 +23671,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -5436380513600794484
+From -5436380513600794484 Tue Oct  1 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,9a699f83bdcad590,start
 X-Google-Attributes: gid10d4db,public
@@ -23738,7 +23738,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -5285879827495932047
+From -5285879827495932047 Tue Oct  1 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,1c2b3eb37e4a1758,start
 X-Google-Attributes: gid10d4db,public
@@ -23828,7 +23828,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 5636603057930774144
+From 5636603057930774144 Tue Oct  1 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,4d27d71438b4db7a,start
 X-Google-Attributes: gid10d4db,public
@@ -23881,7 +23881,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -7185368131136427750
+From -7185368131136427750 Tue Oct  1 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,2228111280e73dd3,start
 X-Google-Attributes: gid10d4db,public
@@ -24042,7 +24042,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 1312274225086346372
+From 1312274225086346372 Tue Oct  1 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,cd4b0180d149df95,start
 X-Google-Attributes: gid10d4db,public
@@ -24115,7 +24115,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 2954917178115858088
+From 2954917178115858088 Tue Oct  1 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,c43dc695b3236f81,start
 X-Google-Attributes: gid10d4db,public
@@ -24206,7 +24206,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 4930138673079785979
+From 4930138673079785979 Tue Oct  1 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,2abcbdb84cce04c8,start
 X-Google-Attributes: gid10d4db,public
@@ -24293,7 +24293,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 3440680958346744161
+From 3440680958346744161 Tue Oct  1 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,8398fa2ccb7b51b9,start
 X-Google-Attributes: gid10d4db,public
@@ -24409,7 +24409,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 4426317534732392070
+From 4426317534732392070 Tue Oct  1 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,88110fb4b352cf14,start
 X-Google-Attributes: gid10d4db,public
@@ -24468,7 +24468,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 7658388250051607290
+From 7658388250051607290 Tue Oct  1 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,776e56ae3743a46d,start
 X-Google-Attributes: gid10d4db,public
@@ -24530,7 +24530,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -7699093762187376147
+From -7699093762187376147 Tue Oct  1 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,b7bde97f9f0557f4,start
 X-Google-Attributes: gid10d4db,public
@@ -24617,7 +24617,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 4385207075333003470
+From 4385207075333003470 Wed Oct  2 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,75047f3f0040c398,start
 X-Google-Attributes: gid10d4db,public
@@ -24663,7 +24663,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -7815077129166348387
+From -7815077129166348387 Wed Oct  2 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,80e58de36812e012,start
 X-Google-Attributes: gid10d4db,public
@@ -24713,7 +24713,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 616528364491601352
+From 616528364491601352 Wed Oct  2 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,5c3781144408ca71,start
 X-Google-Attributes: gid10d4db,public
@@ -24762,7 +24762,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -6112259501794612714
+From -6112259501794612714 Wed Oct  2 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,10c6d84a31c03ec4,start
 X-Google-Attributes: gid10d4db,public
@@ -24815,7 +24815,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 4702516469702637040
+From 4702516469702637040 Wed Oct  2 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,2d0849b83bb91bdd,start
 X-Google-Attributes: gid10d4db,public
@@ -24872,7 +24872,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -4435123537518280458
+From -4435123537518280458 Wed Oct  2 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,e8594fe8d136a09f,start
 X-Google-Attributes: gid10d4db,public
@@ -24938,7 +24938,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -4754438277145140531
+From -4754438277145140531 Wed Oct  2 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,3d50ef850d247b1d,start
 X-Google-Attributes: gid10d4db,public
@@ -25037,7 +25037,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 3960430700212675992
+From 3960430700212675992 Wed Oct  2 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,5ff7884562e8c84e,start
 X-Google-Attributes: gid10d4db,public
@@ -25143,7 +25143,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -1367088640762993690
+From -1367088640762993690 Wed Oct  2 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,9d804b6be8ffea23,start
 X-Google-Attributes: gid10d4db,public
@@ -25203,7 +25203,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -6999345828099751928
+From -6999345828099751928 Wed Oct  2 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,e82b7f69fc55c0e2,start
 X-Google-Attributes: gid10d4db,public
@@ -25274,7 +25274,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -4086537782404865027
+From -4086537782404865027 Wed Oct  2 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,ffa2445911832f68,start
 X-Google-Attributes: gid10d4db,public
@@ -25346,7 +25346,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 5409787442043636796
+From 5409787442043636796 Wed Oct  2 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,14d2ba84f99d3c24,start
 X-Google-Attributes: gid10d4db,public
@@ -25421,7 +25421,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From 8815298050076097468
+From 8815298050076097468 Wed Oct  2 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,9bb9bc7a584db68,start
 X-Google-Attributes: gid10d4db,public
@@ -25598,7 +25598,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -3815412996392699852
+From -3815412996392699852 Wed Oct  2 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,cb845516a86ffd18,start
 X-Google-Attributes: gid10d4db,public
@@ -25686,7 +25686,7 @@ This group is archived at http://www.iki.fi/liw/linux/cola.html
 
 
 
-From -8100779008816312845
+From -8100779008816312845 Wed Oct  2 00:00:00 1996
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,e771f6adcb52b1e5,start
 X-Google-Attributes: gid10d4db,public

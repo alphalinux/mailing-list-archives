@@ -1,4 +1,4 @@
-From 3124459643548978793
+From 3124459643548978793 Tue May 19 00:00:00 1998
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,b3528e4a57a58c60,start
 X-Google-Attributes: gid1103af,public
@@ -1029,7 +1029,7 @@ boot = /dev/hda2
 
 
 
-From -3842095444813316415
+From -3842095444813316415 Tue May 19 00:00:00 1998
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,4c9efbf0fcdb7981,start
 X-Google-Attributes: gid1103af,public
@@ -2062,7 +2062,7 @@ $ cat the_file >/dev/lp1
 
 
 
-From 2604227983999148304
+From 2604227983999148304 Tue May 19 00:00:00 1998
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,7003e8b646a66c41,start
 X-Google-Attributes: gid1103af,public

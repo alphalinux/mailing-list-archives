@@ -1,4 +1,4 @@
-From -5989583181824461719
+From -5989583181824461719 Sun Oct  4 00:00:00 1998
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,62eb45d03c5af71f,start
 X-Google-Attributes: gid1103af,public
@@ -538,7 +538,7 @@ kiesling@ix.netcom.com
 
 
 
-From 8474827419051019525
+From 8474827419051019525 Sun Oct  4 00:00:00 1998
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,e18163812330c620,start
 X-Google-Attributes: gid1103af,public
@@ -1078,7 +1078,7 @@ kiesling@ix.netcom.com
 
 
 
-From 4124444201580375282
+From 4124444201580375282 Sun Oct  4 00:00:00 1998
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,a0d611bee712ee56,start
 X-Google-Attributes: gid1103af,public
@@ -1620,7 +1620,7 @@ kiesling@ix.netcom.com
 
 
 
-From -8954962050352695639
+From -8954962050352695639 Sun Oct  4 00:00:00 1998
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,acef9811e34442e1,start
 X-Google-Attributes: gid1103af,public
@@ -1956,7 +1956,7 @@ something like that. Get a recent version.
 
 6.15 How do I get LILO to boot the vmlinux file?
 
-From kernel versions 1.1.80 on, the compressed kernel image, which is
+>From kernel versions 1.1.80 on, the compressed kernel image, which is
 what LILO needs to find, is in arch/i386/boot/zImage. The vmlinux file
 in the root directory is the uncompressed kernel, and you shouldn't
 try to boot it.
@@ -2160,7 +2160,7 @@ kiesling@ix.netcom.com
 
 
 
-From 723609338233589215
+From 723609338233589215 Sun Oct  4 00:00:00 1998
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,79369a23744e11d3,start
 X-Google-Attributes: gid1103af,public
@@ -2700,7 +2700,7 @@ kiesling@ix.netcom.com
 
 
 
-From 2689888712731662404
+From 2689888712731662404 Sun Oct  4 00:00:00 1998
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,722126591bfe934b,start
 X-Google-Attributes: gid1103af,public

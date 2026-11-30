@@ -1,4 +1,4 @@
-From 1663439671218695318
+From 1663439671218695318 Tue Jul 20 07:30:36 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,789603fd8c60b1d7,start
 X-Google-Attributes: gidfee84,public
@@ -31,7 +31,7 @@ but still can't get the xterminal to boot off the host.
 Thanks very much.  My apologies if this is a FAQ.
 
 
-From 4866504392365590082
+From 4866504392365590082 Tue Jul 20 11:23:41 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,f1d86bfa0a270c9b
 X-Google-Attributes: gidfee84,public
@@ -80,7 +80,7 @@ Andrew.
 BTW: If people are interested, I can post sample code using table().
 
 
-From 7835339132359605036
+From 7835339132359605036 Tue Jul 20 11:26:17 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,b9cce9c914194bfd
 X-Google-Attributes: gidfee84,public
@@ -121,7 +121,7 @@ old BSD system for short passwords - just type the same thing in three
  */
 
 
-From -7478499293126041442
+From -7478499293126041442 Tue Jul 20 14:25:19 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,f1d86bfa0a270c9b
 X-Google-Attributes: gidfee84,public
@@ -163,7 +163,7 @@ OSF Release Notes section 4.6 describes the process in detail.
 				hal@osf.org  (617) 621-8809
 
 
-From -3791643689419263889
+From -3791643689419263889 Tue Jul 20 17:43:04 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,c5e57aab55ad8e08,start
 X-Google-Attributes: gidfee84,public
@@ -217,7 +217,7 @@ mv: symlink and s2 are identical (not moved)
 **** Wrong again ****  "mv" must still be using "stat" instead of "lstat".
 
 
-From 8450399912815380712
+From 8450399912815380712 Tue Jul 20 21:49:47 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f4424,fff6ea5146a6874d,start
 X-Google-Attributes: gidf4424,public
@@ -275,7 +275,7 @@ Computing Services,   Concordia University,   Montreal QC,   Canada H3G 1M8
 (Administrator for Concordia University mail relay, news transfer, and DNS) 
 
 
-From 5422004029426899083
+From 5422004029426899083 Wed Jul 21 04:47:05 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10e254,80a0636872aad0af,start
 X-Google-Attributes: gid10e254,public
@@ -313,7 +313,7 @@ Thanks.
 
 
 
-From 5046207299875375514
+From 5046207299875375514 Wed Jul 21 13:18:06 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,80a0636872aad0af
 X-Google-Attributes: gidfee84,public
@@ -364,7 +364,7 @@ It is also necessary to add an (int) to tm->tm_gmtoff in lib/gettime.c
 
 
 
-From -1791305606983505341
+From -1791305606983505341 Wed Jul 21 16:58:36 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,5d2a9af1743fddbe,start
 X-Google-Attributes: gidfee84,public
@@ -415,7 +415,7 @@ Country: Spain.
     
 
 
-From -8128130578568983944
+From -8128130578568983944 Wed Jul 21 18:36:10 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,1f96a00bb1c18383,start
 X-Google-Attributes: gidfee84,public
@@ -457,7 +457,7 @@ OSF/1 :-)
 ________________________________
 
 
-From 8813201734320015247
+From 8813201734320015247 Wed Jul 21 21:06:09 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,5e0d5b9e6a726c20,start
 X-Google-Attributes: gidfee84,public
@@ -502,7 +502,7 @@ Anything you read here is my opinion and in no way represents the Univ. of Cal.
 Jon Forrest WB6EDM	 forrest@cs.berkeley.edu	 510-643-6764
 
 
-From -96937246391252286
+From -96937246391252286 Wed Jul 21 21:57:42 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10e254,80a0636872aad0af
 X-Google-Attributes: gid10e254,public
@@ -537,7 +537,7 @@ had a <sizes.h> or such that defined "int16", "int32" and such it would
 be easier to write more portable code.
 
 
-From -1153465260943366905
+From -1153465260943366905 Wed Jul 21 23:26:23 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f4424,fff6ea5146a6874d
 X-Google-Attributes: gidf4424,public
@@ -615,7 +615,7 @@ Computing Services,   Concordia University,   Montreal QC,   Canada H3G 1M8
 (Administrator for Concordia University mail relay, news transfer, and DNS) 
 
 
-From -3840877275690784108
+From -3840877275690784108 Thu Jul 22 01:48:01 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,80a0636872aad0af
 X-Google-Attributes: gidfee84,public
@@ -658,7 +658,7 @@ everyone else's job harder.
 	/r$
 
 
-From 7598068661909354274
+From 7598068661909354274 Thu Jul 22 03:45:25 1993
 X-Google-Language: Unknown,Unknown
 X-Google-Thread: fee84,e0ddee163e7f6226,start
 X-Google-Attributes: gidfee84,public
@@ -675,7 +675,7 @@ Lines: 7
 
 
 
-From -1503750094896222614
+From -1503750094896222614 Wed Jul 21 19:59:08 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,10625971af478785
 X-Google-Attributes: gidf678f,public
@@ -709,7 +709,7 @@ Wayne Scott
 
 
 
-From 819185337526425990
+From 819185337526425990 Thu Jul 22 14:13:13 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,77717d39e329cde3,start
 X-Google-Attributes: gidfee84,public
@@ -767,7 +767,7 @@ Thanks in advance to help me.
 Dominique Marant  -  marant@citilille.fr
 
 
-From 5529306826007853571
+From 5529306826007853571 Thu Jul 22 14:53:00 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,2c119207de72207c,start
 X-Google-Attributes: gidfee84,public
@@ -796,7 +796,7 @@ Heard rumors that HP won't release OSF/1, is this true?
          S T R           CH-8055 Zuerich    |        s=Vannes g=Thomas
 
 
-From 2048571712712575543
+From 2048571712712575543 Thu Jul 22 15:51:13 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,77717d39e329cde3
 X-Google-Attributes: gidfee84,public
@@ -836,7 +836,7 @@ danj@welchgate.welch.jhu.edu
 
 
 
-From 3291566018888657917
+From 3291566018888657917 Thu Jul 22 18:29:52 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,2c119207de72207c
 X-Google-Attributes: gidfee84,public
@@ -868,7 +868,7 @@ In article <1993Jul22.145300.13003@srzts100.alcatel.ch>,
 	Well, on *digital* platforms, the 7000 has it as well as MIPS.
 
 
-From -879447762601117392
+From -879447762601117392 Thu Jul 22 13:01:43 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,5d2a9af1743fddbe
 X-Google-Attributes: gidfee84,public
@@ -915,7 +915,7 @@ Simon.
   38610 Gieres, France				       uunet!osf.org!sp
 
 
-From -7797986702180709073
+From -7797986702180709073 Fri Jul 23 00:49:43 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,90db583464a16052,start
 X-Google-Attributes: gidfee84,public
@@ -945,7 +945,7 @@ Lines: 11
 
 
 
-From -2283727308636292529
+From -2283727308636292529 Thu Jul 22 18:37:56 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fb0d8,6ae580799149dc02,start
 X-Google-Attributes: gidfb0d8,public
@@ -1008,7 +1008,7 @@ attendee list to enter the building (This is the Security User Group after
 all!)
 
 
-From -62718895348436045
+From -62718895348436045 Fri Jul 23 14:59:01 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,90db583464a16052
 X-Google-Attributes: gidfee84,public
@@ -1055,7 +1055,7 @@ cceravi@solomon.technet.sg (Ravi Chandra) writes:
 	Finland
 
 
-From -3488073302445025841
+From -3488073302445025841 Sat Jul 24 02:22:29 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10e254,80a0636872aad0af
 X-Google-Attributes: gid10e254,public
@@ -1097,7 +1097,7 @@ Tom Limoncelli -- tal@warren.mentorg.com (work) -- tal@plts.org (play)
 they have new email.  I run '/bin/true'".   | speak for Mentor Graphics.
 
 
-From 3902106728468813388
+From 3902106728468813388 Sat Jul 24 12:16:52 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f57db,8a5deba25babf30b
 X-Google-Attributes: gidf57db,public
@@ -1150,7 +1150,7 @@ Rob
 | rob@hacktic.nl -- Email me for UNIX advice    |          Explain.     =" `g'
 
 
-From -8835296215664933765
+From -8835296215664933765 Sat Jul 24 17:20:33 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,bf98da65c7d90c8a
 X-Google-Attributes: gidfee84,public
@@ -1269,7 +1269,7 @@ sjc@cs.purdue.edu                 Steve Chapin                 ...!purdue!sjc
                      Beef:  Real food for a dead planet.
 
 
-From 8466982397431205886
+From 8466982397431205886 Sun Jul 25 09:21:16 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 114b0c,bf98da65c7d90c8a
 X-Google-Attributes: gid114b0c,public
@@ -1318,7 +1318,7 @@ University of Jyvaskyla,     Jussi.Eloranta@jyu.fi !    death.
 Finland                      [130.234.0.1]         !  -- Jim Morrison
 
 
-From -1577270266578154727
+From -1577270266578154727 Sun Jul 25 22:08:46 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f8c9b,5531b16d7574c73c,start
 X-Google-Attributes: gidf8c9b,public
@@ -1351,7 +1351,7 @@ for the help.
 ****************************************************************************
 
 
-From 3609833493222270741
+From 3609833493222270741 Mon Jul 26 02:26:32 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f8c9b,5531b16d7574c73c
 X-Google-Attributes: gidf8c9b,public
@@ -1403,7 +1403,7 @@ Intelligent Systems Cluster, Room 244 IACC Building
 North Dakota State University, Fargo, ND USA 51805     (701) 237-8282
 
 
-From -6689582624304972577
+From -6689582624304972577 Mon Jul 26 01:39:32 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,92ab0a490240648f,start
 X-Google-Attributes: gidf678f,public
@@ -1462,7 +1462,7 @@ frank brock
 
 
 
-From 1019566211518913125
+From 1019566211518913125 Mon Jul 26 11:27:58 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,fe2c5b19717f257b
 X-Google-Attributes: gidfee84,public
@@ -1532,7 +1532,7 @@ bruhn@wu-wien.ac.at     | Phone: +43 1 3303636 x25 fax: x10
 ------------------------> Code fast, execute young, and leave a pretty core!
 
 
-From -8736101093752837485
+From -8736101093752837485 Mon Jul 26 10:30:10 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,1f252d24f5faa723,start
 X-Google-Attributes: gidfee84,public
@@ -1579,7 +1579,7 @@ Systems Engineer  Box 200             Fax:    +46 8 301739
 -------------------------------------------------------------------
 
 
-From 514419651591290420
+From 514419651591290420 Mon Jul 26 12:49:20 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f8c9b,5531b16d7574c73c
 X-Google-Attributes: gidf8c9b,public
@@ -1625,7 +1625,7 @@ MIT Lincoln Laboratory                  | gravity, or does the earth just
 Lexington, MA  02173-9108
 
 
-From 2278865746225114282
+From 2278865746225114282 Mon Jul 26 13:23:34 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f8c9b,5531b16d7574c73c
 X-Google-Attributes: gidf8c9b,public
@@ -1710,7 +1710,7 @@ exit 0
 C++ -> C   ::  cancer -> lung
 
 
-From -5567872013186458704
+From -5567872013186458704 Mon Jul 26 14:03:20 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1164f8,bf98da65c7d90c8a
 X-Google-Attributes: gid1164f8,public
@@ -1763,7 +1763,7 @@ Jeff Sue
  - All opinions are mine -       (and you can't have any, nya nya nya)
 
 
-From 7429428331069552742
+From 7429428331069552742 Mon Jul 26 15:15:38 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f8c9b,5531b16d7574c73c
 X-Google-Attributes: gidf8c9b,public
@@ -1816,7 +1816,7 @@ In real life:	Maarten Carels
 email:		maarten@fwi.uva.nl
 
 
-From -8987319550624525351
+From -8987319550624525351 Mon Jul 26 15:30:35 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,77df08d51d5be78,start
 X-Google-Attributes: gidfee84,public
@@ -1843,7 +1843,7 @@ Lines: 11
 						gerry@cs.tcd.ie
 
 
-From -1960432322720720707
+From -1960432322720720707 Mon Jul 26 15:49:57 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f8c9b,5531b16d7574c73c
 X-Google-Attributes: gidf8c9b,public
@@ -1886,7 +1886,7 @@ Marc Sybertz.
 All opinions are mine, not DIGITAL's
 
 
-From 627486876833433725
+From 627486876833433725 Mon Jul 26 18:59:36 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,bf98da65c7d90c8a
 X-Google-Attributes: gidfee84,public
@@ -1927,7 +1927,7 @@ Ottawa, Ontario, Canada  K1S 5B6.         | that he didn't have to worry about
 greg@sce.carleton.ca  ...!cunews!sce!greg | the installed base" -- Enzo Torresi
 
 
-From -4139264326093428131
+From -4139264326093428131 Mon Jul 26 19:23:58 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10b612,b5ff9ff672dd6162,start
 X-Google-Attributes: gid10b612,public
@@ -1958,7 +1958,7 @@ US Mail = Psychology Department, Indiana University, Bloomington, IN 47405
 Internet = wcwang@cs.indiana.edu
 
 
-From -7626013152450753640
+From -7626013152450753640 Mon Jul 26 19:33:04 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1164f8,bf98da65c7d90c8a
 X-Google-Attributes: gid1164f8,public
@@ -1998,7 +1998,7 @@ University of Jyvaskyla,     Jussi.Eloranta@jyu.fi !    death.
 Finland                      [130.234.0.1]         !  -- Jim Morrison
 
 
-From 2848861945608984785
+From 2848861945608984785 Mon Jul 26 22:17:05 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,bf98da65c7d90c8a
 X-Google-Attributes: gidfee84,public
@@ -2101,7 +2101,7 @@ DDD:    415-390-3090	FAX: 415-967-8496
 USPS:   Silicon Graphics 7U-005, 2011 N. Shoreline Blvd, Mountain View, CA 94039-7311
 
 
-From 8849139848640666528
+From 8849139848640666528 Mon Jul 26 22:54:17 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f8c9b,5531b16d7574c73c
 X-Google-Attributes: gidf8c9b,public
@@ -2149,7 +2149,7 @@ Richard Todd	rmtodd@mailhost.ecn.uoknor.edu  rmtodd@chinet.chi.il.us
 "...the phrase 'Open Systems' makes me think of sucking chest wounds."-P.daSilva
 
 
-From 1356831995145955210
+From 1356831995145955210 Mon Jul 26 22:25:02 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,8a698c15b3304e61,start
 X-Google-Attributes: gidfee84,public
@@ -2197,7 +2197,7 @@ XSessionManager file)?
 
 
 
-From 9039117614825168468
+From 9039117614825168468 Tue Jul 27 14:54:43 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,69a094a063040daf,start
 X-Google-Attributes: gidfee84,public
@@ -2250,7 +2250,7 @@ Wilfred Mollenvanger
 <wilfred@cti.wnc.nedlloyd.nl>
 
 
-From 4384675462508246510
+From 4384675462508246510 Tue Jul 27 14:27:28 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f8c9b,5531b16d7574c73c
 X-Google-Attributes: gidf8c9b,public
@@ -2291,7 +2291,7 @@ Les Mikesell
   les@chinet.com
 
 
-From -2141504022437099528
+From -2141504022437099528 Tue Jul 27 14:51:21 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f8c9b,5531b16d7574c73c
 X-Google-Attributes: gidf8c9b,public
@@ -2339,7 +2339,7 @@ Les Mikesell
   les@chinet.com
 
 
-From 24219962016504362
+From 24219962016504362 Tue Jul 27 11:48:46 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 102b9a,f81fb0ca07ed8a31
 X-Google-Attributes: gid102b9a,public
@@ -2373,7 +2373,7 @@ Defence Research Agency, UK
 
 
 
-From 5415381244024109601
+From 5415381244024109601 Tue Jul 27 23:53:06 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,2c119207de72207c
 X-Google-Attributes: gidfee84,public
@@ -2404,7 +2404,7 @@ Tempe, Arizona  85284  USA               |
 
 
 
-From -4910852701778551802
+From -4910852701778551802 Wed Jul 28 01:10:02 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,6a3b7144d338ba35,start
 X-Google-Attributes: gidfee84,public
@@ -2441,7 +2441,7 @@ AT&T:414-229-5133 USmail:Box 413 EMS380,Milwaukee,WI 53201  HAM: N9REJ
 
 
 
-From -8202148424308904473
+From -8202148424308904473 Wed Jul 28 01:55:55 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f57db,8a5deba25babf30b
 X-Google-Attributes: gidf57db,public
@@ -2482,7 +2482,7 @@ David Willmore  | "Ever noticed how much they look like orchids? Lovely!" |
 ---------------------------------------------------------------------------
 
 
-From -8528040980155998693
+From -8528040980155998693 Wed Jul 28 16:07:15 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1164f8,b5ff9ff672dd6162
 X-Google-Attributes: gid1164f8,public
@@ -2559,7 +2559,7 @@ Greenbelt MD 20771 USA / gurman@uvsp.gsfc.nasa.gov
 | Therefore, any opinions expressed herein are somebody else's.              |
 
 
-From -6028405283574704287
+From -6028405283574704287 Wed Jul 28 16:23:18 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,f04623a9f0f8f295,start
 X-Google-Attributes: gidfee84,public
@@ -2586,7 +2586,7 @@ YOUR bus ALWAYS ARRIVES LATER :(
 e-mail: cinek@galaxy.uci.agh.edu.pl
 
 
-From -4104973783534028420
+From -4104973783534028420 Wed Jul 28 16:16:30 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f57db,8a5deba25babf30b
 X-Google-Attributes: gidf57db,public
@@ -2657,7 +2657,7 @@ Standard disclaimer applies....
 
 
 
-From -7469840839743384837
+From -7469840839743384837 Wed Jul 28 19:41:26 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f8c9b,5531b16d7574c73c
 X-Google-Attributes: gidf8c9b,public
@@ -2705,7 +2705,7 @@ David Willmore  | "Ever noticed how much they look like orchids? Lovely!" |
 ---------------------------------------------------------------------------
 
 
-From -4396766472800808312
+From -4396766472800808312 Tue Jul  6 16:03:32 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,b749dba90dd5f84f,start
 X-Google-Attributes: gidfee84,public
@@ -2736,7 +2736,7 @@ System Support			713-798-5081
 Baylor College of Med.
 
 
-From 2106619822053730103
+From 2106619822053730103 Tue Jul  6 18:43:51 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,ce03726145caa2cd,start
 X-Google-Attributes: gidfee84,public
@@ -2780,7 +2780,7 @@ Kay
 pkn@bcm.tmc.edu
 
 
-From -469682193458282943
+From -469682193458282943 Fri Jul  9 15:37:59 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,ce03726145caa2cd
 X-Google-Attributes: gidfee84,public
@@ -2838,7 +2838,7 @@ Penn State Department of Mathematical Sciences
 University Park, PA 16801
 
 
-From -4920931121899121919
+From -4920931121899121919 Sat Jul 10 05:58:00 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,83f05dc123bd1452,start
 X-Google-Attributes: gidfee84,public
@@ -2866,7 +2866,7 @@ The University of Texas at Austin
 
 
 
-From -664086787985511626
+From -664086787985511626 Sat Jul 10 14:43:15 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,83f05dc123bd1452
 X-Google-Attributes: gidfee84,public
@@ -2891,7 +2891,7 @@ CMU
 
 
 
-From 3487612647143996584
+From 3487612647143996584 Sat Jul 10 08:09:30 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,bef1953c88e11e,start
 X-Google-Attributes: gidfee84,public
@@ -2977,7 +2977,7 @@ University of New England, Armidale, NSW 2351, Australia.
 Internet: norm@godel.une.edu.au, phone: +61 67 732412, fax: +61 67 733312
 
 
-From -3942982781377332137
+From -3942982781377332137 Mon Jul 12 06:48:53 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,8e4e155f3d2dcd05,start
 X-Google-Attributes: gidfee84,public
@@ -3084,7 +3084,7 @@ main()
 }
 
 
-From 2773713936586717036
+From 2773713936586717036 Mon Jul 12 09:07:30 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,e618156c0d218864,start
 X-Google-Attributes: gidfee84,public
@@ -3118,7 +3118,7 @@ Thankx in advance for your time and help,
 
 
 
-From -5947235599981859262
+From -5947235599981859262 Mon Jul 12 12:40:08 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,bef1953c88e11e
 X-Google-Attributes: gidfee84,public
@@ -3206,7 +3206,7 @@ London SW7 2BZ, UK
 -------------------------------------------------------------------------
 
 
-From 5998495939067480639
+From 5998495939067480639 Mon Jul 12 19:38:54 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,2b3fb91adbe99ae3,start
 X-Google-Attributes: gidfee84,public
@@ -3233,7 +3233,7 @@ What is ``bsd mode?''
 Chris
 
 
-From 6378294874019199575
+From 6378294874019199575 Mon Jul 12 19:48:33 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,701cc1afe1995c75,start
 X-Google-Attributes: gidf678f,public
@@ -3267,7 +3267,7 @@ Thanks.
 
 
 
-From 4636213797232320348
+From 4636213797232320348 Tue Jul 13 01:18:40 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,bef1953c88e11e
 X-Google-Attributes: gidfee84,public
@@ -3347,7 +3347,7 @@ University of New England, Armidale, NSW 2351, Australia.
 Internet: norm@godel.une.edu.au, phone: +61 67 732412, fax: +61 67 733312
 
 
-From 2209482958767718140
+From 2209482958767718140 Tue Jul 13 02:22:28 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,bef1953c88e11e
 X-Google-Attributes: gidfee84,public
@@ -3386,7 +3386,7 @@ University of New England, Armidale, NSW 2351, Australia.
 Internet: norm@godel.une.edu.au, phone: +61 67 732412, fax: +61 67 733312
 
 
-From -4514948287146755685
+From -4514948287146755685 Tue Jul 13 11:38:15 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,bef1953c88e11e
 X-Google-Attributes: gidfee84,public
@@ -3459,7 +3459,7 @@ London SW7 2BZ, UK
 -------------------------------------------------------------------------
 
 
-From -8865422747476755772
+From -8865422747476755772 Wed Jul 14 01:23:48 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,a31de11a9afc343c,start
 X-Google-Attributes: gidfee84,public
@@ -3490,7 +3490,7 @@ a latter date. As far as I can see, 'yellow pages' is no solution since
 
 
 
-From 5409556849242803189
+From 5409556849242803189 Wed Jul 14 01:58:57 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,215113d8a780b60a,start
 X-Google-Attributes: gidfee84,public
@@ -3564,7 +3564,7 @@ Thanks for your time.
  Montana State University,Bozeman MT 59717	osyjm@cs.montana.edu
 
 
-From 7783648111192443980
+From 7783648111192443980 Wed Jul 14 04:48:39 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,215113d8a780b60a
 X-Google-Attributes: gidfee84,public
@@ -3669,7 +3669,7 @@ NeXTMail:  dsiebert@chop.isca.uiowa.edu  |   people waiting in line to abuse
     ICBM:  41d 39m 55s N, 91d 30m 43s W  |   me!"  Bill Murray, Ghostbusters
 
 
-From 4965863186097422854
+From 4965863186097422854 Wed Jul 14 07:21:14 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,215113d8a780b60a
 X-Google-Attributes: gidfee84,public
@@ -3716,7 +3716,7 @@ Digital Equipment Corporation
 neidecker@nestvx.enet.dec.com
 
 
-From -887197557418253566
+From -887197557418253566 Wed Jul 14 15:57:16 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,81a5ff734b7d4059,start
 X-Google-Attributes: gidfee84,public
@@ -3795,7 +3795,7 @@ osf1# exit
 script done on Wed Jul 14 10:21:12 1993
 
 
-From -1120800812246162211
+From -1120800812246162211 Wed Jul 14 20:31:33 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,6ad0bde5cf9317c4,start
 X-Google-Attributes: gidf678f,public
@@ -3830,7 +3830,7 @@ Thanks,
 Wayne Scott
 
 
-From 512753186702286805
+From 512753186702286805 Thu Jul 15 00:34:07 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,36dacc49ae9e8393,start
 X-Google-Attributes: gidfee84,public
@@ -3872,7 +3872,7 @@ Does anybody give me some suggestions? Thanks a lot!!
 Di LUO
 
 
-From -8626650869852598940
+From -8626650869852598940 Thu Jul 15 10:58:15 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,32e8319dc93fb4e,start
 X-Google-Attributes: gidfee84,public
@@ -3901,7 +3901,7 @@ Guenter Kemmerling         kemmerli@zelux0.zel.kfa-juelich.de
                            
 
 
-From 782489613958690670
+From 782489613958690670 Thu Jul 15 15:07:54 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f8c9b,b1a68205a4c56888,start
 X-Google-Attributes: gidf8c9b,public
@@ -3953,7 +3953,7 @@ TRW Inc. S-2470                (213) 812-4679
 One Space Park, S-2470, Redondo Beach, California 90278   USA
 
 
-From -1125946699622042534
+From -1125946699622042534 Thu Jul 15 20:09:48 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,58e4ee8a62cd2290,start
 X-Google-Attributes: gidfee84,public
@@ -3997,7 +3997,7 @@ gps
 swanton@moose.usmcs.maine.edu
 
 
-From 4154964798707880369
+From 4154964798707880369 Thu Jul 15 20:09:44 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,5b976c3d52df3c77,start
 X-Google-Attributes: gidfee84,public
@@ -4042,7 +4042,7 @@ was wondering if this could be related to the shell.
 ________________________________
 
 
-From 4836900243377563349
+From 4836900243377563349 Fri Jul 16 01:04:01 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,92f31bafc1256763,start
 X-Google-Attributes: gidfee84,public
@@ -4073,7 +4073,7 @@ Thanks,
 Dirk Grunwald                          Asst. Prof, Univ. of Colorado at Boulder
 
 
-From 4151175159663379914
+From 4151175159663379914 Fri Jul 16 01:11:30 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,fb7d30cdbe7debec,start
 X-Google-Attributes: gidf678f,public
@@ -4099,7 +4099,7 @@ Lines: 2
 (sorry about the multiple post, we have a cheesy news server)
 
 
-From -8500663415523104404
+From -8500663415523104404 Fri Jul 16 00:59:16 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,fb7d30cdbe7debec
 X-Google-Attributes: gidf678f,public
@@ -4135,7 +4135,7 @@ Thanks,
 Dirk Grunwald                          Asst. Prof, Univ. of Colorado at Boulder
 
 
-From 8944796536204763176
+From 8944796536204763176 Fri Jul 16 00:54:51 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f678f,fb7d30cdbe7debec
 X-Google-Attributes: gidf678f,public
@@ -4171,7 +4171,7 @@ Thanks,
 Dirk Grunwald                          Asst. Prof, Univ. of Colorado at Boulder
 
 
-From -6672068358329586339
+From -6672068358329586339 Fri Jul 16 09:24:49 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,ff37e43fb440b127,start
 X-Google-Attributes: gidfee84,public
@@ -4207,7 +4207,7 @@ Lines: 18
 
 
 
-From -8614827417397196812
+From -8614827417397196812 Fri Jul 16 11:17:09 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,5b976c3d52df3c77
 X-Google-Attributes: gidfee84,public
@@ -4262,7 +4262,7 @@ London SW7 2BZ, UK
 -------------------------------------------------------------------------
 
 
-From -7244067573272803912
+From -7244067573272803912 Fri Jul 16 10:27:47 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 103734,1c0f91f35166a3e0,start
 X-Google-Attributes: gid103734,public
@@ -4301,7 +4301,7 @@ _______________________________________________________________________
 UUCP:      andrew@qmw-dcs.uucp  | Vision Lab, Dept. of Computer Science
 
 
-From 3313583602299668373
+From 3313583602299668373 Fri Jul 16 12:17:52 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,92f31bafc1256763
 X-Google-Attributes: gidfee84,public
@@ -4356,7 +4356,7 @@ hope it helps.
 
 
 
-From 3164920598684687570
+From 3164920598684687570 Fri Jul 16 16:24:44 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,5b976c3d52df3c77
 X-Google-Attributes: gidfee84,public
@@ -4398,7 +4398,7 @@ London SW7 2BZ, UK
 -------------------------------------------------------------------------
 
 
-From 6234616947439347769
+From 6234616947439347769 Fri Jul 16 15:21:37 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,700ba84b21d0825,start
 X-Google-Attributes: gidfee84,public
@@ -4429,7 +4429,7 @@ test() {
 }
 
 
-From 8002081694368062226
+From 8002081694368062226 Fri Jul 16 20:12:40 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,f27902984c1b70d4,start
 X-Google-Attributes: gidfee84,public
@@ -4457,7 +4457,7 @@ Thanks,
 pren@cs.umass.edu
 
 
-From -5888472992707686538
+From -5888472992707686538 Fri Jul 16 22:58:16 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,92f31bafc1256763
 X-Google-Attributes: gidfee84,public
@@ -4502,7 +4502,7 @@ Pretty cool.
 Greg Brail ------------------ Citibank -------------------- gjb@fig.citib.com
 
 
-From 8641590335374675136
+From 8641590335374675136 Sun Jul 18 08:12:22 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,58e4ee8a62cd2290
 X-Google-Attributes: gidfee84,public
@@ -4528,7 +4528,7 @@ Dan Mosedale, Systems Admin            Email: mosedale@genome.Stanford.EDU
 Stanford Genome Sequencing Center      
 
 
-From 8699351722877283998
+From 8699351722877283998 Sun Jul 18 14:41:56 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,215113d8a780b60a
 X-Google-Attributes: gidfee84,public
@@ -4572,7 +4572,7 @@ lstein@genome.wi.mit.edu	Whitehead Institute, Cambridge, MA
 ========================================================================
 
 
-From -8564230846164789112
+From -8564230846164789112 Mon Jul 19 03:25:03 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,f1d86bfa0a270c9b,start
 X-Google-Attributes: gidfee84,public
@@ -4600,7 +4600,7 @@ TIA,
 				-- Sean
 
 
-From 8365287258294182789
+From 8365287258294182789 Mon Jul 19 03:52:29 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,b9cce9c914194bfd,start
 X-Google-Attributes: gidfee84,public
@@ -4630,7 +4630,7 @@ Lines: 12
 
 
 
-From -3760356385735913221
+From -3760356385735913221 Mon Jul 19 05:10:37 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,b9cce9c914194bfd
 X-Google-Attributes: gidfee84,public
@@ -4670,7 +4670,7 @@ you have too many user accounts to change.
 
 
 
-From 6858580473920035209
+From 6858580473920035209 Mon Jul 19 06:44:20 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,f1d86bfa0a270c9b
 X-Google-Attributes: gidfee84,public
@@ -4703,7 +4703,7 @@ Digital Equipment Corporation
 neidecker@nestvx.enet.dec.com
 
 
-From -2799350244638851780
+From -2799350244638851780 Mon Jul 19 16:30:18 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,fe2c5b19717f257b,start
 X-Google-Attributes: gidfee84,public
@@ -4744,7 +4744,7 @@ Peter (bruhn@wu-wien.ac.at)
 
 
 
-From -4498134252658698854
+From -4498134252658698854 Mon Jul 19 16:03:51 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,c48ca44e3893a284,start
 X-Google-Attributes: gidfee84,public
@@ -4775,7 +4775,7 @@ Systems Manager                               phone:  (902) 566 0388
 University of Prince Edward Island              fax:  (902) 566 0958
 
 
-From -8454900975173338422
+From -8454900975173338422 Mon Jul 19 16:50:30 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,fe2c5b19717f257b
 X-Google-Attributes: gidfee84,public
@@ -4810,7 +4810,7 @@ some MIT Assassins' Guild members' mottos: "Daggers, only $19.95---installed!"
                                            "Information obtained and dispersed"
 
 
-From -3176037555590528138
+From -3176037555590528138 Fri Jul 16 08:45:10 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,92f31bafc1256763
 X-Google-Attributes: gidfee84,public
@@ -4867,7 +4867,7 @@ Simon.
   38610 Gieres, France				       uunet!gr.osf.org!sp
 
 
-From -6659578037257893580
+From -6659578037257893580 Mon Jul 19 18:10:37 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,f27902984c1b70d4
 X-Google-Attributes: gidfee84,public
@@ -4909,7 +4909,7 @@ modifcation to the inetd.conf file.
 ________________________________
 
 
-From 2420779919070415315
+From 2420779919070415315 Mon Jul 19 18:13:34 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,9076fd18dd980c0d,start
 X-Google-Attributes: gidfee84,public
@@ -4941,7 +4941,7 @@ Or am I totally off base on this and OSF/1 is only implemented with X11R4?
 ________________________________
 
 
-From -7162579528147172769
+From -7162579528147172769 Tue Jul 20 00:27:44 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,9076fd18dd980c0d
 X-Google-Attributes: gidfee84,public
@@ -4977,7 +4977,7 @@ Digital Equipment Corporation
 Cambridge Research Laboratory
 
 
-From -8387988354625242425
+From -8387988354625242425 Thu Jul  1 02:25:29 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1164f8,bf98da65c7d90c8a
 X-Google-Attributes: gid1164f8,public
@@ -5020,7 +5020,7 @@ Larry Meadows		The Portland Group
 lfm@pgroup.com
 
 
-From -6532208461518838605
+From -6532208461518838605 Thu Jul  1 06:22:13 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10b612,d6bceeb19433c8e6,start
 X-Google-Attributes: gid10b612,public
@@ -5038,7 +5038,7 @@ Organization: Stanford Genome Sequencing Center
 Date: Thu, 1 Jul 93 06:22:13 GMT
 Lines: 50
 
-From the readme:
+>From the readme:
 
   xmeter displays a histogram of data returned by rstat(3).  It can be
   told to monitor multiple hosts, or to monitor multiple statistics on the
@@ -5090,7 +5090,7 @@ Dan Mosedale, Systems Admin            Email: mosedale@genome.Stanford.EDU
 Stanford Genome Sequencing Center      
 
 
-From -8258291287305878377
+From -8258291287305878377 Thu Jul  1 17:08:42 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,496ee59252375b0b,start
 X-Google-Attributes: gidfee84,public
@@ -5126,7 +5126,7 @@ Has anyone out there had a similar problem and found a solution?
 +---------------------------+---------------------------------+
 
 
-From 5113770978819762994
+From 5113770978819762994 Thu Jul  1 16:40:44 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1164f8,bf98da65c7d90c8a
 X-Google-Attributes: gid1164f8,public
@@ -5157,7 +5157,7 @@ Will someone tell all these wonderful folks that discssion about Alpha belongs
 to some other group.
 
 
-From -5910538589172101459
+From -5910538589172101459 Thu Jul  1 18:48:08 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,496ee59252375b0b
 X-Google-Attributes: gidfee84,public
@@ -5203,7 +5203,7 @@ should make vi happy.
 -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=--=
 
 
-From 1697140458649797935
+From 1697140458649797935 Thu Jul  1 18:48:01 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,b04bc170960bf70e
 X-Google-Attributes: gidfee84,public
@@ -5233,7 +5233,7 @@ Martin Marietta Energy Systems           expect them to, and one day they will.
 Workstation Support                                                -- Ted Nelson
 
 
-From -6270239774340907722
+From -6270239774340907722 Thu Jul  1 21:43:03 1993
 X-Google-Language: ENGLISH,ASCII
 X-Google-Thread: 10b612,7a8e62c178b2074b
 X-Google-Attributes: gid10b612,public
@@ -5284,7 +5284,7 @@ vibert@b3e.jussieu.fr
 >John Phelps, jbp@ddsdx2.jhuapl.edu OR jbp@raven.jhuapl.edu
 
 
-From -1044937793053477210
+From -1044937793053477210 Thu Jul  1 21:44:18 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,101bf7965b93b47e,start
 X-Google-Attributes: gidfee84,public
@@ -5308,7 +5308,7 @@ Thanks,
 -Steve
 
 
-From 6442758081250609242
+From 6442758081250609242 Thu Jul  1 23:27:45 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,86514eb6efbb8d01,start
 X-Google-Attributes: gidfee84,public
@@ -5395,7 +5395,7 @@ Gail L. Grant - "Live free or WISH you had" - (415)853-6564 grant@pa.dec.com
 Opinions expressed are my own, OBVIOUSLY not those of my employer.
 
 
-From 7403020050640323759
+From 7403020050640323759 Fri Jul  2 04:22:21 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,2dd176740ed89afb,start
 X-Google-Attributes: gidfee84,public
@@ -5646,7 +5646,7 @@ new terminal definition both ways.
 					[Jeffrey Heller, jeffreyh@kpc.com]
 
 
-From -8045793396654833134
+From -8045793396654833134 Fri Jul  2 04:22:22 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10b612,d562893430a90222,start
 X-Google-Attributes: gid10b612,public
@@ -6261,7 +6261,7 @@ There is a utility called vmsbackup to do this.  Available by FTP from
 				[Timothy Williams, williams@nvl.army.mil]
 
 
-From 4463950125616486550
+From 4463950125616486550 Fri Jul  2 10:51:32 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,4096589818e52a78,start
 X-Google-Attributes: gidfee84,public
@@ -6294,7 +6294,7 @@ Thanks for your help,
 ~~~~~~~~~~~~~~~~~ "This is a signature against racism" ~~~~~~~~~~~~~~~~~~~~~~~
 
 
-From -6101554723450027017
+From -6101554723450027017 Fri Jul  2 15:55:24 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,4096589818e52a78
 X-Google-Attributes: gidfee84,public
@@ -6346,7 +6346,7 @@ Russ Jones
 Digital Equipment Corporation
 
 
-From 4926998652040324267
+From 4926998652040324267 Fri Jul  2 21:05:32 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 114b0c,bf98da65c7d90c8a
 X-Google-Attributes: gid114b0c,public
@@ -6414,7 +6414,7 @@ you that the run time was reduced by about 30% on MCNP with KAP.
 Dileep
 
 
-From -4016731084919001550
+From -4016731084919001550 Fri Jul  2 20:17:06 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 114b0c,bf98da65c7d90c8a
 X-Google-Attributes: gid114b0c,public
@@ -6463,7 +6463,7 @@ The benchmarks are not proprietary at all.
 /d
 
 
-From 6495819410679215023
+From 6495819410679215023 Sat Jul  3 01:40:12 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,fd0b4b2c1abea4ae,start
 X-Google-Attributes: gidfee84,public
@@ -6490,7 +6490,7 @@ Has anyone ported a newer version  of gcc to the Alpha that supports the
 Thanks,
 
 
-From 7824063855937721579
+From 7824063855937721579 Sat Jul  3 02:19:57 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,fe8e8debcae53e63,start
 X-Google-Attributes: gidfee84,public
@@ -6515,7 +6515,7 @@ UNIX and RDBMS            MCI: nigel campbell || 307-4729 Ottawa, Ontario
 UUnet: nigelc@cognos.COM                                  CANADA  K1G 3Z4
 
 
-From -3025687924455412835
+From -3025687924455412835 Sat Jul  3 04:04:55 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,fe8e8debcae53e63
 X-Google-Attributes: gidfee84,public
@@ -6588,7 +6588,7 @@ In article <1993Jul3.021957.157@cognos.com> nigelc@cognos.com (Nigel Campbell) w
    | (202) 383 5042 FAX (202) 383 5024 |
 
 
-From -9026467054227699026
+From -9026467054227699026 Sat Jul  3 06:22:58 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 114b0c,bf98da65c7d90c8a
 X-Google-Attributes: gid114b0c,public
@@ -6658,7 +6658,7 @@ todd j. derr (infidel+@pitt.edu) \  +1 (412) 363-9027 (h) \ 624-7063 (w)
 university of pittsburgh lrdc     \ moderator, comp.os.ms-windows.announce 
 
 
-From -5810869705403496948
+From -5810869705403496948 Mon Jul  5 17:10:48 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,4096589818e52a78
 X-Google-Attributes: gidfee84,public
@@ -6695,7 +6695,7 @@ Fancy algorithms are slow when n is small, | electric: oz@sis.yorku.ca
 and n is usually small.       -- Rob Pike  | ph:[416] 736 2100 x 33976
 
 
-From 6372481918322153251
+From 6372481918322153251 Mon Jul  5 17:25:37 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,bbfd56b355234326,start
 X-Google-Attributes: gidfee84,public
@@ -6730,7 +6730,7 @@ Thanks in advance.
  Carmelo@MEDCOR.McGill.CA
 
 
-From 1837481108647797096
+From 1837481108647797096 Tue Jul  6 13:15:44 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,56ef38fa20d9c87c,start
 X-Google-Attributes: gidfee84,public
@@ -6764,7 +6764,7 @@ Many Thanks in advance.
 
 
 
-From -1911098476027251860
+From -1911098476027251860 Tue Jul  6 14:20:08 1993
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: fee84,5b40e45bb6216f32,start
 X-Google-Attributes: gidfee84,public

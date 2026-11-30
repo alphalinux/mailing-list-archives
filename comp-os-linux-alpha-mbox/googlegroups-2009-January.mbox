@@ -1,4 +1,4 @@
-From 4958662137720746136
+From 4958662137720746136 Fri Jan  2 20:03:41 2009
 X-Google-Thread: 111c93,5ac2bddd53ce77ce,start
 X-Google-Attributes: gid111c93,domainid0,public,usenet
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -42,7 +42,7 @@ Any advice appreciated!
 Steve
 
 
-From -1973268362984122655
+From -1973268362984122655 Fri Jan  2 20:31:30 2009
 X-Google-Thread: 111c93,5ac2bddd53ce77ce
 X-Google-Attributes: gid111c93,domainid0,public,usenet
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -87,7 +87,7 @@ modules.
 
 
 
-From -4352543305537271011
+From -4352543305537271011 Fri Jan  2 21:11:08 2009
 X-Google-Thread: 111c93,5ac2bddd53ce77ce
 X-Google-Attributes: gid111c93,domainid0,public,usenet
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -115,13 +115,13 @@ X-HTTP-UserAgent: Mozilla/5.0 (Windows; U; Windows NT 6.0; en-US; rv:1.8.1.20)
 	Gecko/20081217 Firefox/2.0.0.20,gzip(gfe),gzip(gfe)
 Xref: g2news2.google.com comp.os.linux.alpha:57
 
-From what the manual says the UP2000 only accepts 667mhz cpus with
+>From what the manual says the UP2000 only accepts 667mhz cpus with
 2-4mb cache AND 750mhz cpus with 4-8mb cache. From what the user
 manual states (table:1-1 and page:1-1), there are no jumper settings
 for the 833mhz w/8mb cache... If you did get them to work, and thats a
 big if, they will most likely be under clocked to 750mhz :-(
 
-From what I understand, there are some differences between the UP2000
+>From what I understand, there are some differences between the UP2000
 and the UP2000+. They are not the same. For starters:
 The UP2000+ has a higher clock speed
 Fewer 64bit PCI slots
@@ -130,7 +130,7 @@ Now keep in mind they make the UP2000+ not only with the 833mhz cpu
 but also the 667 and 750... somewhat confusing...
 
 
-From -8112421657617756963
+From -8112421657617756963 Fri Jan  2 21:32:30 2009
 X-Google-Thread: 111c93,5ac2bddd53ce77ce
 X-Google-Attributes: gid111c93,domainid0,public,usenet
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -166,7 +166,7 @@ The UP2000+ has 4x64bit PCI slots and 2x32bit PCI slots (the UP2000 is
 etc.
 
 
-From 8298443261857133579
+From 8298443261857133579 Fri Jan  2 22:07:58 2009
 X-Google-Thread: 111c93,5ac2bddd53ce77ce
 X-Google-Attributes: gid111c93,domainid0,public,usenet
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -211,7 +211,7 @@ support the 833Mhz. CPU with up to 8MB of cache.
 Steve
 
 
-From -1281468439600967875
+From -1281468439600967875 Fri Jan  2 22:10:53 2009
 X-Google-Thread: 111c93,5ac2bddd53ce77ce
 X-Google-Attributes: gid111c93,domainid0,public,usenet
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -272,7 +272,7 @@ indicate this one way or the other.
 Steve
 
 
-From -9145605078518269757
+From -9145605078518269757 Fri Jan  2 22:19:05 2009
 X-Google-Thread: 111c93,5ac2bddd53ce77ce
 X-Google-Attributes: gid111c93,domainid0,public,usenet
 X-Google-Language: ENGLISH,ASCII
@@ -344,7 +344,7 @@ According to Wikipedia, the 833 MHz CPUs are 21264B definitely. Does
 this change anything?
 
 
-From -1125656976590930621
+From -1125656976590930621 Fri Jan  2 22:46:32 2009
 X-Google-Thread: 111c93,5ac2bddd53ce77ce
 X-Google-Attributes: gid111c93,domainid0,public,usenet
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -390,7 +390,7 @@ Just confirms that I had the jumper set correctly!
 Steve
 
 
-From -1820726761776155822
+From -1820726761776155822 Sat Jan  3 00:05:51 2009
 X-Google-Thread: 111c93,5ac2bddd53ce77ce
 X-Google-Attributes: gid111c93,domainid0,public,usenet
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -446,7 +446,7 @@ did eventually burn out... then several months later CPU0 did
 likewise :-(
 
 
-From -181378793160494099
+From -181378793160494099 Sat Jan  3 01:37:58 2009
 X-Google-Thread: 111c93,5ac2bddd53ce77ce
 X-Google-Attributes: gid111c93,domainid0,public,usenet
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -497,7 +497,7 @@ and perhaps it was an older version (-61)?
 Steve
 
 
-From -6529824247877864737
+From -6529824247877864737 Sat Jan  3 03:05:14 2009
 X-Google-Thread: 111c93,5ac2bddd53ce77ce
 X-Google-Attributes: gid111c93,domainid0,public,usenet
 X-Google-Language: ENGLISH,ASCII
@@ -566,7 +566,7 @@ used 833MHz CPUs in the UP2000+ and cannot find any mention of
 
 
 
-From -6672355723526346619
+From -6672355723526346619 Sun Jan  4 19:46:10 2009
 X-Google-Thread: 111c93,5ac2bddd53ce77ce
 X-Google-Attributes: gid111c93,domainid0,public,usenet
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -602,7 +602,7 @@ Can I ask you another question... how many 64bit PCI slots do you
 have? 2 or 4?
 
 
-From 7494474871271400145
+From 7494474871271400145 Sun Jan  4 23:39:49 2009
 X-Google-Thread: 111c93,5ac2bddd53ce77ce
 X-Google-Attributes: gid111c93,domainid0,public,usenet
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -639,7 +639,7 @@ end (either/or with one of the 32-bit PCIs).
 Why do you ask?  Just curious.
 
 
-From 6062166781997846259
+From 6062166781997846259 Mon Jan  5 05:23:58 2009
 X-Google-Thread: 111c93,5ac2bddd53ce77ce
 X-Google-Attributes: gid111c93,domainid0,public,usenet
 X-Google-Language: ENGLISH,ASCII
@@ -689,7 +689,7 @@ and UP2000+ have different numbers of 64-bit PCI slots.
 http://alphalinux.org/wiki/index.php/UP2000
 
 
-From 427743403911531067
+From 427743403911531067 Mon Jan  5 12:02:15 2009
 X-Google-Thread: 111c93,5ac2bddd53ce77ce
 X-Google-Attributes: gid111c93,domainid0,public,usenet
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -737,7 +737,7 @@ the rear.
 
 
 
-From -4704424873325388441
+From -4704424873325388441 Tue Jan 13 16:58:24 2009
 X-Google-Thread: 111c93,5f3071ab9e63e890,start
 X-Google-Attributes: gid111c93,domainid0,public,usenet
 X-Google-Language: ENGLISH,ASCII-7-bit

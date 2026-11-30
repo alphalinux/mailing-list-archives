@@ -1,4 +1,4 @@
-From -7471966549052418653
+From -7471966549052418653 Thu Jan  3 18:32:27 2013
 X-Google-Thread: 1164f8,d85784402efaad57
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -54,7 +54,7 @@ DE504-BA (quad Fast Ethernet)
 Paul Sture
 
 
-From 5809992554729469007
+From 5809992554729469007 Thu Jan  3 18:37:24 2013
 X-Google-Thread: f7344,d85784402efaad57
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,d85784402efaad57
@@ -131,7 +131,7 @@ VAXman- A Bored Certified VMS Kernel Mode Hacker    VAXman(at)TMESIS(dot)ORG
 Well I speak to machines with the voice of humanity.
 
 
-From -2437651227822230897
+From -2437651227822230897 Thu Jan  3 19:09:28 2013
 X-Google-Thread: 1164f8,6594d8750b8cf690
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -250,7 +250,7 @@ Holm
 
 
 
-From -3425549027106574063
+From -3425549027106574063 Thu Jan  3 19:51:29 2013
 X-Google-Thread: 1164f8,d85784402efaad57
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -291,7 +291,7 @@ updated since some time in 2007 (except for the SMGRTL MUP.
 Hans.
 
 
-From -6430969421891336851
+From -6430969421891336851 Thu Jan  3 20:28:23 2013
 X-Google-Thread: 1164f8,6594d8750b8cf690
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -337,7 +337,7 @@ roger ivie
 rivie@ridgenet.net
 
 
-From 957139457933994005
+From 957139457933994005 Thu Jan  3 20:31:09 2013
 X-Google-Thread: 1164f8,685b824561522537
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -407,7 +407,7 @@ by $getdvi, even if they are single-port DE500s - so don't get confused
 Hans.
 
 
-From 7768033750112366173
+From 7768033750112366173 Thu Jan  3 21:20:06 2013
 X-Google-Thread: f7344,685b824561522537
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,685b824561522537
@@ -462,7 +462,7 @@ alp $ write sys$output f$getdvi( "ewb0", "adapter_ident")
 DEGXA-TB (Gigabit Ethernet)
 
 
-From 5842956264982301319
+From 5842956264982301319 Thu Jan  3 21:38:58 2013
 X-Google-Thread: d180ab3bd8,685b824561522537
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -510,7 +510,7 @@ should be OK.  I just hope it doesn't pull down the cluster.  :-)
 
 
 
-From -4472506231740352790
+From -4472506231740352790 Thu Jan  3 21:51:18 2013
 X-Google-Thread: 1164f8,d85784402efaad57
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -581,7 +581,7 @@ adapters.
 
 
 
-From -4213294599392487031
+From -4213294599392487031 Thu Jan  3 23:17:01 2013
 X-Google-Thread: 1164f8,685b824561522537
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -617,7 +617,7 @@ Phillip Helbig---undress to reply wrote:
 The only DE500 you want to use with VMS is the "-BA".
 
 
-From 1728794650442794047
+From 1728794650442794047 Thu Jan  3 23:35:36 2013
 X-Google-Thread: 1164f8,d85784402efaad57
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -661,7 +661,7 @@ Wonder if it was an update or patch to V8.3?  Doesn't seem to work on my
 vanilla V8.3 system ....
 
 
-From 7147053477516983536
+From 7147053477516983536 Thu Jan  3 23:44:23 2013
 X-Google-Thread: 1164f8,d85784402efaad57
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -753,7 +753,7 @@ Jan-Erik.
 
 
 
-From 7692315354073401300
+From 7692315354073401300 Fri Jan  4 06:58:46 2013
 X-Google-Thread: 1164f8,685b824561522537
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -789,7 +789,7 @@ At least f$getdvi("EWA0","adapter_ident") gives me that on all nodes.
 
 
 
-From 2123200592683026315
+From 2123200592683026315 Fri Jan  4 08:53:00 2013
 X-Google-Thread: 1164f8,685b824561522537
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -837,7 +837,7 @@ At the next reboot, I'll change it at the console.
 
 
 
-From 6746620910490390898
+From 6746620910490390898 Fri Jan  4 11:11:04 2013
 X-Google-Thread: 1164f8,d85784402efaad57
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -896,7 +896,7 @@ getting.
 Paul Sture
 
 
-From 1342734327860164288
+From 1342734327860164288 Fri Jan  4 12:01:35 2013
 X-Google-Thread: 1164f8,d85784402efaad57
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -948,7 +948,7 @@ much more speed between iPad and VMS.
 
 
 
-From 8072919563646717045
+From 8072919563646717045 Fri Jan  4 12:59:55 2013
 X-Google-Thread: 1164f8,d85784402efaad57
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -1034,7 +1034,7 @@ a shame to cripple it with 10/100 routers and switches.
 Paul Sture
 
 
-From 3079917869450836706
+From 3079917869450836706 Fri Jan  4 13:31:17 2013
 X-Google-Thread: 1164f8,d85784402efaad57
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -1115,7 +1115,7 @@ wireless.
 
 
 
-From 5376245085992089132
+From 5376245085992089132 Fri Jan  4 13:40:29 2013
 X-Google-Thread: 1164f8,d85784402efaad57
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -1178,7 +1178,7 @@ University of Scranton   |
 Scranton, Pennsylvania   |         #include <std.disclaimer.h>   
 
 
-From 221742661010805070
+From 221742661010805070 Fri Jan  4 13:53:07 2013
 X-Google-Thread: 1164f8,d85784402efaad57
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -1248,7 +1248,7 @@ you can get more nowadays...)
 
 
 
-From -3661083437243857291
+From -3661083437243857291 Fri Jan  4 14:44:52 2013
 X-Google-Thread: 1164f8,d85784402efaad57
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -1322,7 +1322,7 @@ Yes, I remember being rather envious of those speeds.
 Paul Sture
 
 
-From 2837498711584846182
+From 2837498711584846182 Fri Jan  4 14:46:10 2013
 X-Google-Thread: 1164f8,d85784402efaad57
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -1378,7 +1378,7 @@ they are the limiting factor rather than GbE.
 Paul Sture
 
 
-From 639345192912627395
+From 639345192912627395 Fri Jan  4 16:12:04 2013
 X-Google-Thread: d180ab3bd8,d85784402efaad57
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -1502,7 +1502,7 @@ a good day with a following wind and decent signal quality, but the
 it's only going to get worse as time goes by.
 
 
-From -486139228144133664
+From -486139228144133664 Fri Jan  4 16:42:50 2013
 X-Google-Thread: d180ab3bd8,d85784402efaad57
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -1543,7 +1543,7 @@ Real names enhance the probability of getting real answers.
 My e-mail account at DECUS Munich is no longer valid.
 
 
-From -1350780410231213101
+From -1350780410231213101 Fri Jan  4 16:58:31 2013
 X-Google-Thread: 1164f8,d85784402efaad57
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -1585,7 +1585,7 @@ Real names enhance the probability of getting real answers.
 My e-mail account at DECUS Munich is no longer valid.
 
 
-From 4518493339030826581
+From 4518493339030826581 Fri Jan  4 19:33:55 2013
 X-Google-Thread: 1164f8,d85784402efaad57
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -1627,7 +1627,7 @@ inherited in late 2009 only had 10/100.
 Paul Sture
 
 
-From -1631754457275609086
+From -1631754457275609086 Fri Jan  4 19:42:44 2013
 X-Google-Thread: 1164f8,d85784402efaad57
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -1670,7 +1670,7 @@ media for her.
 Paul Sture
 
 
-From 4548094357046710341
+From 4548094357046710341 Sat Jan  5 01:55:10 2013
 X-Google-Thread: 1164f8,d85784402efaad57
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -1723,7 +1723,7 @@ situation).
 Hans.
 
 
-From 7785407334185523720
+From 7785407334185523720 Sat Jan  5 08:48:10 2013
 X-Google-Thread: d180ab3bd8,efa730da6266818d,start
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -1756,7 +1756,7 @@ If u join as male u have to pay, so join as female its free.
 http://tamilsexyvidoes.blogspot.in/
 
 
-From -884958835657268855
+From -884958835657268855 Sat Jan  5 11:24:40 2013
 X-Google-Thread: 1164f8,d85784402efaad57
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -1796,7 +1796,7 @@ I'll put that on the (long) list of things to do.
 
 
 
-From -3991763372568066678
+From -3991763372568066678 Sat Jan  5 18:16:06 2013
 X-Google-Thread: d180ab3bd8,d946693e483b2745,start
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -1856,7 +1856,7 @@ and repeater?  (If so, I might be able to avoid BNC.)
 
 
 
-From -9210166334443310152
+From -9210166334443310152 Sat Jan  5 19:05:42 2013
 X-Google-Thread: 1164f8,d946693e483b2745
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -1939,7 +1939,7 @@ VAXman- A Bored Certified VMS Kernel Mode Hacker    VAXman(at)TMESIS(dot)ORG
 Well I speak to machines with the voice of humanity.
 
 
-From -2378006826677625059
+From -2378006826677625059 Sat Jan  5 21:05:58 2013
 X-Google-Thread: d180ab3bd8,d946693e483b2745
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -2041,7 +2041,7 @@ twisted pair adapters, but either gets the job done.  Regardless, it's
 all 10 mbit.
 
 
-From -8343893881753661304
+From -8343893881753661304 Sat Jan  5 21:36:38 2013
 X-Google-Thread: d180ab3bd8,d946693e483b2745
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -2113,7 +2113,7 @@ started.
 
 
 
-From 1877973893214282652
+From 1877973893214282652 Sat Jan  5 22:50:37 2013
 X-Google-Thread: f7344,d946693e483b2745
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,d946693e483b2745
@@ -2209,7 +2209,7 @@ hub which has a BNC port, and I use that for the 90TL (and
 the VAXstation 2000, and anything else on 10Base2).
 
 
-From -773952812157640229
+From -773952812157640229 Sun Jan  6 01:35:01 2013
 X-Google-Thread: d180ab3bd8,d946693e483b2745
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -2263,7 +2263,7 @@ Jan-Erik.
 
 
 
-From -1570932968484464533
+From -1570932968484464533 Sun Jan  6 02:08:59 2013
 X-Google-Thread: d180ab3bd8,d946693e483b2745
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -2357,7 +2357,7 @@ email: bqt@softjar.se             ||  Reading murder books
 pdp is alive!                     ||  tryin' to stay hip" - B. Idol
 
 
-From -2797129845719447767
+From -2797129845719447767 Sun Jan  6 02:28:17 2013
 X-Google-Thread: 1164f8,d946693e483b2745
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -2397,7 +2397,7 @@ VAXman- A Bored Certified VMS Kernel Mode Hacker    VAXman(at)TMESIS(dot)ORG
 Well I speak to machines with the voice of humanity.
 
 
-From 6868864137937715215
+From 6868864137937715215 Sun Jan  6 04:26:08 2013
 X-Google-Thread: f7344,d946693e483b2745
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,d946693e483b2745
@@ -2443,7 +2443,7 @@ thing on Ebay, too.  Less than $10 plus a little fooling
 around sounds better to me.
 
 
-From -3986799305647835984
+From -3986799305647835984 Sun Jan  6 05:20:48 2013
 X-Google-Thread: d180ab3bd8,d946693e483b2745
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -2504,7 +2504,7 @@ email: bqt@softjar.se             ||  Reading murder books
 pdp is alive!                     ||  tryin' to stay hip" - B. Idol
 
 
-From 3896997793502891677
+From 3896997793502891677 Sun Jan  6 08:23:03 2013
 X-Google-Thread: d180ab3bd8,d946693e483b2745
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -2546,7 +2546,7 @@ I do have a cluster-wide IP address.
 
 
 
-From -1020913928491008754
+From -1020913928491008754 Sun Jan  6 15:05:15 2013
 X-Google-Thread: 1164f8,d946693e483b2745
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -2609,7 +2609,7 @@ VAXman- A Bored Certified VMS Kernel Mode Hacker    VAXman(at)TMESIS(dot)ORG
 Well I speak to machines with the voice of humanity.
 
 
-From 2786536140897428958
+From 2786536140897428958 Sun Jan  6 15:31:02 2013
 X-Google-Thread: d180ab3bd8,d946693e483b2745
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -2687,7 +2687,7 @@ E-mail  Peter@LANGSTOeGER.at
 A-1030 VIENNA  AUSTRIA              I'm not a pessimist, I'm a realist
 
 
-From -1562164107045072235
+From -1562164107045072235 Sun Jan  6 16:21:19 2013
 X-Google-Thread: d180ab3bd8,d946693e483b2745
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -2817,7 +2817,7 @@ Jan-Erik.
 
 
 
-From 157486588265598510
+From 157486588265598510 Sun Jan  6 17:01:15 2013
 X-Google-Thread: d180ab3bd8,d946693e483b2745
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -2854,7 +2854,7 @@ it to LAT and everything worked fine.
 Paul Sture
 
 
-From 535458443860043110
+From 535458443860043110 Sun Jan  6 17:54:42 2013
 X-Google-Thread: d180ab3bd8,d85784402efaad57
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -2904,7 +2904,7 @@ E-mail  Peter@LANGSTOeGER.at
 A-1030 VIENNA  AUSTRIA              I'm not a pessimist, I'm a realist
 
 
-From 678465069847583362
+From 678465069847583362 Sun Jan  6 18:01:11 2013
 X-Google-Thread: d180ab3bd8,d85784402efaad57
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -2983,7 +2983,7 @@ I am sure that is the case.
 Paul Sture
 
 
-From 4975007022650537951
+From 4975007022650537951 Sun Jan  6 17:55:39 2013
 X-Google-Thread: d180ab3bd8,d85784402efaad57
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -3117,7 +3117,7 @@ with legacy issues that reduce throughput when compared to 802.11a by
 Paul Sture
 
 
-From -2120951170954793580
+From -2120951170954793580 Sun Jan  6 23:12:47 2013
 X-Google-Thread: d180ab3bd8,d85784402efaad57
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -3158,7 +3158,7 @@ other stuff, so it's not critical.
 Paul Sture
 
 
-From 819762077094362278
+From 819762077094362278 Mon Jan  7 10:39:16 2013
 X-Google-Thread: d180ab3bd8,5e591cca6220c158,start
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -3195,7 +3195,7 @@ about a second then resumes.  I've never had this before.  Any ideas?
 
 
 
-From -5835330105634690075
+From -5835330105634690075 Mon Jan  7 14:35:41 2013
 X-Google-Thread: d180ab3bd8,d85784402efaad57
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -3226,7 +3226,7 @@ In article <kc6gav$252$1@online.de>, helbig@astro.multiCLOTHESvax.de (Phillip He
 
 
 
-From -2698346641507318142
+From -2698346641507318142 Mon Jan  7 16:41:12 2013
 X-Google-Thread: d180ab3bd8,d946693e483b2745
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -3315,7 +3315,7 @@ serially connected printers via TCPIP$TELNETSYM queues and LATSYM via
 DECserver 700 and 90M units.
 
 
-From 8642863988796954511
+From 8642863988796954511 Tue Jan  8 07:55:18 2013
 X-Google-Thread: d180ab3bd8,5e591cca6220c158
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -3366,7 +3366,7 @@ fast_fd (for 100 Mb/s controllers).
 Hans
 
 
-From -2170901214824806662
+From -2170901214824806662 Tue Jan  8 12:41:46 2013
 X-Google-Thread: d180ab3bd8,5e591cca6220c158
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -3421,7 +3421,7 @@ Is there an equivalent of auto_sensing in LANCP?
 
 
 
-From 2969683756123492038
+From 2969683756123492038 Tue Jan  8 13:27:12 2013
 X-Google-Thread: f7344,d946693e483b2745
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,d946693e483b2745
@@ -3492,7 +3492,7 @@ f
 
 
 
-From -3795827179905003560
+From -3795827179905003560 Tue Jan  8 13:40:45 2013
 X-Google-Thread: f7344,d946693e483b2745
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,d946693e483b2745
@@ -3539,7 +3539,7 @@ This system boots stand-alone too and very fast because there is no
 decompression to be done. I have however never seen this version.
 
 
-From -6804387039996470585
+From -6804387039996470585 Tue Jan  8 13:52:34 2013
 X-Google-Thread: f7344,d946693e483b2745
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,d946693e483b2745
@@ -3591,7 +3591,7 @@ VAXman- A Bored Certified VMS Kernel Mode Hacker    VAXman(at)TMESIS(dot)ORG
 Well I speak to machines with the voice of humanity.
 
 
-From 6073254918768525166
+From 6073254918768525166 Tue Jan  8 16:43:14 2013
 X-Google-Thread: d180ab3bd8,d946693e483b2745
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -3647,7 +3647,7 @@ I need to open mine up and see what the flash looks like.  I'm pretty
 sure the RAM is just a standard 72 pin parity SIMM.
 
 
-From 6410322144913563118
+From 6410322144913563118 Tue Jan  8 17:43:25 2013
 X-Google-Thread: f7344,d946693e483b2745
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,d946693e483b2745
@@ -3730,7 +3730,7 @@ at all, but thats no guarantee the same thing was done on the 90M
 models.
 
 
-From 4497159804604017249
+From 4497159804604017249 Tue Jan  8 17:48:43 2013
 X-Google-Thread: d180ab3bd8,d946693e483b2745
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -3798,7 +3798,7 @@ VAXman- A Bored Certified VMS Kernel Mode Hacker    VAXman(at)TMESIS(dot)ORG
 Well I speak to machines with the voice of humanity.
 
 
-From 7030887572700551994
+From 7030887572700551994 Tue Jan  8 21:03:02 2013
 X-Google-Thread: f7344,d946693e483b2745
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,d946693e483b2745
@@ -3891,7 +3891,7 @@ such a variation.
 Your description jives with my unit.
 
 
-From -834973812822855163
+From -834973812822855163 Tue Jan  8 21:10:27 2013
 X-Google-Thread: d180ab3bd8,d946693e483b2745
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -3929,7 +3929,7 @@ ROM that loads from the network.
 -- glen
 
 
-From -3894451731632950660
+From -3894451731632950660 Tue Jan  8 21:49:53 2013
 X-Google-Thread: d180ab3bd8,d946693e483b2745
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -4029,7 +4029,7 @@ Voice: 817-237-3360            Internet: chris@applied-synergy.com
    Fax: 817-237-3074
 
 
-From -4280880823961051958
+From -4280880823961051958 Tue Jan  8 21:56:05 2013
 X-Google-Thread: d180ab3bd8,d946693e483b2745
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -4068,7 +4068,7 @@ VAXman- A Bored Certified VMS Kernel Mode Hacker    VAXman(at)TMESIS(dot)ORG
 Well I speak to machines with the voice of humanity.
 
 
-From 7691072462306808474
+From 7691072462306808474 Tue Jan  8 21:57:14 2013
 X-Google-Thread: d180ab3bd8,d946693e483b2745
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -4112,7 +4112,7 @@ VAXman- A Bored Certified VMS Kernel Mode Hacker    VAXman(at)TMESIS(dot)ORG
 Well I speak to machines with the voice of humanity.
 
 
-From -8062511266405328081
+From -8062511266405328081 Tue Jan  8 22:49:01 2013
 X-Google-Thread: d180ab3bd8,d946693e483b2745
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -4157,7 +4157,7 @@ all that much.
 > 
 
 
-From 2661710166145928520
+From 2661710166145928520 Tue Jan  8 23:03:47 2013
 X-Google-Thread: d180ab3bd8,d946693e483b2745
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -4224,7 +4224,7 @@ So far I haven't found a 90M here.  Maybe I never had one, just
 remembered them from customer sites.
 
 
-From 5528814820897635153
+From 5528814820897635153 Tue Jan  8 23:10:41 2013
 X-Google-Thread: d180ab3bd8,d946693e483b2745
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -4272,7 +4272,7 @@ I've asked used equipment resellers.  They want plenty for a used piece,
 but try to sell them some, and it's "no thanks".
 
 
-From -5841804656560979528
+From -5841804656560979528 Tue Jan  8 23:17:01 2013
 X-Google-Thread: d180ab3bd8,d946693e483b2745
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -4356,7 +4356,7 @@ E-mail  Peter@LANGSTOeGER.at
 A-1030 VIENNA  AUSTRIA              I'm not a pessimist, I'm a realist
 
 
-From -6886603293550160431
+From -6886603293550160431 Wed Jan  9 10:58:11 2013
 X-Google-Thread: d180ab3bd8,d946693e483b2745
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -4408,7 +4408,7 @@ looks inside a flashless 90M has the impression that it is not
 possible to install a flash on a 90M.
 
 
-From -8984508779170432095
+From -8984508779170432095 Wed Jan  9 11:30:17 2013
 X-Google-Thread: 1164f8,d946693e483b2745
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -4476,7 +4476,7 @@ email: bqt@softjar.se             ||  Reading murder books
 pdp is alive!                     ||  tryin' to stay hip" - B. Idol
 
 
-From -1451685654817565499
+From -1451685654817565499 Wed Jan  9 16:15:18 2013
 X-Google-Thread: d180ab3bd8,d946693e483b2745
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -4573,7 +4573,7 @@ buried somewhere strategic so I can't confirm the version or other
 differences.
 
 
-From -4676020026388372997
+From -4676020026388372997 Thu Jan 10 00:52:48 2013
 X-Google-Thread: 1164f8,d946693e483b2745
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -4625,7 +4625,7 @@ PS: at least the original DECserver 700 models (from DEC) required 36-
 bit SIMMs (1 or 4 MB), according to the docs.
 
 
-From -6070977468452292391
+From -6070977468452292391 Sun Jan 13 08:01:06 2013
 X-Google-Thread: d180ab3bd8,5e74e0b23842db90
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -4717,7 +4717,7 @@ but their may be more sophisticated ways of managing the DSW.
 Ian
 
 
-From 8748151221340960145
+From 8748151221340960145 Sun Jan 13 14:13:01 2013
 X-Google-Thread: d180ab3bd8,5e74e0b23842db90
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -4837,7 +4837,7 @@ email: bqt@softjar.se             ||  Reading murder books
 pdp is alive!                     ||  tryin' to stay hip" - B. Idol
 
 
-From 4491491643470072615
+From 4491491643470072615 Mon Jan 14 06:30:07 2013
 X-Google-Thread: d180ab3bd8,5e74e0b23842db90
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -4935,7 +4935,7 @@ I'll make it available.
 Ian
 
 
-From 3729053867417431178
+From 3729053867417431178 Mon Jan 14 08:08:05 2013
 X-Google-Thread: fdd80,5e74e0b23842db90
 X-Google-NewGroupId: yes
 X-Google-Thread: ffc31,5e74e0b23842db90
@@ -5039,7 +5039,7 @@ HTH
 John
 
 
-From 8855159080643978843
+From 8855159080643978843 Mon Jan 14 09:13:44 2013
 X-Google-Thread: d180ab3bd8,5e74e0b23842db90
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -5174,7 +5174,7 @@ JB>
 JB>
 
 
-From -4025754576485847839
+From -4025754576485847839 Mon Jan 14 11:50:15 2013
 X-Google-Thread: d180ab3bd8,5e74e0b23842db90
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -5294,7 +5294,7 @@ email: bqt@softjar.se             ||  Reading murder books
 pdp is alive!                     ||  tryin' to stay hip" - B. Idol
 
 
-From -8987776637882024119
+From -8987776637882024119 Mon Jan 14 16:31:36 2013
 X-Google-Thread: 1164f8,6594d8750b8cf690
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -5458,7 +5458,7 @@ eally appreciate what documentation you've posted.
 Bob
 
 
-From -5836556506907498018
+From -5836556506907498018 Mon Jan 14 21:52:39 2013
 X-Google-Thread: d180ab3bd8,6594d8750b8cf690
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -5616,7 +5616,7 @@ about the Aeon board, I'd read it.
 Best of luck!
 
 
-From -7129829710675009059
+From -7129829710675009059 Tue Jan 15 14:20:06 2013
 X-Google-Thread: d180ab3bd8,5e74e0b23842db90
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -5685,7 +5685,7 @@ routines?
 Ian
 
 
-From -3528086115948849793
+From -3528086115948849793 Tue Jan 15 21:10:19 2013
 X-Google-Thread: d180ab3bd8,5e74e0b23842db90
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -5768,7 +5768,7 @@ email: bqt@softjar.se             ||  Reading murder books
 pdp is alive!                     ||  tryin' to stay hip" - B. Idol
 
 
-From -6869577759847505008
+From -6869577759847505008 Wed Jan 16 03:25:17 2013
 X-Google-Thread: d180ab3bd8,5e74e0b23842db90
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -5847,7 +5847,7 @@ only a suggestion.  Does anyone know if this is even possible?
 Jerome Fine
 
 
-From 5763884277418525277
+From 5763884277418525277 Wed Jan 16 04:39:17 2013
 X-Google-Thread: d180ab3bd8,5e74e0b23842db90
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -5968,7 +5968,7 @@ email: bqt@softjar.se             ||  Reading murder books
 pdp is alive!                     ||  tryin' to stay hip" - B. Idol
 
 
-From 8146290346875431527
+From 8146290346875431527 Wed Jan 16 13:43:05 2013
 X-Google-Thread: d180ab3bd8,5e74e0b23842db90
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -6068,7 +6068,7 @@ linkage.
 Ian
 
 
-From -6058759164414558894
+From -6058759164414558894 Wed Jan 16 18:59:36 2013
 X-Google-Thread: d180ab3bd8,5e74e0b23842db90
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -6139,7 +6139,7 @@ with the latter solution if I were to implement it myself.
 
 
 
-From -1492273160762131782
+From -1492273160762131782 Thu Jan 17 11:56:58 2013
 X-Google-Thread: d180ab3bd8,5e74e0b23842db90
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -6206,7 +6206,7 @@ environment.
 Ian
 
 
-From -2369122460946762762
+From -2369122460946762762 Thu Jan 17 21:21:29 2013
 X-Google-Thread: d180ab3bd8,6594d8750b8cf690
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -6352,7 +6352,7 @@ Thanks
 Neal
 
 
-From 6828388851449429482
+From 6828388851449429482 Thu Jan 17 21:35:12 2013
 X-Google-Thread: d180ab3bd8,e44d483e87faf55d,start
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -6397,7 +6397,7 @@ been happening since the change.
 
 
 
-From 8566693805526921962
+From 8566693805526921962 Thu Jan 17 23:06:00 2013
 X-Google-Thread: d180ab3bd8,e44d483e87faf55d
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -6470,7 +6470,7 @@ ERRLOG.SYS?
 Hans.
 
 
-From 1739465904325970784
+From 1739465904325970784 Fri Jan 18 05:20:18 2013
 X-Google-Thread: d180ab3bd8,e44d483e87faf55d
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -6510,7 +6510,7 @@ first (or cut and paste an appropriate command from here).
 
 
 
-From 1612132802692106147
+From 1612132802692106147 Fri Jan 18 10:05:19 2013
 X-Google-Thread: 1164f8,e44d483e87faf55d
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -6543,7 +6543,7 @@ What did you use so far?
 
 
 
-From -7058999579738081420
+From -7058999579738081420 Fri Jan 18 11:31:26 2013
 X-Google-Thread: d180ab3bd8,e44d483e87faf55d
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -6592,7 +6592,7 @@ ANAL/ERR never gave me more "insight"
                         Jouk
 
 
-From -8464811380553166937
+From -8464811380553166937 Fri Jan 18 17:11:14 2013
 X-Google-Thread: d180ab3bd8,e44d483e87faf55d
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -6626,7 +6626,7 @@ SHOW.  :-)
 
 
 
-From -5735075773389142607
+From -5735075773389142607 Tue Jan 22 09:53:29 2013
 X-Google-Thread: d180ab3bd8,5e74e0b23842db90
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -6710,7 +6710,7 @@ operating system directly...
 harti
 
 
-From 7491682443041818449
+From 7491682443041818449 Tue Jan 22 13:52:41 2013
 X-Google-Thread: fdd80,5e74e0b23842db90
 X-Google-NewGroupId: yes
 X-Google-Thread: ffc31,5e74e0b23842db90
@@ -6824,7 +6824,7 @@ though the RSX libraries, inside the emulator.
 
 
 
-From -2184709576394566402
+From -2184709576394566402 Wed Jan 23 14:10:42 2013
 X-Google-Thread: d180ab3bd8,5e74e0b23842db90
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -6905,7 +6905,7 @@ when creating and working with temporary files).
 Ian
 
 
-From -7000164547057639119
+From -7000164547057639119 Wed Jan 23 14:11:56 2013
 X-Google-Thread: d180ab3bd8,5e74e0b23842db90
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -6966,7 +6966,7 @@ wrote:
 >calls as well, and do the appropriate work for you, and perform the I/O, 
 >though the RSX libraries, inside the emulator.
 
-From what he says, I think Harti did access local native RSX files.
+>From what he says, I think Harti did access local native RSX files.
 
 The first option you outline is how I implemented RT-11 emulator I did
 for VAX/VMS because I had all the room in the world. Directory
@@ -7048,7 +7048,7 @@ available at http://code.google.com/p/rust/downloads/list as PIP.TXT.
 Ian
 
 
-From 3246000689404434056
+From 3246000689404434056 Wed Jan 23 19:53:58 2013
 X-Google-Thread: 1164f8,5e74e0b23842db90
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -7291,7 +7291,7 @@ one, and continue.
 
 
 
-From 184427556338162448
+From 184427556338162448 Fri Jan 25 13:43:46 2013
 X-Google-Thread: d180ab3bd8,5e74e0b23842db90
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -7618,7 +7618,7 @@ exception.
 Ian
 
 
-From -8377852689804333460
+From -8377852689804333460 Fri Jan 25 23:39:04 2013
 X-Google-Thread: fdd80,5e74e0b23842db90
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,5e74e0b23842db90
@@ -7938,7 +7938,7 @@ email: bqt@softjar.se             ||  Reading murder books
 pdp is alive!                     ||  tryin' to stay hip" - B. Idol
 
 
-From 4314912651408402894
+From 4314912651408402894 Mon Jan 28 07:47:18 2013
 X-Google-Thread: d180ab3bd8,5e74e0b23842db90
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -8123,7 +8123,7 @@ complex I/O, but the easy stuff works.
 Ian
 
 
-From -2517740359605341957
+From -2517740359605341957 Mon Jan 28 18:06:05 2013
 X-Google-Thread: d180ab3bd8,5e74e0b23842db90
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -8258,7 +8258,7 @@ the contents to match when you actually access the files?
 
 
 
-From -3897216177619627830
+From -3897216177619627830 Tue Jan 29 14:21:31 2013
 X-Google-Thread: d180ab3bd8,407fab423be22276,start
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -8295,7 +8295,7 @@ But, what about a DE500-series NIC?
   - MG
 
 
-From -1146371410852049382
+From -1146371410852049382 Tue Jan 29 20:34:18 2013
 X-Google-Thread: d180ab3bd8,407fab423be22276
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -8330,7 +8330,7 @@ video cards, memory for various types of systems, etc. ...)
   - MG
 
 
-From 5124669274468341452
+From 5124669274468341452 Tue Jan 29 20:51:36 2013
 X-Google-Thread: d180ab3bd8,407fab423be22276
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -8381,7 +8381,7 @@ the next few weeks :-(
 Hans.
 
 
-From 6597386415365656067
+From 6597386415365656067 Tue Jan 29 20:52:41 2013
 X-Google-Thread: d180ab3bd8,407fab423be22276
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -8413,7 +8413,7 @@ Can the DE450 do FD or just HD?
 
 
 
-From 6730075627977927720
+From 6730075627977927720 Tue Jan 29 22:12:13 2013
 X-Google-Thread: d180ab3bd8,407fab423be22276
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -8478,7 +8478,7 @@ and so forth.)
 
 
 
-From -8771972330086286816
+From -8771972330086286816 Tue Jan 29 22:59:17 2013
 X-Google-Thread: d180ab3bd8,407fab423be22276
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -8527,7 +8527,7 @@ don't believe that autonegotiation properly works on this card.
 Hans.
 
 
-From 664886892491399240
+From 664886892491399240 Tue Jan 29 23:21:51 2013
 X-Google-Thread: d180ab3bd8,407fab423be22276
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -8579,7 +8579,7 @@ Personal Opinion Only
 
 
 
-From 3514795042070690410
+From 3514795042070690410 Tue Jan 29 23:27:25 2013
 X-Google-Thread: d180ab3bd8,407fab423be22276
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -8629,7 +8629,7 @@ Only 10Base2/10Base5 are restricted to half duplex by design.
 Hans.
 
 
-From 2617917580583155289
+From 2617917580583155289 Tue Jan 29 23:36:34 2013
 X-Google-Thread: d180ab3bd8,407fab423be22276
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -8677,7 +8677,7 @@ at my disposal).
 
 
 
-From 1782395084038787499
+From 1782395084038787499 Wed Jan 30 00:18:07 2013
 X-Google-Thread: d180ab3bd8,407fab423be22276
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -8722,7 +8722,7 @@ it.  As I recall, Tru64 didn't complain, either.
    If anything works in that slot.
 
 
-From 1245275494778208343
+From 1245275494778208343 Wed Jan 30 00:44:47 2013
 X-Google-Thread: d180ab3bd8,407fab423be22276
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -8796,7 +8796,7 @@ highly unsupported cluster :-)
 Hans.
 
 
-From -27152588215234050
+From -27152588215234050 Wed Jan 30 01:31:57 2013
 X-Google-Thread: d180ab3bd8,407fab423be22276
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -8842,7 +8842,7 @@ dual-port one you mentioned looks quite interesting.
   - MG
 
 
-From 4869784264604227109
+From 4869784264604227109 Wed Jan 30 01:33:00 2013
 X-Google-Thread: d180ab3bd8,407fab423be22276
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -8911,7 +8911,7 @@ Multia/UDB with the rest, back when I was still running a cluster.
 
 
 
-From 1703025354813457179
+From 1703025354813457179 Wed Jan 30 01:39:44 2013
 X-Google-Thread: d180ab3bd8,407fab423be22276
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -8946,7 +8946,7 @@ I fear.
 
 
 
-From 3644476832106372319
+From 3644476832106372319 Wed Jan 30 06:19:17 2013
 X-Google-Thread: d180ab3bd8,407fab423be22276
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -8980,7 +8980,7 @@ OK.  But, presumably, one could later set it in LANCP.
 
 
 
-From -1987497644839183010
+From -1987497644839183010 Wed Jan 30 08:17:22 2013
 X-Google-Thread: d180ab3bd8,407fab423be22276
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -9043,7 +9043,7 @@ Since I have enough other Alpha's the Multia is not often used.
 Hans
 
 
-From -8215521517048289756
+From -8215521517048289756 Wed Jan 30 09:22:00 2013
 X-Google-Thread: d180ab3bd8,407fab423be22276
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -9149,7 +9149,7 @@ PS
 HECnet users: the image will be available on TITAAN:: next Saturday.
 
 
-From 3880364862580416737
+From 3880364862580416737 Wed Jan 30 12:16:53 2013
 X-Google-Thread: 1164f8,5e74e0b23842db90
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -9294,7 +9294,7 @@ guess, but I would still have it running out of RSX directories.
 Ian
 
 
-From -7976766049936914597
+From -7976766049936914597 Wed Jan 30 13:35:48 2013
 X-Google-Thread: d180ab3bd8,6594d8750b8cf690
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -9590,7 +9590,7 @@ t on certain issues we've run into. We managed to get a toolkit already. Th=
 anks again. Bob
 
 
-From 2265636975344205571
+From 2265636975344205571 Wed Jan 30 18:50:57 2013
 X-Google-Thread: 1164f8,5e74e0b23842db90
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -9743,7 +9743,7 @@ Still curious how FIP actually works, though. But we'll take that offline.
 
 
 
-From -8182861018897130973
+From -8182861018897130973 Wed Jan 30 20:22:50 2013
 X-Google-Thread: 1164f8,6594d8750b8cf690
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -9779,7 +9779,7 @@ roger ivie
 rivie@ridgenet.net
 
 
-From -3857949454436490106
+From -3857949454436490106 Thu Jan 31 04:25:12 2013
 X-Google-Thread: d180ab3bd8,407fab423be22276
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -9821,7 +9821,7 @@ Dennis
 under construction
 
 
-From -6574676766153579006
+From -6574676766153579006 Thu Jan 31 20:40:03 2013
 X-Google-Thread: 1164f8,451142c03adbd658,start
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -9870,7 +9870,7 @@ uses what memory.)
 
 
 
-From -953705735198231843
+From -953705735198231843 Tue Jan  1 03:28:21 2013
 X-Google-Thread: 1164f8,5e74e0b23842db90
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -9931,7 +9931,7 @@ registers in I/O space.
 Ian
 
 
-From 7059512005943726077
+From 7059512005943726077 Tue Jan  1 04:55:26 2013
 X-Google-Thread: 1164f8,5e74e0b23842db90
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -10012,7 +10012,7 @@ on-line.
 Ian
 
 
-From -2361772161339448041
+From -2361772161339448041 Tue Jan  1 18:37:04 2013
 X-Google-Thread: 1164f8,5e74e0b23842db90
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -10094,7 +10094,7 @@ Except I don't know RT-11...
 
 
 
-From -5114638545226259887
+From -5114638545226259887 Tue Jan  1 20:46:33 2013
 X-Google-Thread: d180ab3bd8,b8fc20f353e5268d,start
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -10184,7 +10184,7 @@ machines (though with spare parts) from the 3, maybe just 1.
 
 
 
-From -448174341418736544
+From -448174341418736544 Tue Jan  1 21:39:11 2013
 X-Google-Thread: 1164f8,685b824561522537,start
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -10214,7 +10214,7 @@ can it be done from VMS or must it be done at console level?
 
 
 
-From 9202351795710804319
+From 9202351795710804319 Tue Jan  1 21:43:10 2013
 X-Google-Thread: d180ab3bd8,685b824561522537
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -10258,7 +10258,7 @@ found out.
 Jan-Erik.
 
 
-From 8620829621016666692
+From 8620829621016666692 Tue Jan  1 22:25:45 2013
 X-Google-Thread: d180ab3bd8,685b824561522537
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -10324,7 +10324,7 @@ connections).
 [...]
 
 
-From -5830741140661918494
+From -5830741140661918494 Tue Jan  1 22:33:24 2013
 X-Google-Thread: d180ab3bd8,685b824561522537
 X-Google-Attributes: gidd180ab3bd8,public,usenet
 X-Google-NewGroupId: yes
@@ -10372,7 +10372,7 @@ I recall using LANCP for this problem, and at one point I replaced a
 Paul Sture
 
 
-From -2998188032380527104
+From -2998188032380527104 Wed Jan  2 03:46:07 2013
 X-Google-Thread: 1164f8,685b824561522537
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -10413,7 +10413,7 @@ unmanaged 10/100/1000 switch.
 
 
 
-From 5496196840782751465
+From 5496196840782751465 Wed Jan  2 20:11:31 2013
 X-Google-Thread: f7344,685b824561522537
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,685b824561522537
@@ -10468,7 +10468,7 @@ not see the original posting in this thread).
 
 
 
-From -7974050846764513321
+From -7974050846764513321 Wed Jan  2 20:36:49 2013
 X-Google-Thread: 1164f8,685b824561522537
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -10513,7 +10513,7 @@ at all, is there any danger in setting this at the console then booting?
 
 
 
-From 4412029395362277251
+From 4412029395362277251 Wed Jan  2 21:25:54 2013
 X-Google-Thread: 1164f8,685b824561522537
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -10544,7 +10544,7 @@ The vague memories state that the -Xn version does not work with
 autonegotiate, it has to be set for fixed service.
 
 
-From -8896055688989690538
+From -8896055688989690538 Thu Jan  3 06:28:39 2013
 X-Google-Thread: 1164f8,d85784402efaad57,start
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -10578,7 +10578,7 @@ Can 02000030 do better than 10 HD?
 
 
 
-From -5548499243493515460
+From -5548499243493515460 Thu Jan  3 15:47:21 2013
 X-Google-Thread: f7344,685b824561522537
 X-Google-NewGroupId: yes
 X-Google-Thread: 1164f8,685b824561522537
@@ -10656,7 +10656,7 @@ Bart.
 >
 
 
-From -1961278528282999122
+From -1961278528282999122 Thu Jan  3 17:45:13 2013
 X-Google-Thread: 1164f8,d85784402efaad57
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -10704,7 +10704,7 @@ $ write sys$output f$fgetdvi( <ethernet devnam>, "adapater_ident" )
 
 
 
-From 966673815390687662
+From 966673815390687662 Thu Jan  3 17:58:23 2013
 X-Google-Thread: 1164f8,d85784402efaad57
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -10767,7 +10767,7 @@ $
 
 
 
-From 6438023581113788313
+From 6438023581113788313 Thu Jan  3 18:07:11 2013
 X-Google-Thread: 1164f8,d85784402efaad57
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -10823,7 +10823,7 @@ OK, should be able to get things running faster.
 
 
 
-From 7543583859152252273
+From 7543583859152252273 Thu Jan  3 18:20:27 2013
 X-Google-Thread: 1164f8,685b824561522537
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -10858,7 +10858,7 @@ lederman@Encompasserve.org (B. Z. Lederman) writes:
 > on a VMS system, use the options that enable you to specify the
 > settings the NIC should use and not autonegotiate.  
 
-From VMS or from the console.  If the former, should I worry about 
+>From VMS or from the console.  If the former, should I worry about 
 screwing something up, or can the worse that can happen be a forced 
 reboot?
 
@@ -10885,7 +10885,7 @@ these would help.
 
 
 
-From 2139230688583261312
+From 2139230688583261312 Thu Jan  3 18:24:47 2013
 X-Google-Thread: 1164f8,d85784402efaad57
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -10943,7 +10943,7 @@ $ write sys$output f$getdvi("EWA0", "adapter_ident" )
 
 
 
-From -2984225102900771497
+From -2984225102900771497 Thu Jan  3 18:31:03 2013
 X-Google-Thread: 1164f8,d85784402efaad57
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet
@@ -11031,7 +11031,7 @@ As a side note...
 
 
 
-From -3860416483990084879
+From -3860416483990084879 Thu Jan  3 18:32:40 2013
 X-Google-Thread: 1164f8,d85784402efaad57
 X-Google-NewGroupId: yes
 X-Google-Attributes: gidd180ab3bd8,domainid0,public,usenet

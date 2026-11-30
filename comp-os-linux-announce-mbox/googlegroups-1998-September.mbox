@@ -1,4 +1,4 @@
-From 1281664367451800358
+From 1281664367451800358 Sun Sep  6 00:00:00 1998
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,8f43c755d648d7a7,start
 X-Google-Attributes: gid1103af,public
@@ -513,7 +513,7 @@ kiesling@terracom.net
 
 
 
-From 6938316289560596497
+From 6938316289560596497 Sun Sep  6 00:00:00 1998
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,f4705b78931c3f74,start
 X-Google-Attributes: gid1103af,public
@@ -1028,7 +1028,7 @@ kiesling@terracom.net
 
 
 
-From 4988472313019763504
+From 4988472313019763504 Sun Sep  6 00:00:00 1998
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,938c1b9a6cd1f0a3,start
 X-Google-Attributes: gid1103af,public
@@ -1543,7 +1543,7 @@ kiesling@terracom.net
 
 
 
-From 8696467328712399222
+From 8696467328712399222 Sun Sep  6 00:00:00 1998
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,db8cdebcaef4d740,start
 X-Google-Attributes: gid1103af,public
@@ -2057,7 +2057,7 @@ kiesling@terracom.net
 
 
 
-From 7025834564795895297
+From 7025834564795895297 Sun Sep  6 00:00:00 1998
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,f8680d381df059e7,start
 X-Google-Attributes: gid1103af,public
@@ -2536,7 +2536,7 @@ kiesling@terracom.net
 
 
 
-From 5392176033223955332
+From 5392176033223955332 Sun Sep 13 00:00:00 1998
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,5c5d8f8415fbc80d,start
 X-Google-Attributes: gid1103af,public
@@ -3058,7 +3058,7 @@ kiesling@terracom.net
 
 
 
-From 2653729132173152753
+From 2653729132173152753 Sun Sep 13 00:00:00 1998
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,472768fed1db61b4,start
 X-Google-Attributes: gid1103af,public
@@ -3580,7 +3580,7 @@ kiesling@terracom.net
 
 
 
-From -2481139670631875758
+From -2481139670631875758 Sun Sep 13 00:00:00 1998
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,b8afe9e2d2d4136b,start
 X-Google-Attributes: gid1103af,public
@@ -4100,7 +4100,7 @@ kiesling@terracom.net
 
 
 
-From -8756348662019995884
+From -8756348662019995884 Sun Sep 13 00:00:00 1998
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,b96404ece5c07ebd,start
 X-Google-Attributes: gid1103af,public
@@ -4393,7 +4393,7 @@ something like that. Get a recent version.
 
 6.15 How do I get LILO to boot the vmlinux file?
 
-From kernel versions 1.1.80 on, the compressed kernel image, which is
+>From kernel versions 1.1.80 on, the compressed kernel image, which is
 what LILO needs to find, is in arch/i386/boot/zImage. The vmlinux file
 in the root directory is the uncompressed kernel, and you shouldn't
 try to boot it.
@@ -4621,7 +4621,7 @@ kiesling@terracom.net
 
 
 
-From 8158781144526183490
+From 8158781144526183490 Sun Sep 13 00:00:00 1998
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,b3381d0101456f0c,start
 X-Google-Attributes: gid1103af,public
@@ -5142,7 +5142,7 @@ kiesling@terracom.net
 
 
 
-From 3237294530808499237
+From 3237294530808499237 Sun Sep 13 00:00:00 1998
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,235b449acd407add,start
 X-Google-Attributes: gid1103af,public
@@ -5629,7 +5629,7 @@ kiesling@terracom.net
 
 
 
-From 4649146733719606472
+From 4649146733719606472 Sun Sep 20 00:00:00 1998
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,5c5d8f8415fbc80d
 X-Google-Attributes: gid1103af,public
@@ -6151,7 +6151,7 @@ kiesling@terracom.net
 
 
 
-From 4920579509863269706
+From 4920579509863269706 Sun Sep 20 00:00:00 1998
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,472768fed1db61b4
 X-Google-Attributes: gid1103af,public
@@ -6674,7 +6674,7 @@ kiesling@terracom.net
 
 
 
-From -7725879615681965465
+From -7725879615681965465 Sun Sep 20 00:00:00 1998
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,b8afe9e2d2d4136b
 X-Google-Attributes: gid1103af,public
@@ -7198,7 +7198,7 @@ kiesling@terracom.net
 
 
 
-From 8648765375160157124
+From 8648765375160157124 Sun Sep 20 00:00:00 1998
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,b96404ece5c07ebd
 X-Google-Attributes: gid1103af,public
@@ -7495,7 +7495,7 @@ something like that. Get a recent version.
 
 6.15 How do I get LILO to boot the vmlinux file?
 
-From kernel versions 1.1.80 on, the compressed kernel image, which is
+>From kernel versions 1.1.80 on, the compressed kernel image, which is
 what LILO needs to find, is in arch/i386/boot/zImage. The vmlinux file
 in the root directory is the uncompressed kernel, and you shouldn't
 try to boot it.
@@ -7720,7 +7720,7 @@ kiesling@terracom.net
 
 
 
-From 8914257577850304029
+From 8914257577850304029 Sun Sep 20 00:00:00 1998
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,b3381d0101456f0c
 X-Google-Attributes: gid1103af,public
@@ -8243,7 +8243,7 @@ kiesling@terracom.net
 
 
 
-From -2834466611080065956
+From -2834466611080065956 Sun Sep 20 00:00:00 1998
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,235b449acd407add
 X-Google-Attributes: gid1103af,public
@@ -8734,7 +8734,7 @@ kiesling@terracom.net
 
 
 
-From 1940726234217347066
+From 1940726234217347066 Sun Sep 27 00:00:00 1998
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,94b51bba398c27eb,start
 X-Google-Attributes: gid1103af,public
@@ -9256,7 +9256,7 @@ kiesling@ix.netcom.com
 
 
 
-From -7030694863158509363
+From -7030694863158509363 Sun Sep 27 00:00:00 1998
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,35db66c43e41824d,start
 X-Google-Attributes: gid1103af,public
@@ -9779,7 +9779,7 @@ kiesling@ix.netcom.com
 
 
 
-From 4666471825719351751
+From 4666471825719351751 Sun Sep 27 00:00:00 1998
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,1245db11ec8c3182,start
 X-Google-Attributes: gid1103af,public
@@ -10302,7 +10302,7 @@ kiesling@ix.netcom.com
 
 
 
-From 3129420524574232961
+From 3129420524574232961 Sun Sep 27 00:00:00 1998
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,76a78a4db2f93bee,start
 X-Google-Attributes: gid1103af,public
@@ -10599,7 +10599,7 @@ something like that. Get a recent version.
 
 6.15 How do I get LILO to boot the vmlinux file?
 
-From kernel versions 1.1.80 on, the compressed kernel image, which is
+>From kernel versions 1.1.80 on, the compressed kernel image, which is
 what LILO needs to find, is in arch/i386/boot/zImage. The vmlinux file
 in the root directory is the uncompressed kernel, and you shouldn't
 try to boot it.
@@ -10825,7 +10825,7 @@ kiesling@ix.netcom.com
 
 
 
-From 6338896322646720095
+From 6338896322646720095 Sun Sep 27 00:00:00 1998
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,593d8dfdfbd5e57,start
 X-Google-Attributes: gid1103af,public
@@ -11348,7 +11348,7 @@ kiesling@ix.netcom.com
 
 
 
-From -3064559691738216527
+From -3064559691738216527 Sun Sep 27 00:00:00 1998
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,478ce62b9a73b722,start
 X-Google-Attributes: gid1103af,public

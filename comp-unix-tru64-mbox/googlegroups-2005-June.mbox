@@ -1,4 +1,4 @@
-From -2693338260982037141
+From -2693338260982037141 Fri Jun 10 15:03:34 2005
 X-Google-Thread: fa528,aa23da092a395357
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -34,7 +34,7 @@ this be the problem?
 
 
 
-From -4897766174589572894
+From -4897766174589572894 Fri Jun 10 15:49:30 2005
 X-Google-Thread: fa528,aa23da092a395357
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -81,7 +81,7 @@ Andy
 
 
 
-From 139267512391736393
+From 139267512391736393 Fri Jun 10 15:44:46 2005
 X-Google-Thread: fa528,aa23da092a395357
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -137,7 +137,7 @@ Andy
 
 
 
-From -8545391566696339600
+From -8545391566696339600 Fri Jun 10 17:34:12 2005
 X-Google-Thread: fa528,aa23da092a395357
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -182,7 +182,7 @@ Cathy
 
 
 
-From 1913670593092400284
+From 1913670593092400284 Fri Jun 10 21:53:03 2005
 X-Google-Thread: fa528,aa23da092a395357
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -211,7 +211,7 @@ On 10 Jun 2005 08:03:34 -0700, cahouf@sandia.gov wrote:
 It won't be helping.
 
 
-From -9105927881655060475
+From -9105927881655060475 Sat Jun 11 11:14:14 2005
 X-Google-Thread: fa528,aa23da092a395357
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -249,7 +249,7 @@ until the network issues were fixed.
 
 
 
-From 9103493872605389965
+From 9103493872605389965 Sun Jun 12 19:58:51 2005
 X-Google-Thread: fa528,5586f252382860a2,start
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -288,7 +288,7 @@ Thank you.
 
 
 
-From -8415132855284840562
+From -8415132855284840562 Sun Jun 12 20:27:41 2005
 X-Google-Thread: fa528,5586f252382860a2
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -324,7 +324,7 @@ Leandro.
 
 
 
-From 7763182133003119036
+From 7763182133003119036 Mon Jun 13 01:26:57 2005
 X-Google-Thread: fa528,5586f252382860a2
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -364,7 +364,7 @@ And the Rosetta Stone for UNIX
                                         Bob Harris
 
 
-From -3517564088729991101
+From -3517564088729991101 Mon Jun 13 02:02:48 2005
 X-Google-Thread: fa528,5586f252382860a2
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -405,7 +405,7 @@ we have at work.
 
 
 
-From 3876721469353813893
+From 3876721469353813893 Mon Jun 13 04:41:22 2005
 X-Google-Thread: fa528,5586f252382860a2
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -443,7 +443,7 @@ docs for Tru64.
 Adam
 
 
-From -138576324417614909
+From -138576324417614909 Tue Jun 14 07:55:11 2005
 X-Google-Thread: fa528,d1bec351601d268b
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -473,7 +473,7 @@ Did you succeed in installing other rpms on your Tru64 platform ?
 
 
 
-From 5064909341865432684
+From 5064909341865432684 Wed Jun 15 18:05:10 2005
 X-Google-Thread: fa528,2de1b47b5205eba,start
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -520,7 +520,7 @@ Thank you in advance for your help,
 Ioannis
 
 
-From -7639334221152116827
+From -7639334221152116827 Thu Jun 16 08:45:29 2005
 X-Google-Thread: fa528,2de1b47b5205eba
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -568,7 +568,7 @@ iev@hpclab.ceid.upatras.gr says...
 Hm, I remember somthing like pthread_set_concurency()... see man page
 
 
-From -3220650575387863338
+From -3220650575387863338 Thu Jun 16 10:12:59 2005
 X-Google-Thread: fa528,2de1b47b5205eba
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -617,7 +617,7 @@ Best regards,
 Ioannis
 
 
-From 364479496714524951
+From 364479496714524951 Fri Jun 17 16:50:35 2005
 X-Google-Thread: fa528,2de1b47b5205eba
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -675,7 +675,7 @@ processes/thread).
 pthread_set_concurency on a Solaris OS sets number of physical thread
 active at any time.
 Lets say you have 1000 threads, set_concurency set to 5, and 2 CPU's.
-From the POSIX view, you have control only to 5 physical threads.
+>From the POSIX view, you have control only to 5 physical threads.
 The same way as NFS daemons, or APACHE workers.
 And those 5 would be scheduled to 2 CPU's from the kernel.
 
@@ -691,7 +691,7 @@ them.
 Hope it helps a little bit..
 
 
-From 2566851540357737229
+From 2566851540357737229 Sun Jun 19 19:06:05 2005
 X-Google-Thread: fa528,2de1b47b5205eba
 X-Google-Thread: ffc1e,69b1833b43bb21fc,start
 X-Google-Attributes: gidfa528,gidffc1e,public
@@ -742,7 +742,7 @@ Loic.
 > Ioannis
 
 
-From -3508773544825900086
+From -3508773544825900086 Mon Jun 20 12:13:41 2005
 X-Google-Thread: fa528,2de1b47b5205eba
 X-Google-Thread: ffc1e,69b1833b43bb21fc
 X-Google-Attributes: gidfa528,gidffc1e,public
@@ -825,7 +825,7 @@ Manageability Solutions Lab (MSL), Hewlett-Packard Company
 110 Spit Brook Road, ZK2/3-Q18, Nashua, NH 03062
 
 
-From -8608700066289106433
+From -8608700066289106433 Mon Jun 20 12:28:49 2005
 X-Google-Thread: fa528,2de1b47b5205eba
 X-Google-Thread: ffc1e,69b1833b43bb21fc
 X-Google-Attributes: gidfa528,gidffc1e,public
@@ -871,7 +871,7 @@ To be or not to be is true. G. Boole      No it isn't.  L. E. J. Brouwer
 !!! Sender/From address is bogus. Use reply-to one !!!
 
 
-From -5682938735232898577
+From -5682938735232898577 Mon Jun 20 12:38:26 2005
 X-Google-Thread: fa528,2de1b47b5205eba
 X-Google-Thread: ffc1e,69b1833b43bb21fc
 X-Google-Attributes: gidfa528,gidffc1e,public
@@ -920,7 +920,7 @@ Loic.
 
 
 
-From 342736690947929633
+From 342736690947929633 Mon Jun 20 12:45:53 2005
 X-Google-Thread: fa528,2de1b47b5205eba
 X-Google-Thread: ffc1e,69b1833b43bb21fc
 X-Google-Attributes: gidfa528,gidffc1e,public
@@ -974,7 +974,7 @@ To be or not to be is true. G. Boole      No it isn't.  L. E. J. Brouwer
 !!! Sender/From address is bogus. Use reply-to one !!!
 
 
-From 402176646836355653
+From 402176646836355653 Mon Jun 20 13:26:46 2005
 X-Google-Thread: fa528,2de1b47b5205eba
 X-Google-Thread: ffc1e,69b1833b43bb21fc
 X-Google-Attributes: gidfa528,gidffc1e,public
@@ -1029,7 +1029,7 @@ Manageability Solutions Lab (MSL), Hewlett-Packard Company
 110 Spit Brook Road, ZK2/3-Q18, Nashua, NH 03062
 
 
-From 5600513905133137141
+From 5600513905133137141 Mon Jun 20 13:40:46 2005
 X-Google-Thread: fa528,2de1b47b5205eba
 X-Google-Thread: ffc1e,69b1833b43bb21fc
 X-Google-Attributes: gidfa528,gidffc1e,public
@@ -1111,7 +1111,7 @@ Manageability Solutions Lab (MSL), Hewlett-Packard Company
 110 Spit Brook Road, ZK2/3-Q18, Nashua, NH 03062
 
 
-From 2001068775175583148
+From 2001068775175583148 Mon Jun 20 15:35:12 2005
 X-Google-Thread: fa528,bcee90007fda7438,start
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -1153,7 +1153,7 @@ thanks in advance.
 
 
 
-From -4758386672605248239
+From -4758386672605248239 Mon Jun 20 16:25:29 2005
 X-Google-Thread: fa528,2de1b47b5205eba
 X-Google-Thread: ffc1e,69b1833b43bb21fc
 X-Google-Attributes: gidfa528,gidffc1e,public
@@ -1197,7 +1197,7 @@ Loic.
 
 
 
-From 8381593640773732078
+From 8381593640773732078 Mon Jun 20 16:43:17 2005
 X-Google-Thread: fa528,2de1b47b5205eba
 X-Google-Thread: ffc1e,69b1833b43bb21fc
 X-Google-Attributes: gidfa528,gidffc1e,public
@@ -1247,7 +1247,7 @@ To be or not to be is true. G. Boole      No it isn't.  L. E. J. Brouwer
 !!! Sender/From address is bogus. Use reply-to one !!!
 
 
-From -2318151171566024799
+From -2318151171566024799 Tue Jun 21 13:01:48 2005
 X-Google-Thread: fa528,2de1b47b5205eba
 X-Google-Thread: ffc1e,69b1833b43bb21fc
 X-Google-Attributes: gidfa528,gidffc1e,public
@@ -1337,7 +1337,7 @@ Best regards,
 Ioannis
 
 
-From -6887625865863993827
+From -6887625865863993827 Tue Jun 21 15:42:42 2005
 X-Google-Thread: fa528,17b6fc49a546efc1,start
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -1388,7 +1388,7 @@ You can find it at http://www.sanface.com/txt2pdf.html
 
 
 
-From -5375329739616894738
+From -5375329739616894738 Thu Jun 23 19:27:18 2005
 X-Google-Thread: fa528,9e78168136161158,start
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -1431,7 +1431,7 @@ Todd Seeleman
 
 
 
-From -5170344862971675762
+From -5170344862971675762 Sat Jun 25 14:23:52 2005
 X-Google-Thread: fa528,2712562514eb74a8,start
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -1463,7 +1463,7 @@ Jasper.
 
 
 
-From 1861217836719104980
+From 1861217836719104980 Sun Jun 26 11:30:23 2005
 X-Google-Thread: fa528,bcee90007fda7438
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,UTF8
@@ -1515,7 +1515,7 @@ punduz napisał(a):
 > 
 
 
-From -2264334571734380932
+From -2264334571734380932 Mon Jun 27 09:38:51 2005
 X-Google-Thread: fa528,bcee90007fda7438
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -1559,7 +1559,7 @@ Wimmy
    .\|.||/..
 
 
-From -5410026123565814952
+From -5410026123565814952 Tue Jun 28 12:41:11 2005
 X-Google-Thread: fa528,d90c32ea45aaa9f6,start
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII
@@ -1595,7 +1595,7 @@ TIA
 
 
 
-From -4629195761188917221
+From -4629195761188917221 Tue Jun 28 12:41:15 2005
 X-Google-Thread: fa528,d90c32ea45aaa9f6
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII
@@ -1645,7 +1645,7 @@ On Tue, 28 Jun 2005 14:41:11 +0200
 
 
 
-From 8077804967208897153
+From 8077804967208897153 Wed Jun 29 12:05:19 2005
 X-Google-Thread: fa528,d90c32ea45aaa9f6
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII
@@ -1703,7 +1703,7 @@ On Tue, 28 Jun 2005 14:41:11 +0200
 
 
 
-From -6294846547569945506
+From -6294846547569945506 Wed Jun 29 12:11:49 2005
 X-Google-Thread: fa528,6b81a3524cf7f066,start
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -1737,7 +1737,7 @@ Any information would be appreciated.
 
 
 
-From 640294637463171790
+From 640294637463171790 Thu Jun 30 12:46:08 2005
 X-Google-Thread: fa528,fbafb8a8f6e25ddc,start
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -1777,7 +1777,7 @@ Mabus
 
 
 
-From 6979252026896254467
+From 6979252026896254467 Thu Jun 30 12:53:09 2005
 X-Google-Thread: fa528,fbafb8a8f6e25ddc
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -1824,7 +1824,7 @@ On 30 Jun 2005 05:46:08 -0700
 
 
 
-From -5512468607415739670
+From -5512468607415739670 Thu Jun 30 13:18:57 2005
 X-Google-Thread: fa528,fbafb8a8f6e25ddc
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -1855,7 +1855,7 @@ i need to use a sh script
 
 
 
-From -8866537896748309976
+From -8866537896748309976 Wed Jun  1 08:59:33 2005
 X-Google-Thread: fa528,2d71c62c11742c32,start
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -1896,7 +1896,7 @@ The Chief
 
 
 
-From 1546922734626112746
+From 1546922734626112746 Wed Jun  1 19:13:47 2005
 X-Google-Thread: fa528,ca90716801ce9d4b,start
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -1933,7 +1933,7 @@ Lynda
 
 
 
-From 4415352865026237332
+From 4415352865026237332 Thu Jun  2 00:46:13 2005
 X-Google-Thread: fa528,ca90716801ce9d4b
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -1976,7 +1976,7 @@ are created by symlink()
         }
 
 
-From -3291086079060343228
+From -3291086079060343228 Thu Jun  2 10:59:30 2005
 X-Google-Thread: fa528,834724558fed5426,start
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII
@@ -2012,7 +2012,7 @@ Thanks.
 
 
 
-From -7072200229456578661
+From -7072200229456578661 Thu Jun  2 12:17:07 2005
 X-Google-Thread: fa528,834724558fed5426
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII
@@ -2051,7 +2051,7 @@ server daemons.
                                         Bob Harris
 
 
-From -1299877348198174015
+From -1299877348198174015 Thu Jun  2 14:10:12 2005
 X-Google-Thread: fa528,834724558fed5426
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -2084,7 +2084,7 @@ How can i see the value
 
 
 
-From 2296557688965943968
+From 2296557688965943968 Thu Jun  2 16:29:51 2005
 X-Google-Thread: fa528,834724558fed5426
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII
@@ -2140,7 +2140,7 @@ I would have posted the info, but it is rather large.
 Adam
 
 
-From 205442706256547599
+From 205442706256547599 Fri Jun  3 10:46:25 2005
 X-Google-Thread: fa528,2d71c62c11742c32
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -2187,7 +2187,7 @@ Andy
 
 
 
-From 6181719696523496873
+From 6181719696523496873 Sat Jun  4 03:14:16 2005
 X-Google-Thread: fa528,8cb04326c00bb608,start
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -2212,7 +2212,7 @@ Xref: g2news1.google.com comp.unix.tru64:729
 
 
 
-From 2225899111723910112
+From 2225899111723910112 Wed Jun  8 06:54:25 2005
 X-Google-Thread: fa528,6fe52ef35862b061
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -2251,7 +2251,7 @@ IRRC, the "station" also came with a video board, CRT and keyboard,
 standard.  These were optional on the "server"
 
 
-From -7809137701222782833
+From -7809137701222782833 Wed Jun  8 14:31:21 2005
 X-Google-Thread: fa528,aa23da092a395357,start
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -2292,7 +2292,7 @@ Cathy
 
 
 
-From -4834785650743404449
+From -4834785650743404449 Wed Jun  8 17:28:14 2005
 X-Google-Thread: fa528,aa23da092a395357
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -2332,7 +2332,7 @@ resolve it's own hostname.
 Adam
 
 
-From -3270622485187377708
+From -3270622485187377708 Wed Jun  8 19:42:11 2005
 X-Google-Thread: fa528,aa23da092a395357
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -2367,7 +2367,7 @@ What do you know about dtlogin? could it be related?
 
 
 
-From 8260315535553771015
+From 8260315535553771015 Thu Jun  9 09:41:48 2005
 X-Google-Thread: fa528,aa23da092a395357
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -2407,7 +2407,7 @@ host with fully qualified domainname machine.domain.com this should read:
 10.0.30.5      machine   machine.domain.com
 
 
-From -7129025666715043141
+From -7129025666715043141 Thu Jun  9 15:09:03 2005
 X-Google-Thread: fa528,d1bec351601d268b,start
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -2448,7 +2448,7 @@ Kevin
 
 
 
-From 2457877618013537264
+From 2457877618013537264 Thu Jun  9 18:24:25 2005
 X-Google-Thread: fa528,aa23da092a395357
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -2498,7 +2498,7 @@ Cathy
 
 
 
-From 8270904691648714807
+From 8270904691648714807 Thu Jun  9 18:28:18 2005
 X-Google-Thread: fa528,aa23da092a395357
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -2536,7 +2536,7 @@ Cathy
 
 
 
-From -5151540212307357358
+From -5151540212307357358 Thu Jun  9 20:08:06 2005
 X-Google-Thread: fa528,aa23da092a395357
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -2576,7 +2576,7 @@ login files to see if something's changed recently.
 -Brian
 
 
-From 975748857949255201
+From 975748857949255201 Thu Jun  9 22:25:39 2005
 X-Google-Thread: fa528,aa23da092a395357
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit

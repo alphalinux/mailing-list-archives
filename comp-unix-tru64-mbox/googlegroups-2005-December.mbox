@@ -1,4 +1,4 @@
-From 5350850474432145156
+From 5350850474432145156 Wed Nov 30 18:13:51 2005
 X-Google-Thread: fa528,3f12ae03f79321c3
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -57,7 +57,7 @@ $ gmake -f client.mk \
 	build
 
 
-From 2460131180643584017
+From 2460131180643584017 Thu Dec  1 09:26:43 2005
 X-Google-Thread: fa528,3f12ae03f79321c3
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -139,7 +139,7 @@ appear, e.g. mozilla hanging every time when I close one of its windows
 
 
 
-From -7687303747716246751
+From -7687303747716246751 Thu Dec  1 14:09:48 2005
 X-Google-Thread: fa528,3d28e5a06c28bbf4,start
 X-Google-Thread: 1164f8,3d28e5a06c28bbf4,start
 X-Google-Attributes: gidfa528,gid1164f8,public
@@ -177,7 +177,7 @@ Georg Schwarz    http://home.pages.de/~schwarz/
  georg.schwarz@freenet.de  +49 178 8545053
 
 
-From -3353801562400107863
+From -3353801562400107863 Thu Dec  1 14:29:58 2005
 X-Google-Thread: fa528,3f12ae03f79321c3
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -224,7 +224,7 @@ The compilation of some tools require patches.
 e.g. ORBit2, cairo, expat and tools using "ld -pthread" when linking.
 
 
-From 2793385837771631393
+From 2793385837771631393 Fri Dec  2 00:30:20 2005
 X-Google-Thread: fa528,3d28e5a06c28bbf4
 X-Google-Thread: 1164f8,3d28e5a06c28bbf4
 X-Google-Attributes: gidfa528,gid1164f8,public
@@ -246,7 +246,7 @@ It turned out that one of the power supplies must have been not 100%
 correctly seated. After properly reinserting it things now work.
 
 
-From -4054932487006658809
+From -4054932487006658809 Fri Dec  2 09:03:14 2005
 X-Google-Thread: fa528,3d28e5a06c28bbf4
 X-Google-Thread: 1164f8,3d28e5a06c28bbf4
 X-Google-Attributes: gidfa528,gid1164f8,public
@@ -294,7 +294,7 @@ problem, we always think it's something worse ;-p
 Wimmy
 
 
-From -8333815393737814827
+From -8333815393737814827 Fri Dec  2 17:26:26 2005
 X-Google-Thread: fa528,3f12ae03f79321c3
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -334,7 +334,7 @@ Don't build with -O2. -O1 works. We've reported this problem to HP.
 albert chin (china @at@ thewrittenword .dot. com)
 
 
-From 2633878919858032948
+From 2633878919858032948 Fri Dec  2 17:27:08 2005
 X-Google-Thread: fa528,3f12ae03f79321c3
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -377,7 +377,7 @@ required when using gtk+-2.x.
 albert chin (china @at@ thewrittenword .dot. com)
 
 
-From 4912255219833509685
+From 4912255219833509685 Thu Dec  8 21:40:49 2005
 X-Google-Thread: fa528,32e3ea32dcfabe89,start
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -426,7 +426,7 @@ James.
 
 
 
-From 4937039748926136781
+From 4937039748926136781 Thu Dec  8 22:18:58 2005
 X-Google-Thread: fa528,32e3ea32dcfabe89
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -461,7 +461,7 @@ Systems and Network Administrator - HiWAAY Internet Services
 I don't speak for anybody but myself - that's enough trouble.
 
 
-From -4951477782172714534
+From -4951477782172714534 Thu Dec  8 22:57:10 2005
 X-Google-Thread: fa528,32e3ea32dcfabe89
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -503,7 +503,7 @@ James.
 
 
 
-From -2878787347263083814
+From -2878787347263083814 Fri Dec  9 01:24:18 2005
 X-Google-Thread: fa528,32e3ea32dcfabe89
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -540,7 +540,7 @@ Systems and Network Administrator - HiWAAY Internet Services
 I don't speak for anybody but myself - that's enough trouble.
 
 
-From 489187929916434728
+From 489187929916434728 Fri Dec  9 21:48:49 2005
 X-Google-Thread: fa528,a1cd1eb6f25aff4,start
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -581,7 +581,7 @@ James.
 
 
 
-From -8844800833286091219
+From -8844800833286091219 Mon Dec 12 22:55:18 2005
 X-Google-Thread: fa528,ee3c231a9a2c9cca,start
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -640,7 +640,7 @@ Plainfield, Indiana
 
 
 
-From -1247574281360501761
+From -1247574281360501761 Tue Dec 13 15:25:16 2005
 X-Google-Thread: fa528,6228a6ccddfa875a,start
 X-Google-Thread: f9ef7,6228a6ccddfa875a,start
 X-Google-Attributes: gidfa528,gidf9ef7,public
@@ -694,7 +694,7 @@ nabiljc@gmail.com
 
 
 
-From 5152620023313561171
+From 5152620023313561171 Tue Dec 13 15:47:13 2005
 X-Google-Thread: fa528,6228a6ccddfa875a
 X-Google-Thread: f9ef7,6228a6ccddfa875a
 X-Google-Attributes: gidfa528,gidf9ef7,public
@@ -752,7 +752,7 @@ were generated.
 The backup hasn't been FTP'd around, has it?
 
 
-From -2812132866872408055
+From -2812132866872408055 Wed Dec 14 13:45:57 2005
 X-Google-Thread: fa528,6228a6ccddfa875a
 X-Google-Thread: f9ef7,6228a6ccddfa875a
 X-Google-Attributes: gidfa528,gidf9ef7,public
@@ -815,7 +815,7 @@ older checkpoints and rolling forward using journals...
 
 
 
-From 2260113565209097357
+From 2260113565209097357 Thu Dec 22 20:24:03 2005
 X-Google-Thread: fa528,9638c646efacabff,start
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -869,7 +869,7 @@ and I need to get the disk up.
 
 
 
-From -6646777055153681953
+From -6646777055153681953 Fri Dec 23 00:47:42 2005
 X-Google-Thread: fa528,9638c646efacabff
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -941,7 +941,7 @@ remember (just barely) the AdvFS commands :-)
                                     Bob Harris
 
 
-From -4469400571320403399
+From -4469400571320403399 Fri Dec 23 07:12:03 2005
 X-Google-Thread: fa528,9638c646efacabff
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII
@@ -1038,7 +1038,7 @@ Gegards,
 Chris
 
 
-From 7129109143529483083
+From 7129109143529483083 Fri Dec 23 20:58:07 2005
 X-Google-Thread: fa528,a1cd1eb6f25aff4
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -1105,7 +1105,7 @@ http://docs.sun.com/app/docs/doc/816-5165/6mbb0m9kh?a=view#ln-1-indx-1
 
 
 
-From 8047600073619823055
+From 8047600073619823055 Fri Dec 23 21:23:27 2005
 X-Google-Thread: fa528,48f419f4d5773077,start
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -1138,7 +1138,7 @@ Chris
 
 
 
-From 1290359677791967291
+From 1290359677791967291 Tue Dec 27 08:05:48 2005
 X-Google-Thread: fa528,48f419f4d5773077
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,UTF8
@@ -1183,7 +1183,7 @@ They are most simple unix commands like : tar, grep, gzip, cat ... etc.
 Chris
 
 
-From 7951000639513607807
+From 7951000639513607807 Wed Dec 28 14:52:04 2005
 X-Google-Thread: fa528,48f419f4d5773077
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -1224,7 +1224,7 @@ regards, Chris
 
 
 
-From 7882561031394728778
+From 7882561031394728778 Thu Dec 29 13:15:48 2005
 X-Google-Thread: fa528,5ec4c59a71fdc4a,start
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -1273,7 +1273,7 @@ Mohan
 
 
 
-From 7702564802230793756
+From 7702564802230793756 Thu Dec 29 13:49:39 2005
 X-Google-Thread: fa528,5ec4c59a71fdc4a
 X-Google-Attributes: gidfa528,public
 X-Google-Language: ENGLISH,ASCII-7-bit

@@ -1,4 +1,4 @@
-From 5931101490634411665
+From 5931101490634411665 Wed Mar 18 11:13:48 2009
 X-Google-Thread: 111c93,e84680add2bc262e,start
 X-Google-Attributes: gid111c93,domainid0,public,usenet
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -34,7 +34,7 @@ Can someone tell me how to fix it ?
 Many thanks.
 
 
-From 119122862852806328
+From 119122862852806328 Wed Mar 18 12:28:35 2009
 X-Google-Thread: 111c93,e84680add2bc262e
 X-Google-Attributes: gid111c93,domainid0,public,usenet
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -85,7 +85,7 @@ Gianluca Bonetti
 PS: you could also sign on Debian Alpha mailing list, you are welcome!
 
 
-From 3551838037119489694
+From 3551838037119489694 Wed Mar 18 22:12:43 2009
 X-Google-Thread: 111c93,e84680add2bc262e
 X-Google-Attributes: gid111c93,domainid0,public,usenet
 X-Google-Language: ENGLISH,ASCII-7-bit
@@ -150,7 +150,7 @@ initramfs -u, I uncoment "1:2345:respawn:/sbin/getty 38400 tty1" in
 the /etc/inittab, reboot and YESSS it works!
 
 
-From -6078530644770868406
+From -6078530644770868406 Thu Mar 19 09:12:17 2009
 X-Google-Thread: 111c93,e84680add2bc262e
 X-Google-Attributes: gid111c93,domainid0,public,usenet
 X-Google-Language: ENGLISH,ASCII

@@ -1,4 +1,4 @@
-From 5379435568282037
+From 5379435568282037 Sun Nov 20 17:38:53 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,fbcc21bb2af609d0,start
 X-Google-Attributes: gid10d4db,public
@@ -54,10 +54,10 @@ carl@p10.f500.n292.z2.fidonet.org.
 
 History log:
 
->From v0.11 onwards, user authentication is performed via a password
+>>From v0.11 onwards, user authentication is performed via a password
 prompt whenever snooping is done through a pty.
 
->From v0.12 onwards, the ttysnoop client supports a suspend/resume
+>>From v0.12 onwards, the ttysnoop client supports a suspend/resume
 key (default ctrl-\) which suspends/resumes snooping when it is
 pressed. Might come in handy when snooping rz/sz sessions. ;)
 
@@ -223,7 +223,7 @@ carl@miskatonic.nfe.be
 
 
 
-From -9174218633214717488
+From -9174218633214717488 Sun Nov 20 17:44:38 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,98ac6e6a4ff1cfd3,start
 X-Google-Attributes: gid10d4db,public
@@ -267,7 +267,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 5969014264162249990
+From 5969014264162249990 Mon Nov 21 07:36:06 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,839e652e7de29ecd,start
 X-Google-Attributes: gid10d4db,public
@@ -338,7 +338,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 5060928722056646036
+From 5060928722056646036 Mon Nov 21 07:41:19 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,19d185d282d9f461,start
 X-Google-Attributes: gid10d4db,public
@@ -410,7 +410,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 8107258726943511987
+From 8107258726943511987 Mon Nov 21 07:49:18 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,ba7ac3b093dff9d2,start
 X-Google-Attributes: gid10d4db,public
@@ -486,7 +486,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From -6753927710657285069
+From -6753927710657285069 Mon Nov 21 07:45:37 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,13b952cdd3f5bd20,start
 X-Google-Attributes: gid10d4db,public
@@ -563,7 +563,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 8045463461550216435
+From 8045463461550216435 Mon Nov 21 16:49:04 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 100df9,c6d3a7663b7d886b
 X-Google-Attributes: gid100df9,public
@@ -795,7 +795,7 @@ standard operating procedure to delete ALL votes submitted by the violator.
 When in doubt, ask the vote-taker.
 
 
-From 787011587459461923
+From 787011587459461923 Tue Nov 22 20:24:55 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 100b1f,38c4a42bb27fe353,start
 X-Google-Attributes: gid100b1f,public
@@ -850,7 +850,7 @@ Cheers,
 mdw
 
 
-From 4144010718786247155
+From 4144010718786247155 Thu Nov 24 07:49:50 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,723a52d90f07069d,start
 X-Google-Attributes: gid10d4db,public
@@ -977,7 +977,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From -4369417587812101416
+From -4369417587812101416 Tue Nov 22 21:30:22 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10c7cf,a0302d1dc21fa7ef,start
 X-Google-Attributes: gid10c7cf,public
@@ -1032,7 +1032,7 @@ Crynwr Software   | Crynwr Software sells packet driver support | ask4 PGP key
 Potsdam, NY 13676 | What part of "Congress shall make no law" eludes Congress?
 
 
-From 647840608693461033
+From 647840608693461033 Sat Nov 26 15:25:06 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,54ef3a6f9740fbae,start
 X-Google-Attributes: gid10d4db,public
@@ -1086,7 +1086,7 @@ based UNIX Systems.  We are looking to expand our Beta test group to
 include coverage for the additional chipsets and input devices.
 We expect at least two Beta releases before we move to a release.
 
->From today, if you buy Release 1.1, we'll upgrade you to 1.2 for free.
+>>From today, if you buy Release 1.1, we'll upgrade you to 1.2 for free.
 This is not a promotion - it's a fact of life that announcing a product
 with no upgrade path causes sales of current products to drop :-(
 
@@ -1195,7 +1195,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 6205369290693910618
+From 6205369290693910618 Sat Nov 26 15:31:29 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,8917d784831f62b3,start
 X-Google-Attributes: gid10d4db,public
@@ -1260,7 +1260,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From -2427223085494760162
+From -2427223085494760162 Sat Nov 26 15:39:00 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,ac046594bf5c8952,start
 X-Google-Attributes: gid10d4db,public
@@ -1503,7 +1503,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From -6875163542161808744
+From -6875163542161808744 Sat Nov 26 15:40:55 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 102983,a2ee0b3f52fb3158,start
 X-Google-Attributes: gid102983,public
@@ -2010,7 +2010,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From -5757936403162058568
+From -5757936403162058568 Sat Nov 26 15:51:31 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,8f3a4d1d7cd39172,start
 X-Google-Attributes: gid10d4db,public
@@ -2139,7 +2139,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 7237697278109360330
+From 7237697278109360330 Sat Nov 26 15:53:55 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,b75724753fa1aad1,start
 X-Google-Attributes: gid10d4db,public
@@ -2212,7 +2212,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 2427712802713273632
+From 2427712802713273632 Sat Nov 26 15:59:48 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,91ad9f0968f67f18,start
 X-Google-Attributes: gid10d4db,public
@@ -2261,7 +2261,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From -7952542490488021446
+From -7952542490488021446 Sat Nov 26 15:58:31 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,742a03c668cddc52,start
 X-Google-Attributes: gid10d4db,public
@@ -2382,7 +2382,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From -8332355703611405260
+From -8332355703611405260 Mon Nov 28 18:08:01 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,65deff554e28a7ce,start
 X-Google-Attributes: gid10d4db,public
@@ -2425,7 +2425,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From -2179583406163760235
+From -2179583406163760235 Tue Nov 29 16:16:34 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,c6d3a7663b7d886b
 X-Google-Attributes: gid1103af,public
@@ -2691,7 +2691,7 @@ timelord@binkley.cs.mcgill.ca                                Jeffrey C. Jacobs
 Wenger                                                        Wenger Hansjuerg
 
 
-From -7697637609221830371
+From -7697637609221830371 Wed Nov 30 12:05:08 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,3b8168bca56995db,start
 X-Google-Attributes: gid10d4db,public
@@ -2770,7 +2770,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 5463709833208229630
+From 5463709833208229630 Wed Nov 30 23:28:43 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,539684363668fe67,start
 X-Google-Attributes: gid1103af,public
@@ -3928,7 +3928,7 @@ Ian Jackson, at home.         ijackson@nyx.cs.du.edu or iwj10@cus.cam.ac.uk
 2 Lexington Close, Cambridge, CB4 3LS, England.   Urgent: iwj@cam-orl.co.uk
 
 
-From -5809083721710062718
+From -5809083721710062718 Wed Nov 30 23:29:21 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 100df9,539684363668fe67
 X-Google-Attributes: gid100df9,public
@@ -5118,7 +5118,7 @@ Ian Jackson, at home.         ijackson@nyx.cs.du.edu or iwj10@cus.cam.ac.uk
 2 Lexington Close, Cambridge, CB4 3LS, England.   Urgent: iwj@cam-orl.co.uk
 
 
-From 5189022370384371443
+From 5189022370384371443 Wed Nov 30 23:30:50 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 100df9,91e9aebec84963e7,start
 X-Google-Attributes: gid100df9,public
@@ -5244,7 +5244,7 @@ Ian Jackson, at home.         ijackson@nyx.cs.du.edu or iwj10@cus.cam.ac.uk
 2 Lexington Close, Cambridge, CB4 3LS, England.   Urgent: iwj@cam-orl.co.uk
 
 
-From -8229676623689360657
+From -8229676623689360657 Fri Nov 18 14:41:56 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,15c0bb950c837dda,start
 X-Google-Attributes: gid10d4db,public
@@ -5329,7 +5329,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 8859830445170542798
+From 8859830445170542798 Fri Nov 18 15:11:11 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,ccfa747e424ecdfb,start
 X-Google-Attributes: gid10d4db,public
@@ -5399,7 +5399,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 2934241149123965710
+From 2934241149123965710 Fri Nov 18 15:13:41 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,469e2783491403ee,start
 X-Google-Attributes: gid10d4db,public
@@ -5469,7 +5469,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From -3361953881283167103
+From -3361953881283167103 Fri Nov 18 15:19:09 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,50823b1f5400ab16,start
 X-Google-Attributes: gid10d4db,public
@@ -5640,7 +5640,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 6652475500192153072
+From 6652475500192153072 Fri Nov 18 15:25:57 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,b23ab28f983f3417,start
 X-Google-Attributes: gid10d4db,public
@@ -5701,7 +5701,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 6058486988166616396
+From 6058486988166616396 Fri Nov 18 15:28:45 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,1c94a6c88440568,start
 X-Google-Attributes: gid10d4db,public
@@ -5755,7 +5755,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From -5963666411545438272
+From -5963666411545438272 Fri Nov 18 15:31:50 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,357f444977418c28,start
 X-Google-Attributes: gid10d4db,public
@@ -5850,7 +5850,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From -6460243250890406514
+From -6460243250890406514 Fri Nov 18 15:40:38 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,b4f2090bcfce2b37,start
 X-Google-Attributes: gid10d4db,public
@@ -5894,7 +5894,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 8567388347157083798
+From 8567388347157083798 Fri Nov 18 15:45:02 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,23b913a6885493f3,start
 X-Google-Attributes: gid10d4db,public
@@ -5938,7 +5938,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From -8674799511165075635
+From -8674799511165075635 Fri Nov 18 17:28:46 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,9d1a52e66b2dee21,start
 X-Google-Attributes: gid10d4db,public
@@ -7286,7 +7286,7 @@ Last-modified: 20 Oct 94
   machines. Call me at 07071-67551.
 
 
-From 2948282443422725560
+From 2948282443422725560 Fri Nov 18 17:42:29 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f6cac,1cdefd9e990ed264,start
 X-Google-Attributes: gidf6cac,public
@@ -8716,7 +8716,7 @@ Last-modified: 10 Jul 94
   PostScript is a trademark of Adobe.
 
 
-From 3635537512165613691
+From 3635537512165613691 Fri Nov 18 16:57:55 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 100df9,1ff16140da1aa54c,start
 X-Google-Attributes: gid100df9,public
@@ -9309,7 +9309,7 @@ Last-modified: 6 Sep 94
        Keywords: mouse busmouse gateway
 
 
-From 845879112482309139
+From 845879112482309139 Fri Nov 18 16:59:43 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,923c863e24829bb4,start
 X-Google-Attributes: gid10d4db,public
@@ -10222,7 +10222,7 @@ Last-modified: 30 Sep 94
   dspsun.eas.asu.edu:/pub/dosemu.
 
 
-From -4197063901132037656
+From -4197063901132037656 Fri Nov 18 17:01:07 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,f7ee3dd2169f31a3,start
 X-Google-Attributes: gid1103af,public
@@ -11755,7 +11755,7 @@ Last-modified: 28 Jul 94
 
 
 
-From -8341380285434172389
+From -8341380285434172389 Fri Nov 18 17:02:23 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,f7ee3dd2169f31a3
 X-Google-Attributes: gid1103af,public
@@ -12023,7 +12023,7 @@ Last-modified: 28 Jul 94
   a difficult task. Your contributions make this task much easier.
 
 
-From -6410242487381059913
+From -6410242487381059913 Fri Nov 18 17:03:01 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 148af7,8c9592a771f8fb20,start
 X-Google-Attributes: gid148af7,public
@@ -13563,7 +13563,7 @@ Last-modified: 20 Oct 94
 
 
 
-From -1307962102264260688
+From -1307962102264260688 Fri Nov 18 17:05:21 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10869b,8c9592a771f8fb20
 X-Google-Attributes: gid10869b,public
@@ -15172,7 +15172,7 @@ Last-modified: 20 Oct 94
   Donald J. Becker, becker@cesdis.gsfc.nasa.gov
 
 
-From -3311002146383150175
+From -3311002146383150175 Fri Nov 18 17:05:51 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 100b1f,5ec37ea8780419e9,start
 X-Google-Attributes: gid100b1f,public
@@ -15895,7 +15895,7 @@ Last-modified: 26 Oct 94
   earlier, I strongly recommend you to update to the 1.13b version.
 
 
-From 3262233378914287400
+From 3262233378914287400 Fri Nov 18 17:07:07 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 100b1f,f8df5446b7ef3dab,start
 X-Google-Attributes: gid100b1f,public
@@ -16156,7 +16156,7 @@ Last-modified: 8 Sep 94
   Welsh, the Linux HOWTO coordinator, at mdw@sunsite.unc.edu.
 
 
-From -1927647553830953828
+From -1927647553830953828 Fri Nov 18 17:07:33 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 100df9,36be7dcefc8c5a18,start
 X-Google-Attributes: gid100df9,public
@@ -16776,7 +16776,7 @@ Acknowledgments
 
 
 
-From 7892372488660355086
+From 7892372488660355086 Fri Nov 18 17:08:11 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 100b1f,f2354503aa7e045e,start
 X-Google-Attributes: gid100b1f,public
@@ -18304,7 +18304,7 @@ Last-modified: 27 Oct 94
   Cheers, mdw
 
 
-From 6753699188465124704
+From 6753699188465124704 Fri Nov 18 17:08:47 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 100df9,bf09615c95127c0a,start
 X-Google-Attributes: gid100df9,public
@@ -19248,7 +19248,7 @@ welcome. They will be reaached at the following addresses:
 _/ _/ _/ _/_<  __/ Dept. of Physics, Univ. of Toronto  |_______| `----||----'
 
 
-From 9168230178431367006
+From 9168230178431367006 Fri Nov 18 17:10:03 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 100b1f,46a1c85243bdc6d5,start
 X-Google-Attributes: gid100b1f,public
@@ -19513,7 +19513,7 @@ echo SCREEN DUMP saved in $FILE
 
 
 
-From 5892270372578874459
+From 5892270372578874459 Fri Nov 18 17:10:22 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 100b1f,42d0b8065fa434cf,start
 X-Google-Attributes: gid100b1f,public
@@ -20256,7 +20256,7 @@ Last-modified: 6 Sep 94
   redistributable.
 
 
-From 4952705287809520036
+From 4952705287809520036 Fri Nov 18 17:10:44 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 100df9,c10a9ce0486d0b00,start
 X-Google-Attributes: gid100df9,public
@@ -21018,7 +21018,7 @@ Last-modified: 26 Oct 94
   If I forgot anybody, my apologies...
 
 
-From 9118353953211056191
+From 9118353953211056191 Fri Nov 18 17:11:12 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 100df9,f4184b119a45ae9c,start
 X-Google-Attributes: gid100df9,public
@@ -22560,7 +22560,7 @@ Last-modified: 18 Nov 94
 
 
 
-From -3901326460992434321
+From -3901326460992434321 Fri Nov 18 17:11:50 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 100df9,f4184b119a45ae9c
 X-Google-Attributes: gid100df9,public
@@ -24099,7 +24099,7 @@ Last-modified: 18 Nov 94
 
 
 
-From -4612886646689544091
+From -4612886646689544091 Fri Nov 18 17:13:11 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 100df9,f4184b119a45ae9c
 X-Google-Attributes: gid100df9,public
@@ -25315,7 +25315,7 @@ Last-modified: 18 Nov 94
   <terryd@extro.ucc.su.oz.au>, or <terry@orac.dn.telecom.com.au>
 
 
-From -5278267044092268181
+From -5278267044092268181 Fri Nov 18 17:25:36 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 100df9,588e21053b12cd79,start
 X-Google-Attributes: gid100df9,public
@@ -26174,7 +26174,7 @@ Last-modified: 26 Oct 94
   :)
 
 
-From 8331705848241105643
+From 8331705848241105643 Fri Nov 18 17:28:16 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 100df9,8c1d769b5b403ab0,start
 X-Google-Attributes: gid100df9,public
@@ -26977,7 +26977,7 @@ Last-modified: 8 Sep 94
   or contact one of the authors of this HOWTO.
 
 
-From -5865174964311192065
+From -5865174964311192065 Fri Nov 18 17:29:56 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 100df9,b066850f049d8e58,start
 X-Google-Attributes: gid100df9,public
@@ -28135,7 +28135,7 @@ the HOWTOs. If you have questions, please contact Matt Welsh, the Linux
 HOWTO coordinator, at mdw@sunsite.unc.edu.
 
 
-From -5811469389586325582
+From -5811469389586325582 Fri Nov 18 17:38:04 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 100df9,b2dd48c43a711e84,start
 X-Google-Attributes: gid100df9,public
@@ -29664,7 +29664,7 @@ sector sizes using the MODE SELECT SCSI command)
 
 
 
-From 313649123040300438
+From 313649123040300438 Fri Nov 18 17:38:23 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 100df9,b2dd48c43a711e84
 X-Google-Attributes: gid100df9,public
@@ -30568,7 +30568,7 @@ EOF
 
 
 
-From 8171906363760718841
+From 8171906363760718841 Fri Nov 18 17:38:43 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 100df9,5599a85952bcbc8b,start
 X-Google-Attributes: gid100df9,public
@@ -32098,7 +32098,7 @@ Last-modified: 16 Nov 94
 
 
 
-From -3541445134721099482
+From -3541445134721099482 Fri Nov 18 17:39:09 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 100df9,5599a85952bcbc8b
 X-Google-Attributes: gid100df9,public
@@ -32273,7 +32273,7 @@ Last-modified: 16 Nov 94
   END OF Serial-HOWTO
 
 
-From -3360548173899051952
+From -3360548173899051952 Fri Nov 18 17:39:30 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 100b1f,a1538fbf88c5cffd,start
 X-Google-Attributes: gid100b1f,public
@@ -33417,7 +33417,7 @@ Last-modified: 20 Oct 94
   hlt" in your LILO configuration file.
 
 
-From -5132424377156392806
+From -5132424377156392806 Fri Nov 18 17:39:54 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,3a903923c46387f1,start
 X-Google-Attributes: gid10d4db,public
@@ -34951,7 +34951,7 @@ Last-modified: 16 Nov 94
 
 
 
-From 1985151085081776402
+From 1985151085081776402 Fri Nov 18 17:40:20 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,3a903923c46387f1
 X-Google-Attributes: gid10d4db,public
@@ -35244,7 +35244,7 @@ Last-modified: 16 Nov 94
   and everybody forgotten to mention.
 
 
-From -1246579114549334032
+From -1246579114549334032 Fri Nov 18 17:40:41 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 100b1f,9800966c079b4af6,start
 X-Google-Attributes: gid100b1f,public
@@ -35537,7 +35537,7 @@ Last-modified: 30 Sep 94
   after the xdm line -- this does NOT work for later releases.
 
 
-From 7393444055394110248
+From 7393444055394110248 Fri Nov 18 17:41:53 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 100df9,aaeeffe8d062364f,start
 X-Google-Attributes: gid100df9,public
@@ -36166,7 +36166,7 @@ Last-modified: 26 Oct 94
   If I forgot anybody, my apologies.
 
 
-From 922995730658450875
+From 922995730658450875 Fri Nov 18 18:12:50 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,4a82ebc54dde3c74,start
 X-Google-Attributes: gid10d4db,public
@@ -36277,7 +36277,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From -4242555157425111768
+From -4242555157425111768 Fri Nov 18 18:13:04 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,8ee89e61a8d9e957,start
 X-Google-Attributes: gid10d4db,public
@@ -36587,7 +36587,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From -7107400327516213620
+From -7107400327516213620 Fri Nov 18 18:17:41 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,48bcc02ae45278e1,start
 X-Google-Attributes: gid10d4db,public
@@ -36748,7 +36748,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From -8431076465576412639
+From -8431076465576412639 Fri Nov 18 18:25:53 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,be29ab02678bf417,start
 X-Google-Attributes: gid10d4db,public
@@ -36891,7 +36891,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 3154419643825187960
+From 3154419643825187960 Fri Nov 18 18:28:13 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,72836fa1594c892c,start
 X-Google-Attributes: gid10d4db,public
@@ -36953,7 +36953,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From -8683195266549355278
+From -8683195266549355278 Sat Nov 19 11:44:37 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,4d60220665451a36,start
 X-Google-Attributes: gid10d4db,public
@@ -37051,7 +37051,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 128342226590990494
+From 128342226590990494 Sat Nov 19 11:59:01 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,4e520b53845b2c38,start
 X-Google-Attributes: gid10d4db,public
@@ -37126,7 +37126,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From -693625035117695729
+From -693625035117695729 Sat Nov 19 12:28:28 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,89a619676e9de447,start
 X-Google-Attributes: gid10d4db,public
@@ -37188,7 +37188,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 8172267720353449400
+From 8172267720353449400 Wed Nov 16 17:06:24 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10c7cf,854382fcd0aac115,start
 X-Google-Attributes: gid10c7cf,public
@@ -37244,7 +37244,7 @@ Crynwr Software   | Crynwr Software sells packet driver support | ask4 PGP key
 Potsdam, NY 13676 | What part of "Congress shall make no law" eludes Congress?
 
 
-From -2090299243334718085
+From -2090299243334718085 Wed Nov 16 17:07:00 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10c7cf,2ef2f4f7d44b3e6,start
 X-Google-Attributes: gid10c7cf,public
@@ -37285,7 +37285,7 @@ Crynwr Software   | Crynwr Software sells packet driver support | ask4 PGP key
 Potsdam, NY 13676 | What part of "Congress shall make no law" eludes Congress?
 
 
-From 5419119329165898235
+From 5419119329165898235 Thu Nov  3 05:38:27 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10c7cf,39ffda6f5c3e00f0,start
 X-Google-Attributes: gid10c7cf,public
@@ -37332,7 +37332,7 @@ Crynwr Software   | Crynwr Software sells packet driver support | ask4 PGP key
 Potsdam, NY 13676 | LPF member - ask me about the harm software patents do.
 
 
-From -2349714666053958191
+From -2349714666053958191 Thu Nov  3 05:39:39 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,44cebaacbe75a8a4,start
 X-Google-Attributes: gid10d4db,public
@@ -37392,7 +37392,7 @@ Crynwr Software   | Crynwr Software sells packet driver support | ask4 PGP key
 Potsdam, NY 13676 | LPF member - ask me about the harm software patents do.
 
 
-From -1958962855494263767
+From -1958962855494263767 Thu Nov  3 05:40:03 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10c7cf,9d8a37aa1104169c,start
 X-Google-Attributes: gid10c7cf,public
@@ -37450,7 +37450,7 @@ Crynwr Software   | Crynwr Software sells packet driver support | ask4 PGP key
 Potsdam, NY 13676 | LPF member - ask me about the harm software patents do.
 
 
-From 5287312524408481345
+From 5287312524408481345 Thu Nov  3 05:40:32 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10c7cf,c785b19324817516,start
 X-Google-Attributes: gid10c7cf,public
@@ -37507,7 +37507,7 @@ Crynwr Software   | Crynwr Software sells packet driver support | ask4 PGP key
 Potsdam, NY 13676 | LPF member - ask me about the harm software patents do.
 
 
-From -5874105653589830632
+From -5874105653589830632 Thu Nov  3 05:40:54 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10c7cf,8d113281a716909c,start
 X-Google-Attributes: gid10c7cf,public
@@ -37545,7 +37545,7 @@ Crynwr Software   | Crynwr Software sells packet driver support | ask4 PGP key
 Potsdam, NY 13676 | LPF member - ask me about the harm software patents do.
 
 
-From 8427097827716084108
+From 8427097827716084108 Thu Nov  3 05:41:33 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,a60450876faf08e7,start
 X-Google-Attributes: gid10d4db,public
@@ -37619,7 +37619,7 @@ Crynwr Software   | Crynwr Software sells packet driver support | ask4 PGP key
 Potsdam, NY 13676 | LPF member - ask me about the harm software patents do.
 
 
-From -5024759595567779815
+From -5024759595567779815 Thu Nov  3 05:42:00 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,be1c9f059c80ed9f,start
 X-Google-Attributes: gid10d4db,public
@@ -37673,7 +37673,7 @@ Crynwr Software   | Crynwr Software sells packet driver support | ask4 PGP key
 Potsdam, NY 13676 | LPF member - ask me about the harm software patents do.
 
 
-From -4032501367752166014
+From -4032501367752166014 Thu Nov  3 16:34:24 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,57ad76ac9d7059ef,start
 X-Google-Attributes: gid10d4db,public
@@ -37782,7 +37782,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From -8382008060725308460
+From -8382008060725308460 Thu Nov  3 16:34:43 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,223292e71bb7d04a,start
 X-Google-Attributes: gid10d4db,public
@@ -37865,7 +37865,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From -2459254978214454506
+From -2459254978214454506 Thu Nov  3 16:35:00 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,912f6120e938dae5,start
 X-Google-Attributes: gid10d4db,public
@@ -37899,7 +37899,7 @@ their latest f90 port.)
 
 =========================================================================
 
->From bob@num-alg-grp.co.ukTue Nov  1 11:13:39 1994
+>>From bob@num-alg-grp.co.ukTue Nov  1 11:13:39 1994
 Date: Tue, 1 Nov 1994 13:53:28 +0000 (GMT)
 From: Robert Iles <bob@num-alg-grp.co.uk>
 To: ulfg@groundhog.phy.nist.gov
@@ -37960,7 +37960,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From 1893901560216105896
+From 1893901560216105896 Thu Nov  3 16:35:19 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,319cc6e220da4591,start
 X-Google-Attributes: gid10d4db,public
@@ -38335,7 +38335,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From 4167034399426385448
+From 4167034399426385448 Thu Nov  3 16:35:36 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,841dd5b6f31f4c43,start
 X-Google-Attributes: gid10d4db,public
@@ -38798,7 +38798,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From -2179012696930174071
+From -2179012696930174071 Fri Nov  4 22:32:13 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,85996ddb6d0b5efe,start
 X-Google-Attributes: gid10d4db,public
@@ -38872,7 +38872,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From -5026415008743257367
+From -5026415008743257367 Fri Nov  4 22:33:38 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,fc1bb46323982dac,start
 X-Google-Attributes: gid10d4db,public
@@ -39045,7 +39045,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From -3884245995281219441
+From -3884245995281219441 Fri Nov  4 22:36:05 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,b50b0aa4b7372265,start
 X-Google-Attributes: gid10d4db,public
@@ -39097,7 +39097,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From 8161699125549490425
+From 8161699125549490425 Fri Nov  4 22:36:23 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,d0073f0556484534,start
 X-Google-Attributes: gid10d4db,public
@@ -39160,7 +39160,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From -4176762432512222108
+From -4176762432512222108 Fri Nov  4 22:36:41 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,f1b6113d70c18666,start
 X-Google-Attributes: gid10d4db,public
@@ -39221,7 +39221,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From -2263102961727823678
+From -2263102961727823678 Fri Nov  4 22:36:57 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,23081cfecf8ef3fd,start
 X-Google-Attributes: gid10d4db,public
@@ -39663,7 +39663,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From 2859405470356226978
+From 2859405470356226978 Fri Nov  4 22:37:21 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,3b52c45021065508,start
 X-Google-Attributes: gid10d4db,public
@@ -39699,7 +39699,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From 5388078820543814358
+From 5388078820543814358 Fri Nov  4 22:38:25 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,ed89d9f0f97eef98,start
 X-Google-Attributes: gid10d4db,public
@@ -39763,7 +39763,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From -2600034703327522762
+From -2600034703327522762 Fri Nov  4 22:38:42 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,4b4cae11faa297ac,start
 X-Google-Attributes: gid10d4db,public
@@ -39823,7 +39823,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From -4009946429597306111
+From -4009946429597306111 Fri Nov  4 22:39:16 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,ef419c6becc35707,start
 X-Google-Attributes: gid10d4db,public
@@ -39872,7 +39872,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From 3048098972654841637
+From 3048098972654841637 Fri Nov  4 22:39:41 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,bfe6e61b18192af9,start
 X-Google-Attributes: gid10d4db,public
@@ -39933,7 +39933,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From -5503983704752760888
+From -5503983704752760888 Fri Nov  4 22:40:30 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,241927e7f7369608,start
 X-Google-Attributes: gid10d4db,public
@@ -39995,7 +39995,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From -5472106209271814499
+From -5472106209271814499 Fri Nov  4 22:42:09 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,4ee77700f2d0f902,start
 X-Google-Attributes: gid10d4db,public
@@ -40101,7 +40101,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From -7648725406636387845
+From -7648725406636387845 Fri Nov  4 22:42:58 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,15d000cd9973512b,start
 X-Google-Attributes: gid10d4db,public
@@ -40126,7 +40126,7 @@ FOR IMMEDIATE RELEASE
                          NEW PRODUCT INTRODUCTIONS
 				
 
->From November, 14th through November, 18th, Morse Telecommunication, Inc.,
+>>From November, 14th through November, 18th, Morse Telecommunication, Inc.,
 in cooperation with ACC, Corp will be exibiting our Fall product line at
 COMDEX, Fall '94. As a reliable and economical alterative to proprietary
 distributions of Unix, Linux is quickly gaining ground in the mainstream 
@@ -40215,7 +40215,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From 7126512488978944545
+From 7126512488978944545 Fri Nov  4 22:43:19 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,ca072b2b9fecb358,start
 X-Google-Attributes: gid10d4db,public
@@ -40275,7 +40275,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From 4924446796835573830
+From 4924446796835573830 Fri Nov  4 22:43:38 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,728a3472d28d74b,start
 X-Google-Attributes: gid10d4db,public
@@ -40322,7 +40322,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From 1646070555844445176
+From 1646070555844445176 Fri Nov  4 22:43:56 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,a68c7ae57e0b3a81,start
 X-Google-Attributes: gid10d4db,public
@@ -40498,7 +40498,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From 8727030000736164910
+From 8727030000736164910 Fri Nov  4 22:46:20 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 103621,f3ec7fe6ba13b420,start
 X-Google-Attributes: gid103621,public
@@ -40549,7 +40549,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From -2036610698622974054
+From -2036610698622974054 Fri Nov  4 22:38:06 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,6901079ed22b5ffe,start
 X-Google-Attributes: gid10d4db,public
@@ -40643,7 +40643,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From 4048853310461822930
+From 4048853310461822930 Tue Nov  8 13:06:40 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10c7cf,8d9e553812e454f5,start
 X-Google-Attributes: gid10c7cf,public
@@ -40717,7 +40717,7 @@ Crynwr Software   | Crynwr Software sells packet driver support | ask4 PGP key
 Potsdam, NY 13676 | Why did Reagan wait 15 years to tell us he has Alzheimers?
 
 
-From 1415980225410924683
+From 1415980225410924683 Fri Nov  4 22:38:59 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,4d1d91b2fe1010f3,start
 X-Google-Attributes: gid10d4db,public
@@ -40763,7 +40763,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From 6979176666224620300
+From 6979176666224620300 Wed Nov  2 17:26:44 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 100b1f,21a48601d5515dea,start
 X-Google-Attributes: gid100b1f,public
@@ -40796,7 +40796,7 @@ Happy reading,
 mdw
 
 
-From -388212500635884284
+From -388212500635884284 Thu Nov 10 19:16:48 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,93d23687f5d7fc4e,start
 X-Google-Attributes: gid10d4db,public
@@ -40860,7 +40860,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From -1761727781993801797
+From -1761727781993801797 Thu Nov 10 19:17:50 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,db7ae21af3198ed2,start
 X-Google-Attributes: gid10d4db,public
@@ -40902,7 +40902,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From 4457431127382495322
+From 4457431127382495322 Thu Nov 10 19:19:14 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,e540c6e399cacaad,start
 X-Google-Attributes: gid10d4db,public
@@ -40971,7 +40971,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From -4044245322725895331
+From -4044245322725895331 Thu Nov 10 19:30:11 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,9b043c685867db3d,start
 X-Google-Attributes: gid10d4db,public
@@ -41021,7 +41021,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From 6085195417033281612
+From 6085195417033281612 Thu Nov 10 19:30:38 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,c826bf23ba4ec8d9,start
 X-Google-Attributes: gid10d4db,public
@@ -41055,7 +41055,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From -4275408750882905926
+From -4275408750882905926 Thu Nov 10 19:31:01 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,f657f888dc1dbdf0,start
 X-Google-Attributes: gid10d4db,public
@@ -41104,7 +41104,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From 2521330643136471004
+From 2521330643136471004 Thu Nov 10 19:31:33 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,728cda2403074789,start
 X-Google-Attributes: gid10d4db,public
@@ -41164,7 +41164,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From 1189258665090070425
+From 1189258665090070425 Thu Nov 10 19:36:19 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,c1e2779816e59229,start
 X-Google-Attributes: gid10d4db,public
@@ -41371,7 +41371,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From -7393428736969483938
+From -7393428736969483938 Thu Nov 10 19:48:26 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,dc50209185fa5d9a,start
 X-Google-Attributes: gid10d4db,public
@@ -41499,7 +41499,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From -1327947633502806192
+From -1327947633502806192 Fri Nov 11 08:14:54 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,f8f290d576ed27c5,start
 X-Google-Attributes: gid10d4db,public
@@ -41713,7 +41713,7 @@ Lars.Wirzenius@helsinki.fi  (finger wirzeniu@klaava.helsinki.fi)
 Publib version 0.4: ftp://ftp.cs.helsinki.fi/pub/Software/Local/Publib/
 
 
-From -4862327844331152625
+From -4862327844331152625 Fri Nov 11 15:47:08 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,7fd65c00f3719763,start
 X-Google-Attributes: gid10d4db,public
@@ -41748,7 +41748,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From -2548535761973233274
+From -2548535761973233274 Fri Nov 11 17:09:37 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,daebe6f64c2bf1ad,start
 X-Google-Attributes: gid10d4db,public
@@ -41806,7 +41806,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From -2373151672146215049
+From -2373151672146215049 Fri Nov 11 15:51:47 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,e7f1faa59bc9dc05,start
 X-Google-Attributes: gid10d4db,public
@@ -41901,7 +41901,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 894964018479349575
+From 894964018479349575 Fri Nov 11 16:00:48 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,986dcfbda01bd6ac,start
 X-Google-Attributes: gid10d4db,public
@@ -41951,7 +41951,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 3815360858366120416
+From 3815360858366120416 Fri Nov 11 16:04:15 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,941148a7e2b2b6ac,start
 X-Google-Attributes: gid10d4db,public
@@ -42025,7 +42025,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 2436157375021346723
+From 2436157375021346723 Fri Nov 11 16:07:50 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,6bda8f09e92b7f,start
 X-Google-Attributes: gid10d4db,public
@@ -42096,7 +42096,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 6550205438130482309
+From 6550205438130482309 Fri Nov 11 16:15:28 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,aa468bdc4d7770d7,start
 X-Google-Attributes: gid10d4db,public
@@ -42152,7 +42152,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 7946367223342019197
+From 7946367223342019197 Fri Nov 11 16:18:34 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,3021e56771dafd47,start
 X-Google-Attributes: gid10d4db,public
@@ -42209,7 +42209,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 3433886846560614867
+From 3433886846560614867 Fri Nov 11 16:20:49 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1062bd,f19289477d0a62ba,start
 X-Google-Attributes: gid1062bd,public
@@ -42276,7 +42276,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 8536289536315910445
+From 8536289536315910445 Fri Nov 11 16:38:50 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,6ccebe60f32b0840,start
 X-Google-Attributes: gid10d4db,public
@@ -42364,7 +42364,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From -4831794494177020318
+From -4831794494177020318 Fri Nov 11 16:46:00 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,e39b4c51c51c3fea,start
 X-Google-Attributes: gid10d4db,public
@@ -42427,7 +42427,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From -8284450161163134749
+From -8284450161163134749 Fri Nov 11 16:50:18 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,cc4c8061380bd83c,start
 X-Google-Attributes: gid10d4db,public
@@ -42516,7 +42516,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 1404133356228030836
+From 1404133356228030836 Fri Nov 11 17:05:40 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,99f56b1cfe919102,start
 X-Google-Attributes: gid10d4db,public
@@ -42563,7 +42563,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From -8154182727400770834
+From -8154182727400770834 Thu Nov 10 19:50:10 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,56b4cc1a68fc8caf,start
 X-Google-Attributes: gid10d4db,public
@@ -42622,7 +42622,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From 240393583158810952
+From 240393583158810952 Thu Nov 10 19:53:46 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,a0e766271ea671d0,start
 X-Google-Attributes: gid10d4db,public
@@ -42694,7 +42694,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From 1573445816814785683
+From 1573445816814785683 Thu Nov 10 19:48:47 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,5a13899119e17930,start
 X-Google-Attributes: gid10d4db,public
@@ -42764,7 +42764,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From 2280182549341632597
+From 2280182549341632597 Thu Nov 10 19:52:33 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,8f1ff6e93b972493,start
 X-Google-Attributes: gid10d4db,public
@@ -42806,7 +42806,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From 6284268787208383543
+From 6284268787208383543 Thu Nov 10 19:52:58 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,ccd583142c814adc,start
 X-Google-Attributes: gid10d4db,public
@@ -42853,7 +42853,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From 6379303040830336266
+From 6379303040830336266 Thu Nov 10 19:49:29 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,7d0a86e9d0241e47,start
 X-Google-Attributes: gid10d4db,public
@@ -42921,7 +42921,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From -8998632355245266255
+From -8998632355245266255 Thu Nov 10 19:53:17 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,ca01b28a1a1eb534,start
 X-Google-Attributes: gid10d4db,public
@@ -42969,7 +42969,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From -7577937164445056549
+From -7577937164445056549 Thu Nov 10 19:55:34 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,42e3333fc22160e5,start
 X-Google-Attributes: gid10d4db,public
@@ -43017,7 +43017,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From -4479567740107433269
+From -4479567740107433269 Thu Nov 10 19:50:30 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,1977058fb4c9a175,start
 X-Google-Attributes: gid10d4db,public
@@ -43094,7 +43094,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From -1138222435919130955
+From -1138222435919130955 Thu Nov 10 19:49:09 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,913559c129631711,start
 X-Google-Attributes: gid10d4db,public
@@ -43151,7 +43151,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From -575679471513208778
+From -575679471513208778 Thu Nov 10 19:51:19 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,17fc566748d3c132,start
 X-Google-Attributes: gid10d4db,public
@@ -43198,7 +43198,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From -526691692009618083
+From -526691692009618083 Thu Nov 10 19:49:46 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,ba44d67efc9a11a3,start
 X-Google-Attributes: gid10d4db,public
@@ -43262,7 +43262,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 Be sure to include Keywords: and a short description of your software.
 
 
-From 6323904585977914991
+From 6323904585977914991 Mon Nov 14 09:51:14 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 1103af,e51ca94fcf9f769b,start
 X-Google-Attributes: gid1103af,public
@@ -43505,7 +43505,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 7159540508900022093
+From 7159540508900022093 Mon Nov 14 09:53:34 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,7d887c3a317ce1ca,start
 X-Google-Attributes: gid10d4db,public
@@ -43542,7 +43542,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From -8441572493983206846
+From -8441572493983206846 Mon Nov 14 11:36:23 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,e4c278c5da299c9,start
 X-Google-Attributes: gid10d4db,public
@@ -44327,7 +44327,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 4714042407106194865
+From 4714042407106194865 Mon Nov 14 11:43:47 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,74dd653483286a57,start
 X-Google-Attributes: gid10d4db,public
@@ -44512,7 +44512,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From -2395031106124282842
+From -2395031106124282842 Mon Nov 14 11:44:15 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,cb86bbe01fbb00fc,start
 X-Google-Attributes: gid10d4db,public
@@ -44579,7 +44579,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 6408556627474459664
+From 6408556627474459664 Mon Nov 14 11:44:43 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,9eeeb3b52cee51a2,start
 X-Google-Attributes: gid10d4db,public
@@ -44648,7 +44648,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 6853391552475305256
+From 6853391552475305256 Mon Nov 14 11:45:27 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,968b87c8aa5304d,start
 X-Google-Attributes: gid10d4db,public
@@ -44720,7 +44720,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From -3043154778946428819
+From -3043154778946428819 Mon Nov 14 15:02:36 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,24b11f9d9542c41,start
 X-Google-Attributes: gid10d4db,public
@@ -44793,7 +44793,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From -6325455604120561413
+From -6325455604120561413 Mon Nov 14 15:55:36 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,acd025f6eaf962dd,start
 X-Google-Attributes: gid10d4db,public
@@ -45074,7 +45074,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 2812767525970890325
+From 2812767525970890325 Mon Nov 14 16:00:54 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,760542225a8a7863,start
 X-Google-Attributes: gid10d4db,public
@@ -45118,7 +45118,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From -111873731179697038
+From -111873731179697038 Mon Nov 14 16:07:42 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,6ad9e95a609c408,start
 X-Google-Attributes: gid10d4db,public
@@ -45550,7 +45550,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From -3087305701544835113
+From -3087305701544835113 Sun Nov 13 13:38:49 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,a97ae815a6936ded,start
 X-Google-Attributes: gid10d4db,public
@@ -45669,7 +45669,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From -5344365220258572688
+From -5344365220258572688 Sun Nov 13 13:15:22 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,bde522a3fbc05125,start
 X-Google-Attributes: gid10d4db,public
@@ -45730,7 +45730,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From -2547605454087422466
+From -2547605454087422466 Fri Nov 11 19:14:01 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,b1253e1aec27d317,start
 X-Google-Attributes: gid10d4db,public
@@ -46020,7 +46020,7 @@ Copying-policy:
 End
 
 
-From 648259814619059850
+From 648259814619059850 Wed Nov 16 07:11:02 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,5175a6bcaba9cbc8,start
 X-Google-Attributes: gid10d4db,public
@@ -46128,7 +46128,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 7072422578493112764
+From 7072422578493112764 Wed Nov 16 09:34:53 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,98a9e52495f1cbd2,start
 X-Google-Attributes: gid10d4db,public
@@ -46248,7 +46248,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 5443935855303759871
+From 5443935855303759871 Wed Nov 16 09:43:40 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f6cac,2f21d9db02a76b5b,start
 X-Google-Attributes: gidf6cac,public
@@ -46335,7 +46335,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 4214008881930563735
+From 4214008881930563735 Wed Nov 16 09:50:41 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,7b1acdb629c47f26,start
 X-Google-Attributes: gid10d4db,public
@@ -46407,7 +46407,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 6819070231455349282
+From 6819070231455349282 Wed Nov 16 09:53:17 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,892e935eb930fa5f,start
 X-Google-Attributes: gid10d4db,public
@@ -46462,7 +46462,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 7343736326025326732
+From 7343736326025326732 Wed Nov 16 10:00:37 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,5036359168b16acb,start
 X-Google-Attributes: gid10d4db,public
@@ -46918,7 +46918,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 2791056894335629802
+From 2791056894335629802 Sun Nov 13 13:25:39 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,383e3837456503e6,start
 X-Google-Attributes: gid10d4db,public
@@ -47458,7 +47458,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 2829830289294137659
+From 2829830289294137659 Sun Nov 13 13:52:15 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,58e8a67aa431ca31,start
 X-Google-Attributes: gid10d4db,public
@@ -47628,7 +47628,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 3338523170423587873
+From 3338523170423587873 Sun Nov 13 13:27:48 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,b2c6e9d0fde1a012,start
 X-Google-Attributes: gid10d4db,public
@@ -47692,7 +47692,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 4044414393820848045
+From 4044414393820848045 Sun Nov 13 13:30:47 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,5b3c630b6e94825b,start
 X-Google-Attributes: gid10d4db,public
@@ -47744,7 +47744,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 5506219788204229052
+From 5506219788204229052 Sun Nov 13 13:36:11 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: f9e16,64ff921e08faffbb,start
 X-Google-Attributes: gidf9e16,public
@@ -47955,7 +47955,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From -5942196631955882207
+From -5942196631955882207 Sun Nov 13 13:51:55 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,ab12b58a2982afd8,start
 X-Google-Attributes: gid10d4db,public
@@ -48176,7 +48176,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From -6063494963282265096
+From -6063494963282265096 Fri Nov 18 06:43:59 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,da5c213d1f3e641c,start
 X-Google-Attributes: gid10d4db,public
@@ -48246,7 +48246,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 235324940076746403
+From 235324940076746403 Fri Nov 18 06:50:42 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,a60b25ddac4dae2b,start
 X-Google-Attributes: gid10d4db,public
@@ -48527,7 +48527,7 @@ Send submissions for comp.os.linux.announce to: linux-announce@tc.cornell.edu
 PLEASE remember Keywords: and a short description of the software.
 
 
-From 4668128231530940834
+From 4668128231530940834 Fri Nov 18 07:36:50 1994
 X-Google-Language: ENGLISH,ASCII-7-bit
 X-Google-Thread: 10d4db,7cdb52b05b8a1f49,start
 X-Google-Attributes: gid10d4db,public
